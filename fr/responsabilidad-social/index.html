@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1Z9K5XKKYJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1Z9K5XKKYJ');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsabilité sociale | Anteros Legal</title>
+<meta name="description" content="L’engagement d’Anteros Legal pour l’accès à la justice, l’accompagnement des communautés migrantes et l’impact social à Punta Arenas, au Chili.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --negro:#0a0a0a; --marfil:#f5f0e8; --dorado:#b8963e; --gris:#5a5a5a; --gris-claro:#e8e4dc; --blanco:#fafaf7; --verde:#2d5a3d; --verde-claro:#e8f0eb; }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'DM Sans',sans-serif;background:var(--blanco);color:var(--negro);overflow-x:hidden;}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.2rem 4%;background:rgba(250,250,247,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(184,150,62,0.15);}
+  .nav-logo{display:flex;align-items:center;gap:0.7rem;text-decoration:none;color:var(--negro);}
+  .nav-logo img{height:38px;}
+  .nav-logo-text{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;letter-spacing:0.05em;}
+  .nav-links{display:flex;gap:2.5rem;list-style:none;}
+  .nav-links a{text-decoration:none;color:var(--gris);font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;transition:color 0.2s;}
+  .nav-links a:hover{color:var(--dorado);}
+  .nav-cta{background:var(--negro);color:var(--marfil)!important;padding:0.6rem 1.4rem;border-radius:2px;font-size:0.78rem!important;}
+
+  .hero{min-height:70vh;background:var(--verde);display:flex;align-items:flex-end;padding:8rem 7% 5rem;position:relative;overflow:hidden;}
+  .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(184,150,62,0.15) 0%,transparent 60%);}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:end;width:100%;position:relative;z-index:2;}
+  .hero-eyebrow{display:flex;align-items:center;gap:0.8rem;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--dorado);font-weight:500;margin-bottom:1.5rem;}
+  .hero-eyebrow::before{content:'';width:40px;height:1px;background:var(--dorado);}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:300;line-height:1.1;color:var(--marfil);}
+  .hero h1 em{font-style:italic;color:var(--dorado);}
+  .hero-desc{font-size:1rem;line-height:1.7;color:rgba(245,240,232,0.75);max-width:400px;margin-top:1.2rem;}
+  .hero-quote{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-style:italic;color:rgba(245,240,232,0.6);line-height:1.5;border-left:2px solid var(--dorado);padding-left:1.5rem;}
+
+  section{padding:5.5rem 7%;}
+  .section-label{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--dorado);font-weight:500;display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;}
+  .section-label::before{content:'';width:30px;height:1px;background:var(--dorado);}
+  h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,2.8rem);font-weight:300;line-height:1.2;color:var(--negro);margin-bottom:1.2rem;}
+  h2 em{font-style:italic;color:var(--dorado);}
+
+  .manifiesto{background:var(--marfil);}
+  .manifiesto-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:center;margin-top:2.5rem;}
+  .manifiesto-texto p{color:var(--gris);line-height:1.85;margin-bottom:1.2rem;font-size:0.95rem;}
+  .manifiesto-texto p strong{color:var(--negro);}
+  .manifiesto-numeros{display:grid;grid-template-columns:1fr 1fr;gap:1.5px;background:var(--gris-claro);}
+  .numero-card{background:var(--blanco);padding:2rem;}
+  .numero-big{font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:300;color:var(--dorado);line-height:1;}
+  .numero-label{font-size:0.78rem;color:var(--gris);letter-spacing:0.08em;text-transform:uppercase;margin-top:0.4rem;}
+
+  .iniciativas{background:var(--blanco);}
+
+  /* ─────── SECCIÓN MENTOR AUSTRAL ─────── */
+  .mentor{background:var(--blanco);position:relative;overflow:hidden;}
+  .mentor::before{content:'';position:absolute;top:0;left:0;width:140px;height:140px;background:radial-gradient(circle,rgba(184,150,62,0.08) 0%,transparent 70%);}
+  .mentor-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:center;margin-top:2rem;position:relative;z-index:2;}
+  .mentor-imagen{position:relative;border-radius:2px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(10,10,10,0.25);}
+  .mentor-imagen img{width:100%;height:auto;display:block;}
+  .mentor-imagen-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,10,10,0.85) 0%,transparent 100%);padding:2rem 1.8rem 1.2rem;color:var(--marfil);font-size:0.78rem;letter-spacing:0.05em;}
+  .mentor-imagen-caption strong{color:var(--dorado);font-weight:500;}
+  .mentor-texto h2{margin-bottom:1.5rem;}
+  .mentor-texto > p{color:var(--gris);line-height:1.85;margin-bottom:1.3rem;font-size:0.95rem;}
+  .mentor-texto p strong{color:var(--negro);}
+  .mentor-texto p em{font-style:italic;color:var(--verde);font-weight:500;}
+  .mentor-badge{display:inline-flex;align-items:center;gap:0.6rem;background:var(--verde-claro);color:var(--verde);padding:0.5rem 1rem;border-radius:2px;font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;font-weight:500;margin-bottom:1.5rem;}
+  .mentor-badge::before{content:'★';color:var(--dorado);}
+  .mentor-socios{margin-top:2rem;padding-top:2rem;border-top:1px solid var(--gris-claro);}
+  .mentor-socios-label{font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gris);font-weight:500;margin-bottom:0.8rem;}
+  .mentor-socios-lista{display:flex;flex-wrap:wrap;gap:0.5rem 1.2rem;}
+  .mentor-socio{font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:var(--negro);font-weight:500;}
+  .mentor-socio:not(:last-child)::after{content:'·';color:var(--dorado);margin-left:1.2rem;}
+
+  /* Caja de cierre con CTA al Barómetro */
+  .mentor-barometro{background:var(--negro);color:var(--marfil);padding:2.5rem 2.3rem;border-radius:2px;margin-top:2.5rem;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;}
+  .mentor-barometro-texto h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:400;color:var(--marfil);margin-bottom:0.6rem;line-height:1.3;}
+  .mentor-barometro-texto h3 em{color:var(--dorado);font-style:italic;}
+  .mentor-barometro-texto p{color:rgba(245,240,232,0.7);font-size:0.88rem;line-height:1.65;}
+  .btn-dorado{display:inline-flex;align-items:center;gap:0.5rem;background:var(--dorado);color:var(--negro);padding:0.95rem 1.8rem;text-decoration:none;font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;border-radius:2px;transition:all 0.3s;white-space:nowrap;}
+  .btn-dorado:hover{background:var(--marfil);transform:translateX(4px);}
+
+
+  .iniciativas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--gris-claro);margin-top:2.5rem;}
+  .iniciativa-card{background:var(--blanco);padding:2.5rem;position:relative;overflow:hidden;transition:background 0.3s;}
+  .iniciativa-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:transparent;transition:background 0.3s;}
+  .iniciativa-card:hover{background:var(--marfil);}
+  .iniciativa-card:hover::after{background:var(--dorado);}
+  .ini-icon{font-size:2rem;margin-bottom:1rem;}
+  .ini-tag{display:inline-block;font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.25rem 0.7rem;background:var(--verde-claro);color:var(--verde);border-radius:2px;margin-bottom:0.8rem;}
+  .iniciativa-card h3{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:500;margin-bottom:0.6rem;}
+  .iniciativa-card p{font-size:0.83rem;color:var(--gris);line-height:1.65;}
+
+  .principios{background:var(--negro);}
+  .principios .section-label{color:var(--dorado);}
+  .principios h2{color:var(--marfil);}
+  .principios-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:3rem;}
+  .principio{padding:2.5rem 2rem;border-right:1px solid rgba(255,255,255,0.07);}
+  .principio:last-child{border:none;}
+  .principio-num{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:rgba(184,150,62,0.2);line-height:1;margin-bottom:0.8rem;}
+  .principio h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--marfil);margin-bottom:0.5rem;}
+  .principio p{font-size:0.8rem;color:#777;line-height:1.6;}
+
+  .alianzas{background:var(--marfil);}
+  .alianzas-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem;}
+  .alianza-item{background:var(--blanco);padding:1.8rem;border-radius:2px;border-left:3px solid var(--dorado);}
+  .alianza-nombre{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;margin-bottom:0.4rem;}
+  .alianza-desc{font-size:0.82rem;color:var(--gris);line-height:1.6;}
+
+  .compromiso{background:var(--dorado);padding:5rem 7%;}
+  .compromiso-inner{display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;}
+  .compromiso h2{color:var(--negro);margin-bottom:0.8rem;}
+  .compromiso p{color:rgba(10,10,10,0.7);font-size:0.95rem;line-height:1.7;max-width:500px;}
+  .btn-dark{display:inline-flex;align-items:center;gap:0.5rem;background:var(--negro);color:var(--marfil);padding:0.9rem 2rem;text-decoration:none;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:all 0.3s;white-space:nowrap;}
+  .btn-dark:hover{background:var(--blanco);color:var(--negro);}
+
+  footer{background:#060606;color:#555;padding:2.5rem 7%;display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;flex-wrap:wrap;gap:1rem;}
+  footer a{color:#444;text-decoration:none;}
+  footer a:hover{color:var(--dorado);}
+  .footer-links{display:flex;gap:1.5rem;}
+
+  @media(max-width:900px){
+    .nav-links{display:none;}
+    .hero-grid,.manifiesto-grid,.compromiso-inner{grid-template-columns:1fr;}
+    .mentor-grid{grid-template-columns:1fr;gap:2.5rem;}
+    .mentor-barometro{grid-template-columns:1fr;gap:1.5rem;text-align:left;}
+    .hero-quote{display:none;}
+    .iniciativas-grid{grid-template-columns:1fr;}
+    .principios-grid{grid-template-columns:1fr 1fr;}
+    .alianzas-lista{grid-template-columns:1fr;}
+    section{padding:3.5rem 5%;}
+    .hero{padding:7rem 5% 4rem;}
+  }
+  .trayectoria{background:var(--blanco);}
+  .trayectoria h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:300;line-height:1.15;margin-bottom:1rem;}
+  .trayectoria h2 em{color:var(--dorado);font-style:italic;}
+  .tray-intro{max-width:640px;color:var(--gris);font-size:.95rem;line-height:1.7;}
+  .tray-lista{list-style:none;margin-top:2.5rem;border-top:1px solid var(--gris-claro);}
+  .tray-item{display:grid;grid-template-columns:120px 1fr;gap:2rem;padding:1.4rem 0;border-bottom:1px solid var(--gris-claro);}
+  .tray-fecha{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dorado);padding-top:.3rem;}
+  .tray-item h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;margin-bottom:.3rem;}
+  .tray-item p{font-size:.86rem;color:var(--gris);line-height:1.65;margin-bottom:.4rem;}
+  .tray-item a{color:var(--negro);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid var(--dorado);text-decoration:none;}
+  .tray-tag{display:inline-block;font-family:'DM Sans',sans-serif;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;background:var(--verde-claro);color:var(--verde);padding:.15rem .5rem;margin-left:.5rem;vertical-align:middle;}
+  @media(max-width:700px){.tray-item{grid-template-columns:1fr;gap:.4rem;}.manifiesto-grid>*,.manifiesto-grid{min-width:0;max-width:100%;}.manifiesto-texto{overflow-wrap:anywhere;}.manifiesto-numeros{grid-template-columns:1fr 1fr;gap:.8rem;}.numero-card{min-width:0;padding:1.2rem;}.numero-big{font-size:2rem;}.footer-links{flex-wrap:wrap;gap:.8rem 1.2rem;}}
+</style>
+
+
+<!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/responsabilidad-social/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/responsabilidad-social/"><link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/responsabilidad-social/"><link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/responsabilidad-social/"><link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/responsabilidad-social/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/responsabilidad-social/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
+</head>
+<body>
+
+<nav>
+  <a href="../" class="nav-logo">
+    <img src="../../images/logo.jpg" alt="Anteros Legal" onerror="this.style.display='none'">
+    <span class="nav-logo-text">Anteros Legal</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../">Accueil</a></li>
+    <li><a href="../../la-firma/">Le Cabinet (ES)</a></li>
+    <li><a href="../#servicios">Services</a></li>
+    <li><a href="./">Responsabilité sociale</a></li>
+    <li><a href="../prensa/">Presse</a></li>
+    <li><a href="../#contacto" class="nav-cta">Prendre rendez-vous</a></li>
+  </ul>
+
+
+<!-- i18n:switch --><div class="lang-mini" role="navigation" aria-label="Idioma / Language"><a href="../../responsabilidad-social/" hreflang="es" lang="es">ES</a><a href="../../en/responsabilidad-social/" hreflang="en" lang="en">EN</a><a href="../../pt/responsabilidad-social/" hreflang="pt" lang="pt">PT</a><a href="./" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="../../ht/responsabilidad-social/" hreflang="ht" lang="ht">KREYÒL</a></div><!-- /i18n:switch -->
+</nav>
+
+<div class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-eyebrow">Responsabilité sociale</div>
+      <h1>Communauté, leadership<br>et <em>impact social</em></h1>
+      <p class="hero-desc">L’accès à la justice ne devrait dépendre ni de l’argent que l’on a ni du pays d’où l’on vient. Depuis 2016, nous construisons une communauté avec des personnes migrantes, des organisations sociales et des universités, et nous mettons les données publiques au service de tous.</p>
+    </div>
+    <div>
+      <p class="hero-quote">« La loi existe pour protéger les personnes. Quand elle manque à ce but, c’est notre devoir professionnel de le lui rappeler. »<br><br><span style="font-size:0.8rem;font-style:normal;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,240,232,0.4);">— José Manuel Simons</span></p>
+    </div>
+  </div>
+</div>
+
+<section class="manifiesto">
+  <div class="section-label">Notre position</div>
+  <div class="manifiesto-grid">
+    <div class="manifiesto-texto">
+      <h2>Pourquoi nous faisons<br><em>cela</em></h2>
+      <p>La migration n’est pas qu’une démarche juridique. C’est une décision de vie prise dans une incertitude extrême. Qui migre laisse derrière lui un réseau de soutien, une langue du quotidien, une identité construite. Il arrive dans un système nouveau, avec des règles que personne ne lui a expliquées.</p>
+      <p>Chez Anteros Legal, <strong>nous n’y voyons pas une statistique</strong>. Nous y voyons une responsabilité. Toute personne confrontée au système migratoire chilien mérite une information claire, un accès réel et une représentation digne, quelle que soit sa situation financière.</p>
+      <p>La responsabilité sociale n’est pas une campagne marketing. C’est la raison pour laquelle José Manuel a fondé ce cabinet à Punta Arenas, à l’extrême sud du continent, là où l’État arrive tard et où les avocats spécialisés arrivent encore moins.</p>
+    </div>
+    <div class="manifiesto-numeros">
+      <div class="numero-card"><div class="numero-big">10</div><div class="numero-label">Années de présence au Chili</div></div>
+      <div class="numero-card"><div class="numero-big">+1.000</div><div class="numero-label">Personnes accompagnées</div></div>
+      <div class="numero-card"><div class="numero-big">Pro<br>Bono</div><div class="numero-label">Dossiers gratuits pour des familles vulnérables</div></div>
+      <div class="numero-card"><div class="numero-big">2</div><div class="numero-label">Rapports publics et gratuits</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="trayectoria" id="trayectoria">
+<div class="section-label">Parcours social</div>
+<h2>Un leadership construit<br><em>en communauté</em></h2>
+<p class="tray-intro">Avant d’être un cabinet, Anteros Legal a été un travail communautaire : une organisation fondée, des réseaux régionaux, des salles de classe et des données ouvertes. Voici le chemin.</p>
+<ol class="tray-lista">
+<li class="tray-item"><div class="tray-fecha">Nov. 2026</div><div><h3>Expediente Migratorio 2026 <span class="tray-tag">Données ouvertes</span></h3><p>42 réponses de 35 organismes de l’État sur la migration, publiées gratuitement et librement réutilisables en citant la source, pour les journalistes, le monde universitaire, les autorités et la communauté.</p><a href="../../expediente/">Lire le rapport (ES)</a></div></li>
+<li class="tray-item"><div class="tray-fecha">Nov. 2026</div><div><h3>VIIIes Journées chiliennes de droit antarctique <span class="tray-tag">Réflexion</span></h3><p>Intervention sur la gouvernance de l’Antarctique à l’horizon 2048 : un leadership régional pensé depuis Magallanes.</p><a href="https://youtu.be/Tfa7gevNbJE" target="_blank" rel="noopener">Voir l’intervention</a></div></li>
+<li class="tray-item"><div class="tray-fecha">Oct. 2026</div><div><h3>Université de Magallanes <span class="tray-tag">Formation</span></h3><p>Cours d’analyse d’un cas migratoire pour des étudiants, à partir d’un cas réel anonymisé.</p></div></li>
+<li class="tray-item"><div class="tray-fecha">Avr. 2026</div><div><h3>Barómetro Emprendedor 2026 <span class="tray-tag">Données ouvertes</span></h3><p>Premier rapport gratuit avec des données juridiques et migratoires pour les entrepreneurs de Magallanes, à partir du Service national des migrations, de l’enquête CASEN et de l’OIM Chili.</p><a href="../../barometro/">Découvrir le Barómetro (ES)</a></div></li>
+<li class="tray-item"><div class="tray-fecha">2024</div><div><h3>Réseau régional de protection des personnes LGBTQIA+ réfugiées et migrantes <span class="tray-tag">Réseau régional</span></h3><p>Membre du réseau des Amériques coordonné par Caribe Afirmativo, en tant que président et directeur juridique de Migración Diversa.</p><a href="https://caribeafirmativo.lgbt/wp-content/uploads/2024/10/directorio-digital-encuentro-red-MH.pdf" target="_blank" rel="noopener">Voir l’annuaire</a></div></li>
+<li class="tray-item"><div class="tray-fecha">Déc. 2021</div><div><h3>Vergara 240 · Université Diego Portales <span class="tray-tag">Prise de parole</span></h3><p>Entretien sur l’absence de perspective migratoire dans les politiques publiques.</p><a href="https://vergara240.udp.cl/doble-discriminacion-la-lucha-de-la-comunidad-migrante-lgbtiq-en-chile/" target="_blank" rel="noopener">Lire l’article</a></div></li>
+<li class="tray-item"><div class="tray-fecha">Sept. 2021</div><div><h3>Revista Sur · Chile a Todo Color <span class="tray-tag">Prise de parole</span></h3><p>Invité de l’émission sur la migration, l’asile et l’interculturalité, aux côtés de l’universitaire Caterine Galaz (Université du Chili).</p><a href="https://www.revistasur.cl/revistasur.cl/2021/09/chile-a-todo-color-migracion-refugio-interculturalidad-y-comunidad-lgbti/" target="_blank" rel="noopener">Voir l’émission</a></div></li>
+<li class="tray-item"><div class="tray-fecha">Mars 2021</div><div><h3>Table ronde CADEF <span class="tray-tag">Communauté</span></h3><p>Intervenant sur la crise migratoire, le droit de migrer et la protection des personnes réfugiées et migrantes.</p></div></li>
+<li class="tray-item"><div class="tray-fecha">Sept. 2019</div><div><h3>HCR et FASIC · Formation sur la mobilité humaine <span class="tray-tag">Formation</span></h3><p>Intervenant lors d’une journée de formation pour les organisations de la société civile à Santiago.</p><a href="https://www.ongces.cl/2019/09/fasic-acoge-a-la-diversidad-sexual-refugiada-y-migrante/" target="_blank" rel="noopener">Voir l’article</a></div></li>
+<li class="tray-item"><div class="tray-fecha">2019</div><div><h3>Cofondateur de Migración Diversa <span class="tray-tag">Leadership</span></h3><p>ONG qui conseille et accompagne les personnes migrantes LGBTIQ+ au Chili, membre du Réseau national des personnes réfugiées et migrantes LGBTQ+.</p></div></li>
+<li class="tray-item"><div class="tray-fecha">2016</div><div><h3>Arrêt 1187/2016 · Chambre constitutionnelle du Venezuela <span class="tray-tag">Impact</span></h3><p>A porté et gagné l’affaire qui a reconnu un enfant comme fils de ses deux mères : une jurisprudence pour les familles LGBTIQ+ vénézuéliennes.</p></div></li>
+</ol>
+</section>
+
+<section class="mentor">
+  <div class="section-label">Contribution à l’écosystème régional</div>
+  <h2>Mentor Austral<br>Magallanes <em>2026</em></h2>
+  <div class="mentor-grid">
+    <div class="mentor-imagen">
+      <img src="../../images/netmentora.jpg" alt="Programme Mentor Austral Magallanes 2026" onerror="this.style.display='none'">
+      <div class="mentor-imagen-caption">
+        <strong>Programme Mentor Austral 2026</strong><br> Accompagnement des entrepreneurs et des entreprises de la région
+      </div>
+    </div>
+    <div class="mentor-texto">
+      <div class="mentor-badge">Initiative institutionnelle active</div>
+      <p>En 2026, <strong>Anteros Legal a été sélectionné comme mentor du Programme Mentor Austral Magallanes</strong>, une initiative régionale qui réunit Netmentora, HUB FPYME, l’Université Santo Tomás et ZonAustral, avec le soutien de la CORFO.</p>
+      <p>Notre rôle dans le programme a un objectif clair : accompagner les <em>entrepreneurs migrants</em> et les <em>entreprises qui emploient du personnel étranger</em> à Magallanes.</p>
+      <p>Nous pensons que <strong>la responsabilité sociale consiste aussi à soutenir les entreprises qui font vivre des familles</strong>. Il ne s’agit pas seulement de défendre des droits individuels ; il s’agit aussi de prendre soin de l’écosystème économique qui permet aux personnes migrantes et aux entreprises locales de continuer à bâtir, ensemble, une région plus prospère.</p>
+
+      <div class="mentor-socios">
+        <div class="mentor-socios-label">Le réseau institutionnel du programme</div>
+        <div class="mentor-socios-lista">
+          <span class="mentor-socio">Netmentora</span> <span class="mentor-socio">HUB FPYME</span> <span class="mentor-socio">Université Santo Tomás</span> <span class="mentor-socio">ZonAustral</span> <span class="mentor-socio">CORFO</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mentor-barometro">
+    <div class="mentor-barometro-texto">
+      <h3>Barómetro Emprendedor <em>2026</em></h3>
+      <p>Notre contribution publique à la communauté entrepreneuriale et migrante de Magallanes : le premier rapport régional avec des données juridiques et migratoires pour les entrepreneurs. Gratuit. Données de sources officielles.</p>
+    </div>
+    <a href="../../barometro/" class="btn-dorado">Découvrir le Barómetro (ES) →</a>
+  </div>
+</section>
+
+<section class="iniciativas">
+  <div class="section-label">Ce que nous faisons</div>
+  <h2>Initiatives <em>en cours</em></h2>
+  <div class="iniciativas-grid">
+    <div class="iniciativa-card">
+      <div class="ini-icon">🌿</div>
+      <span class="ini-tag">Partenariat actif</span>
+      <h3>Organisations sociales</h3>
+      <p>Une collaboration continue avec des organisations sociales qui accompagnent des communautés vénézuéliennes, migrantes et LGBTIQ+ en situation de vulnérabilité, au Chili et dans la région. Nous apportons une orientation juridique gratuite, des ateliers sur les droits et une représentation dans les cas urgents.</p>
+    </div>
+    <div class="iniciativa-card">
+      <div class="ini-icon">🎓</div>
+      <span class="ini-tag">Université</span>
+      <h3>Enseigner avec un but</h3>
+      <p>Cours et ateliers de droit des migrations pour les étudiants, comme l’analyse de cas à l’Université de Magallanes, pour partager un savoir tiré de la pratique.</p>
+    </div>
+    <div class="iniciativa-card">
+      <div class="ini-icon">⚖️</div>
+      <span class="ini-tag">Pro Bono</span>
+      <h3>Dossiers pro bono</h3>
+      <p>Une partie de notre capacité mensuelle est réservée à des dossiers gratuits : victimes d’expulsions arbitraires, familles avec des mineurs en danger et personnes confrontées à des procédures migratoires sans aucune représentation.</p>
+    </div>
+    <div class="iniciativa-card">
+      <div class="ini-icon">📢</div>
+      <span class="ini-tag">Éducation</span>
+      <h3>Ateliers sur les droits des migrants</h3>
+      <p>Des ateliers sur place et en ligne où nous expliquons en langage simple les droits de toute personne migrante au Chili : santé, éducation, travail, régularisation. Gratuits. Pour qui en a besoin.</p>
+    </div>
+    <div class="iniciativa-card">
+      <div class="ini-icon">📰</div>
+      <span class="ini-tag">Information</span>
+      <h3>Contenu juridique gratuit</h3>
+      <p>Guides, ebooks et contenus sur les réseaux qui expliquent les démarches migratoires dans un langage accessible. Objectif : qu’aucun migrant ne prenne une décision juridique faute d’information. Plus de 500 000 impressions en 2025.</p>
+    </div>
+    <div class="iniciativa-card">
+      <div class="ini-icon">🤝</div>
+      <span class="ini-tag">Réseau</span>
+      <h3>Réseau d’orientation d’urgence</h3>
+      <p>Nous nous coordonnons avec des organisations sociales, des consulats et des organismes publics pour repérer les cas urgents. Quand nous ne pouvons pas intervenir directement, nous veillons à ce que quelqu’un le fasse.</p>
+    </div>
+  </div>
+</section>
+
+<section class="principios">
+  <div class="section-label">Ce qui nous guide</div>
+  <h2>Des principes que nous ne <em>négocions pas</em></h2>
+  <div class="principios-grid">
+    <div class="principio"><div class="principio-num">01</div><h3>Dignité</h3><p>Chacun mérite d’être reçu avec le même respect, quelle que soit sa situation migratoire ou sa capacité à payer.</p></div>
+    <div class="principio"><div class="principio-num">02</div><h3>Clarté</h3><p>Le langage juridique ne devrait pas être une barrière. Nous expliquons les droits dans une langue que la personne comprend.</p></div>
+    <div class="principio"><div class="principio-num">03</div><h3>Accès</h3><p>La justice ne devrait pas avoir de droit d’entrée. Nous réservons des capacités à ceux qui ne peuvent pas payer.</p></div>
+    <div class="principio"><div class="principio-num">04</div><h3>Impact</h3><p>Nous mesurons le succès au changement réel dans la vie des gens, pas aux affaires gagnées sur le papier.</p></div>
+  </div>
+</section>
+
+<section class="alianzas">
+  <div class="section-label">Nous collaborons avec</div>
+  <h2>Partenariats et <em>liens</em></h2>
+  <div class="alianzas-lista">
+    <div class="alianza-item"><div class="alianza-nombre">ONG de migrants et LGBTIQ+</div><p class="alianza-desc">Organisations sociales qui accompagnent les communautés migrantes et les personnes LGBTIQ+. Partenariat d’orientation juridique gratuite et de représentation dans les cas urgents.</p></div>
+    <div class="alianza-item"><div class="alianza-nombre">Universités et instituts</div><p class="alianza-desc">Collaboration universitaire pour la formation en droit des migrations. Ateliers pour les étudiants en droit et activités d’extension universitaire.</p></div>
+    <div class="alianza-item"><div class="alianza-nombre">Autres avocats</div><p class="alianza-desc">Participation active avec d’autres avocats pour promouvoir la formation, préserver l’éthique professionnelle et entretenir un réseau de soutien pour un exercice responsable du droit.</p></div>
+    <div class="alianza-item"><div class="alianza-nombre">Consulats d’Amérique latine</div><p class="alianza-desc">Coordination avec les consulats du Venezuela, de Colombie, du Pérou et de Bolivie pour orienter les cas urgents et guider les nouveaux arrivants.</p></div>
+    <div class="alianza-item"><div class="alianza-nombre">HCR Chili</div><p class="alianza-desc">Coordination dans les dossiers d’asile et de protection internationale. Orientation des cas nécessitant une protection particulière au titre de la Convention de Genève.</p></div>
+    <div class="alianza-item"><div class="alianza-nombre">Municipalités et fondations</div><p class="alianza-desc">Collaboration à des programmes d’intégration et à des ateliers sur les droits des personnes migrantes.</p></div>
+  </div>
+</section>
+
+<section class="compromiso">
+  <div class="compromiso-inner">
+    <div>
+      <h2>Besoin d’aide sans<br>pouvoir payer un avocat ?</h2>
+      <p>Si vous êtes en situation de vulnérabilité (expulsion imminente, famille en danger, mineurs sans papiers), écrivez-nous. Nous étudions chaque cas et, s’il entre dans notre capacité pro bono, nous vous accompagnons gratuitement. Sinon, nous vous orientons vers quelqu’un qui peut le faire.</p>
+    </div>
+    <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-dark" target="_blank">Nous écrire →</a>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Anteros Legal — Punta Arenas, Chile</span>
+  <div class="footer-links">
+    <a href="../">Accueil</a> <a href="../../la-firma/">Le Cabinet (ES)</a> <a href="../#servicios">Services</a> <a href="../prensa/">Presse</a> <a href="../#contacto">Contact</a> <a href="../../privacidad/">Confidentialité (ES)</a>
+  </div>
+</footer>
+</body>
+</html>

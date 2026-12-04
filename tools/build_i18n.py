@@ -19,8 +19,8 @@ FLOAT = re.search(r'<!-- WhatsApp Float -->.*?</a>', src, flags=re.S).group(0)
 
 WA = 'https://wa.me/56948920125'
 CAL = 'https://calendly.com/anteroslegal'
-SV_LINKS = ['../servicios/#tab-personas', '../servicios/#tab-personas', '../servicios/#denuncia-demora',
-            '../servicios/#tab-personas', '../servicios/#tab-venezuela', '../servicios/#tab-empresas']
+SV_LINKS = ['servicios/#tab-personas', 'servicios/#tab-personas', 'servicios/#denuncia-demora',
+            'servicios/#tab-personas', 'servicios/#tab-venezuela', 'servicios/#tab-empresas']
 PRESS = ['La Prensa Austral', 'Radio Polar', 'ITV Patagonia', 'Urgente.cl', 'Ovejero Noticias']
 
 
@@ -51,9 +51,9 @@ def page(l):
         </div>
       </div>
     </div>''' for q, n, r in t['t'])
-    press = '\n'.join(f'    <a href="../prensa/">{p}</a>' for p in PRESS)
+    press = '\n'.join(f'    <a href="prensa/">{p}</a>' for p in PRESS)
     about = '\n'.join(f'      <p>{p}</p>' for p in t['about_p'])
-    cards = '\n'.join(f'''    <a class="servicio-card sv-card-link" href="{SV_LINKS[i]}" hreflang="es">
+    cards = '\n'.join(f'''    <a class="servicio-card sv-card-link" href="{SV_LINKS[i]}">
       <div class="servicio-num">{i + 1:02d}</div>
       <h3>{h}</h3>
       <p>{d}</p>
@@ -97,8 +97,9 @@ def page(l):
   </a>
   <ul class="nav-links">
     <li><a href="#firma">{t["nav_firm"]}</a></li>
-    <li><a href="#servicios">{t["nav_services"]}</a></li>
-    <li><a href="../prensa/" hreflang="es">{t["nav_press"]}</a></li>
+    <li><a href="servicios/">{t["nav_services"]}</a></li>
+    <li><a href="responsabilidad-social/">{t["nav_rs"]}</a></li>
+    <li><a href="prensa/">{t["nav_press"]}</a></li>
     <li class="nav-wa-li"><a href="{WA}" class="nav-wa" target="_blank" rel="noopener">{WA_SVG}+56 9 4892 0125</a></li>
     <li><a href="#contacto" class="nav-cta">{t["nav_cta"]}</a></li>
   </ul>
@@ -199,7 +200,7 @@ def page(l):
   <div class="sv-grid">
 {cards}
   </div>
-  <p class="sv-mas"><a href="../servicios/" hreflang="es" class="btn-secondary">{t["s_all"]}</a></p>
+  <p class="sv-mas"><a href="servicios/" class="btn-secondary">{t["s_all"]}</a></p>
 </section>
 
 <section class="faq-section" id="preguntas">
@@ -259,8 +260,9 @@ def page(l):
     <div class="footer-col">
       <h4>Anteros Legal</h4>
       <a href="#firma">{t["nav_firm"]}</a>
-      <a href="#servicios">{t["nav_services"]}</a>
-      <a href="../prensa/" hreflang="es">{t["nav_press"]}</a>
+      <a href="servicios/">{t["nav_services"]}</a>
+      <a href="responsabilidad-social/">{t["nav_rs"]}</a>
+      <a href="prensa/">{t["nav_press"]}</a>
       <a href="#contacto">{t["c_label"]}</a>
     </div>
     <div class="footer-col">

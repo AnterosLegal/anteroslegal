@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sèvis jiridik | Anteros Legal</title>
+<meta name="description" content="Sèvis jiridik Anteros Legal: Dyagnostik Express, regilarizasyon, defans imigrasyon, konfòmite pou antrepriz ak Anteros Asesor, konsèy jiridik chak mwa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--negro:#0a0a0a;--marfil:#f5f0e8;--dorado:#b8963e;--dorado-oscuro:#8a6f2d;--gris:#5a5a5a;--gris-claro:#e8e4dc;--blanco:#fafaf7;--verde:#2d5a3d;--verde-claro:#e8f0eb;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'DM Sans',sans-serif;background:var(--blanco);color:var(--negro);overflow-x:hidden;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.2rem 4%;background:rgba(250,250,247,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(184,150,62,0.15);}
+  .nav-logo{display:flex;align-items:center;gap:0.7rem;text-decoration:none;color:var(--negro);}
+  .nav-logo img{height:38px;}
+  .nav-logo-text{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;letter-spacing:0.05em;}
+  .nav-links{display:flex;gap:2rem;list-style:none;}
+  .nav-links a{text-decoration:none;color:var(--gris);font-size:0.83rem;letter-spacing:0.08em;text-transform:uppercase;transition:color 0.2s;}
+  .nav-links a:hover{color:var(--dorado);}
+  .nav-cta{background:var(--negro);color:var(--marfil)!important;padding:0.5rem 1.2rem;border-radius:2px;}
+
+  .hero{min-height:55vh;background:var(--negro);display:flex;align-items:flex-end;padding:8rem 7% 4rem;position:relative;overflow:hidden;}
+  .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,rgba(184,150,62,0.12) 0%,transparent 60%);}
+  .hero-content{position:relative;z-index:2;}
+  .hero-label{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--dorado);margin-bottom:1.2rem;display:flex;align-items:center;gap:0.8rem;}
+  .hero-label::before{content:'';width:30px;height:1px;background:var(--dorado);}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:300;line-height:1.1;color:var(--marfil);margin-bottom:1rem;}
+  .hero h1 em{font-style:italic;color:var(--dorado);}
+  .hero p{color:rgba(245,240,232,0.65);font-size:0.95rem;line-height:1.7;max-width:500px;}
+
+  /* DIAGNÓSTICO EXPRESS - bloque destacado pre-tabs */
+  .diagnostico-hero{background:var(--marfil);padding:4.5rem 7%;border-bottom:1px solid var(--gris-claro);}
+  .diag-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:4rem;align-items:center;max-width:1400px;margin:0 auto;}
+  .diag-eyebrow{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--dorado);margin-bottom:1rem;display:flex;align-items:center;gap:0.8rem;font-weight:600;}
+  .diag-eyebrow::before{content:'';width:30px;height:1px;background:var(--dorado);}
+  .diag-titulo{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,2.8rem);font-weight:300;line-height:1.15;margin-bottom:1.2rem;color:var(--negro);}
+  .diag-titulo em{font-style:italic;color:var(--dorado);}
+  .diag-desc{color:var(--gris);line-height:1.75;margin-bottom:1.8rem;font-size:0.98rem;}
+  .diag-features{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.5rem;margin-bottom:2rem;}
+  .diag-feature{display:flex;align-items:flex-start;gap:0.7rem;font-size:0.86rem;color:var(--negro);line-height:1.5;}
+  .diag-feature::before{content:'—';color:var(--dorado);font-weight:600;flex-shrink:0;}
+  .diag-cta-row{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;}
+  .btn-primary{display:inline-flex;align-items:center;gap:0.5rem;background:var(--negro);color:var(--marfil);padding:1rem 2.2rem;text-decoration:none;font-size:0.82rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:all 0.3s;}
+  .btn-primary:hover{background:var(--dorado);color:var(--negro);}
+  .diag-precio-box{background:var(--negro);color:var(--marfil);padding:2.5rem 2.2rem;border-radius:2px;text-align:center;position:relative;border:1px solid var(--dorado);}
+  .diag-precio-box::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--dorado);}
+  .diag-precio-label{font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--dorado);margin-bottom:0.8rem;}
+  .diag-precio{font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:300;line-height:1;color:var(--marfil);margin-bottom:0.4rem;}
+  .diag-precio-clp{font-size:0.85rem;color:rgba(245,240,232,0.5);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.5rem;}
+  .diag-precio-bullets{text-align:left;font-size:0.82rem;color:rgba(245,240,232,0.8);line-height:1.7;border-top:1px solid rgba(184,150,62,0.25);padding-top:1.2rem;margin-top:0.5rem;}
+  .diag-precio-bullets div{margin-bottom:0.4rem;display:flex;gap:0.5rem;align-items:flex-start;}
+  .diag-precio-bullets div::before{content:'·';color:var(--dorado);font-weight:bold;}
+
+  /* TABS */
+  .tabs-section{background:var(--blanco);}
+  .tabs-intro{padding:3rem 7% 1rem;}
+  .tabs-intro h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.4rem;}
+  .tabs-intro h2 em{font-style:italic;color:var(--dorado);}
+  .tabs-intro p{color:var(--gris);font-size:0.92rem;max-width:600px;}
+  .tabs-nav{display:flex;border-bottom:2px solid var(--gris-claro);padding:0 7%;background:var(--marfil);overflow-x:auto;}
+  .tab-btn{background:none;border:none;cursor:pointer;padding:1rem 1.8rem;font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gris);border-bottom:2px solid transparent;margin-bottom:-2px;transition:all 0.2s;white-space:nowrap;}
+  .tab-btn.active{color:var(--negro);border-bottom-color:var(--dorado);}
+  .tab-btn:hover{color:var(--negro);}
+
+  .tab-panel{display:none;padding:4rem 7%;}
+  .tab-panel.active{display:block;}
+  .tab-panel .diagnostico-hero{margin:2.5rem 0 0;}
+  #tab-planes.active{padding:0;}
+
+  .panel-intro{max-width:600px;margin-bottom:3rem;}
+  .panel-intro h2{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;margin-bottom:0.8rem;}
+  .panel-intro h2 em{font-style:italic;color:var(--dorado);}
+  .panel-intro p{color:var(--gris);line-height:1.7;}
+
+  .servicios-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5px;background:var(--gris-claro);}
+  .servicio-card{background:var(--blanco);padding:2rem;position:relative;overflow:hidden;transition:background 0.3s;}
+  .servicio-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:transparent;transition:0.3s;}
+  .servicio-card:hover{background:var(--marfil);}
+  .servicio-card:hover::before{background:var(--dorado);}
+  .s-num{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:var(--gris-claro);line-height:1;margin-bottom:0.5rem;}
+  .s-badge{display:inline-block;font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;padding:0.25rem 0.7rem;border-radius:2px;margin-bottom:0.8rem;}
+  .badge-urgente{background:#fdf0e0;color:#8b5e1a;}
+  .badge-emergente{background:#e8f0f5;color:#1a4a6b;}
+  .badge-remoto{background:#e8f5ec;color:#1a5a30;}
+  .badge-empresas{background:#f0e8f5;color:#4a1a6b;}
+  .badge-diferenciador{background:#fff5d6;color:#7a5f0e;font-weight:600;}
+  .servicio-card h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;margin-bottom:0.5rem;line-height:1.3;}
+  .servicio-card p{font-size:0.83rem;color:var(--gris);line-height:1.6;margin-bottom:1.2rem;}
+  .btn-contratar{display:inline-flex;align-items:center;gap:0.4rem;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--dorado);text-decoration:none;font-weight:500;transition:gap 0.2s;}
+  .btn-contratar:hover{gap:0.7rem;}
+  .btn-contratar::after{content:'→';}
+
+  /* ANTEROS ASESOR - sección destacada post-tabs */
+  .asesor{background:var(--negro);color:var(--marfil);padding:5.5rem 7%;position:relative;overflow:hidden;}
+  .asesor::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent 0%,var(--dorado) 50%,transparent 100%);}
+  .asesor-header{max-width:780px;margin-bottom:3.5rem;}
+  .asesor-eyebrow{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--dorado);margin-bottom:1.2rem;display:flex;align-items:center;gap:0.8rem;font-weight:600;}
+  .asesor-eyebrow::before{content:'';width:30px;height:1px;background:var(--dorado);}
+  .asesor-header h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;color:var(--marfil);margin-bottom:1rem;line-height:1.15;}
+  .asesor-header h2 em{font-style:italic;color:var(--dorado);}
+  .asesor-header p{color:rgba(245,240,232,0.7);font-size:1rem;line-height:1.75;}
+  .asesor-frase{font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(245,240,232,0.55);font-size:1.1rem;margin-top:1.2rem;border-left:2px solid var(--dorado);padding-left:1.2rem;line-height:1.5;}
+
+  .planes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem;}
+  .plan{background:rgba(255,255,255,0.03);border:1px solid rgba(184,150,62,0.18);border-radius:3px;padding:2.2rem 1.8rem;position:relative;transition:all 0.3s;display:flex;flex-direction:column;}
+  .plan:hover{background:rgba(255,255,255,0.06);border-color:rgba(184,150,62,0.4);transform:translateY(-3px);}
+  .plan-destacado{background:linear-gradient(180deg,rgba(184,150,62,0.08) 0%,rgba(184,150,62,0.02) 100%);border-color:var(--dorado);border-width:1.5px;}
+  .plan-destacado::before{content:'Recomendado';position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--dorado);color:var(--negro);font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;padding:0.35rem 1rem;border-radius:2px;}
+  .plan-nivel{font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--dorado);font-weight:600;margin-bottom:0.5rem;}
+  .plan-nombre{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:400;color:var(--marfil);margin-bottom:0.4rem;line-height:1.1;}
+  .plan-precio{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:var(--marfil);line-height:1;margin-bottom:0.2rem;}
+  .plan-precio .moneda{font-size:1rem;color:var(--dorado);vertical-align:top;margin-right:0.1rem;}
+  .plan-periodo{font-size:0.78rem;color:rgba(245,240,232,0.45);letter-spacing:0.05em;margin-bottom:1.3rem;}
+  .plan-desc{font-size:0.82rem;color:rgba(245,240,232,0.65);line-height:1.55;margin-bottom:1.3rem;padding-bottom:1.2rem;border-bottom:1px solid rgba(184,150,62,0.15);min-height:60px;}
+  .plan-features{list-style:none;padding:0;margin:0 0 1.8rem 0;flex-grow:1;}
+  .plan-features li{font-size:0.83rem;color:rgba(245,240,232,0.85);line-height:1.55;padding-left:1.2rem;position:relative;margin-bottom:0.7rem;}
+  .plan-features li::before{content:'—';color:var(--dorado);position:absolute;left:0;font-weight:600;}
+  .plan-features li.incluido-todo{color:var(--dorado);font-style:italic;font-weight:500;margin-bottom:0.9rem;padding-bottom:0.6rem;border-bottom:1px dashed rgba(184,150,62,0.2);}
+  .plan-features li.incluido-todo::before{content:'+';font-size:1.1rem;}
+  .plan-cta{display:inline-flex;align-items:center;gap:0.5rem;background:transparent;border:1px solid var(--dorado);color:var(--dorado);padding:0.85rem 1.5rem;text-decoration:none;font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:all 0.3s;justify-content:center;text-align:center;}
+  .plan-cta:hover{background:var(--dorado);color:var(--negro);}
+  .plan-cta-destacada{background:var(--dorado);color:var(--negro);}
+  .plan-cta-destacada:hover{background:var(--marfil);border-color:var(--marfil);}
+
+  .asesor-nota{text-align:center;margin-top:3rem;color:rgba(245,240,232,0.55);font-size:0.85rem;font-style:italic;}
+  .asesor-nota a{color:var(--dorado);text-decoration:none;border-bottom:1px solid rgba(184,150,62,0.3);cursor:pointer;}
+
+  /* PROCESO */
+  .proceso{background:var(--marfil);padding:5rem 7%;}
+  .proceso .label{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--dorado);display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;}
+  .proceso .label::before{content:'';width:30px;height:1px;background:var(--dorado);}
+  .proceso h2{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--negro);margin-bottom:3rem;}
+  .proceso h2 em{font-style:italic;color:var(--dorado);}
+  .pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+  .paso{padding:2rem;border-right:1px solid var(--gris-claro);}
+  .paso:last-child{border:none;}
+  .paso-n{font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:300;color:rgba(184,150,62,0.3);line-height:1;margin-bottom:0.8rem;}
+  .paso h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--negro);margin-bottom:0.5rem;}
+  .paso p{font-size:0.8rem;color:var(--gris);line-height:1.6;}
+
+  /* CTA */
+  .cta{background:var(--dorado);padding:4rem 7%;}
+  .cta-inner{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;}
+  .cta h2{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--negro);}
+  .cta p{color:rgba(10,10,10,0.65);margin-top:0.5rem;font-size:0.9rem;max-width:500px;}
+  .btn-dark{display:inline-flex;align-items:center;gap:0.5rem;background:var(--negro);color:var(--marfil);padding:0.9rem 2rem;text-decoration:none;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;border-radius:2px;transition:all 0.3s;white-space:nowrap;}
+  .btn-dark:hover{background:var(--blanco);color:var(--negro);}
+
+  footer{background:#060606;color:#555;padding:2rem 7%;display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;flex-wrap:wrap;gap:1rem;}
+  footer a{color:#444;text-decoration:none;}
+  footer a:hover{color:var(--dorado);}
+  .footer-links{display:flex;gap:1.5rem;}
+
+  @media(max-width:900px){
+    .nav-links{display:none;}
+    .pasos{grid-template-columns:1fr 1fr;}
+    .cta-inner{flex-direction:column;align-items:flex-start;}
+    .tab-panel{padding:3rem 5%;}
+    .hero{padding:8rem 5% 3rem;}
+    .diagnostico-hero{padding:3.5rem 5%;}
+    .diag-grid{grid-template-columns:1fr;gap:2.5rem;}
+    .diag-features{grid-template-columns:1fr;}
+    .asesor{padding:4rem 5%;}
+    .planes{grid-template-columns:1fr;}
+    .plan-destacado{order:-1;}
+    .proceso{padding:3.5rem 5%;}
+  }
+  /* Denuncia por Demora Administrativa: bloque destacado dentro de Defensa */
+  #denuncia-demora{padding:3rem;margin-top:2.5rem;border:1px solid var(--gris-claro);}
+  @media(max-width:900px){#denuncia-demora{padding:2rem 1.2rem;}}
+
+  /* ---- PRODUCTOS ---- */
+  .producto-card {
+    background: #111; display: flex; flex-direction: column;
+    transition: background 0.3s;
+  }
+  .producto-card:hover { background: #161616; }
+  .producto-card--destacado { position: relative; }
+  .producto-card--destacado::before {
+    content: '⭐ Más vendido';
+    position: absolute; top: 1rem; left: 1rem;
+    background: var(--dorado); color: var(--negro);
+    font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase;
+    padding: 0.25rem 0.6rem; border-radius: 2px; z-index: 2;
+  }
+  .producto-img-wrap {
+    position: relative; overflow: hidden;
+    background: #1a1a1a; aspect-ratio: 4/3;
+  }
+  .producto-img-wrap img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 0.4s;
+  }
+  .producto-card:hover .producto-img-wrap img { transform: scale(1.04); }
+  .producto-badge {
+    position: absolute; top: 0.8rem; right: 0.8rem;
+    background: rgba(10,10,10,0.85); color: var(--marfil);
+    font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase;
+    padding: 0.25rem 0.6rem; border-radius: 2px;
+  }
+  .producto-badge--gold { background: var(--dorado); color: var(--negro); }
+  .producto-body { padding: 1.5rem; display: flex; flex-direction: column; flex: 1; }
+  .producto-titulo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem; font-weight: 500; color: var(--marfil);
+    line-height: 1.35; margin-bottom: 0.6rem;
+  }
+  .producto-desc { font-size: 0.8rem; color: #888; line-height: 1.6; flex: 1; margin-bottom: 1.2rem; }
+  .producto-precio { margin-bottom: 1rem; }
+  .precio-clp {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem; font-weight: 500; color: var(--dorado); line-height: 1;
+  }
+  .precio-clp small { font-size: 0.75rem; font-family: 'DM Sans', sans-serif; font-weight: 400; color: #888; }
+  .precio-usd { font-size: 0.72rem; color: #666; letter-spacing: 0.05em; }
+  .btn-comprar {
+    display: inline-flex; align-items: center; justify-content: center;
+    background: var(--dorado); color: var(--negro);
+    padding: 0.7rem 1.2rem; text-decoration: none;
+    font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500;
+    border-radius: 2px; transition: all 0.2s; text-align: center;
+  }
+  .btn-comprar:hover { background: #cfae5a; transform: translateY(-1px); }
+  .portada-tipo {
+    position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 1.4rem; background: linear-gradient(160deg, #1c1a14 0%, #0a0a0a 70%);
+    border-bottom: 1px solid rgba(184,150,62,0.25);
+  }
+  .portada-tipo small { font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--dorado); margin-bottom: 0.5rem; }
+  .portada-tipo strong { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.5rem; line-height: 1.15; color: var(--marfil); }
+  .portada-tipo strong em { color: var(--dorado); }
+  .producto-img-wrap img.sobre-portada { position: relative; z-index: 1; }
+  #tab-recursos.active{background:var(--negro);}
+</style>
+
+
+<!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/servicios/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/servicios/"><link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/servicios/"><link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/servicios/"><link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/servicios/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/servicios/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
+</head>
+<body>
+<nav>
+  <a href="../" class="nav-logo">
+    <img src="../../images/logo.jpg" alt="Anteros Legal" onerror="this.style.display='none'">
+    <span class="nav-logo-text">Anteros Legal</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../">Akèy</a></li>
+    <li><a href="../../la-firma/">Kabinè a (ES)</a></li>
+    <li><a href="./">Sèvis</a></li>
+    <li><a href="../responsabilidad-social/">Responsablite sosyal</a></li>
+    <li><a href="../prensa/">Laprès</a></li>
+    <li><a href="../#contacto" class="nav-cta">Konsiltasyon</a></li>
+  </ul>
+
+
+<!-- i18n:switch --><div class="lang-mini" role="navigation" aria-label="Idioma / Language"><a href="../../servicios/" hreflang="es" lang="es">ES</a><a href="../../en/servicios/" hreflang="en" lang="en">EN</a><a href="../../pt/servicios/" hreflang="pt" lang="pt">PT</a><a href="../../fr/servicios/" hreflang="fr" lang="fr">FR</a><a href="./" hreflang="ht" lang="ht" aria-current="page">KREYÒL</a></div><!-- /i18n:switch -->
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <div class="hero-label">Domèn travay nou</div>
+    <h1>Solisyon jiridik<br>pou chak <em>etap</em></h1>
+    <p>Sèvis konplè pou moun, fanmi ak antrepriz. Randevou sou plas Punta Arenas ak Santiago, ak akonpayman a distans pou moun Amerik Latin. Nou sèvi moun an panyòl ak an angle.</p>
+  </div>
+</div>
+
+
+<!-- TABS -->
+<div class="tabs-section">
+  <div class="tabs-intro">
+    <h2>Domèn <em>travay nou</em></h2>
+    <p>Sèvis pa domèn. Si w deja konnen sa w bezwen, chèche l anba a. Si w poko sèten, kòmanse ak Dyagnostik Express la.</p>
+  </div>
+  <div class="tabs-nav">
+    <button class="tab-btn active" onclick="switchTab('personas',this)">Chili</button>
+    <button class="tab-btn" onclick="switchTab('venezuela',this)">Venezyela</button>
+    <button class="tab-btn" onclick="switchTab('latam',this)">Amerik Latin</button>
+    <button class="tab-btn" onclick="switchTab('empresas',this)">Antrepriz</button>
+    <button class="tab-btn" onclick="switchTab('planes',this)">Plan chak mwa</button>
+    <button class="tab-btn" onclick="switchTab('recursos',this)">Resous dijital</button>
+  </div>
+
+  <!-- PERSONAS -->
+  <div class="tab-panel active" id="tab-personas">
+    <div class="panel-intro">
+      <h2>Pou <em>moun ak fanmi</em></h2>
+      <p>Regilarizasyon imigrasyon, rezidans, reyinifikasyon fanmi ak natiralizasyon. Akonpayman konplè depi premye konsiltasyon an jiska desizyon an.</p>
+    </div>
+    <div class="servicios-grid">
+      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Anpil demann</span><h3>Rezidans tanporè (premye fwa)</h3><p>Pou Venezyelyen, Kolonbyen, Bolivyen ak lòt moun Amerik Latin ki fèk rive. Dyagnostik, dokiman ak depo devan Sèvis Nasyonal Migrasyon (SERMIG).</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Anpil demann</span><h3>Pwolongasyon rezidans tanporè</h3><p>Pou moun ki deja gen rezidans tanporè e ki dwe renouvle l. Nou gide w depi kòmansman jiska apwobasyon, pou w pa tonbe nan sitiyasyon iregilye.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Anpil demann</span><h3>Rezidans definitif</h3><p>Pou Venezyelyen ak lòt moun Amerik Latin ki gen 2 an oswa plis nan rezidans tanporè. Etap pou rete legalman nèt nan Chili.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Anpil demann</span><h3>Reyinifikasyon fanmi</h3><p>Fè fanmi w vin Chili. Nou fè demach la depi andedan oswa deyò peyi a. Sa gen ladan mari oswa madanm, pitit ak moun ki depann dirèkteman de ou.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demann ap grandi</span><h3>Natiralizasyon chilyen</h3><p>Pou moun ki bati lavi yo nan Chili. Gid konplè pou pwosesis la devan Ministè Enteryè a, ak swivi jiska desizyon an.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demann ap grandi</span><h3>Rezidans tanporè imanitè — Minè</h3><p>Pou timoun ak adolesan ki nan Chili. Pwosesis regilarizasyon espesyal ki santre sou enterè siperyè timoun nan.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+    </div>
+    <div style="height:3.5rem"></div>
+    <div class="panel-intro">
+      <h2>Defans &amp; <em>Ijans</em></h2>
+      <p>Reprezantasyon ekspè lè w fè fas ak gwo obstak administratif. Nou aji vit lè tan an kritik.</p>
+    </div>
+    <div class="servicios-grid">
+      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Ijans maksimòm</span><h3>Defans kont ekspilsyon administratif</h3><p>Si w resevwa yon lòd ekspilsyon, nou aji nan premye 24–72 èdtan yo. Yo te bay plis pase 23 000 lòd ekspilsyon an 2025 — pa tann.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Ijans WhatsApp</a></div>
+      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Anpil demann</span><h3>Rekou pwoteksyon</h3><p>Aksyon konstitisyonèl pou kanpe zak abitrè ki touche dwa fondamantal ou. Repons jidisyè rapid devan Kou Apèl la.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Anpil demann</span><h3>Apèl kont refi viza</h3><p>Si yo te refize viza w, nou revize desizyon an, nou idantifye erè yo e nou bati pi bon defans pou n chanje l.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Ijans maksimòm</span><h3>Abeyas kòpis (amparo)</h3><p>Pou ka arestasyon oswa restriksyon libète pou rezon imigrasyon. Aksyon imedya devan tribinal yo.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Ijans WhatsApp</a></div>
+      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demann ap grandi</span><h3>Defans nan pwosedi ekspilsyon</h3><p>Si gen yon pwosedi ki kòmanse men ki poko gen desizyon, nou aji anvan yo bay desizyon final la.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demann ap grandi</span><h3>Demann azil</h3><p>Pou moun k ap sibi pèsekisyon nan peyi yo. Akonpayman devan UNHCR (ACNUR) ak Ministè Enteryè a.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+    </div>
+
+    <!-- DENUNCIA POR DEMORA ADMINISTRATIVA -->
+    <div class="diagnostico-hero" id="denuncia-demora">
+      <div class="diag-grid">
+        <div>
+          <div class="diag-eyebrow">Demach ou gen plis pase 6 mwa ap tann</div>
+          <h2 class="diag-titulo">Plent pou <em>reta administratif</em></h2>
+          <p class="diag-desc">Lalwa fikse 6 mwa kòm delè maksimòm pou otorite a pran desizyon. Si viza tanporè w, rezidans definitif ou oswa natiralizasyon w depase delè sa a, nou fè yon plent fòmèl pou reta a e nou egzije yon repons, san nou pa ale nan tribinal toujou.</p>
+          <div class="diag-features">
+            <div class="diag-feature">Plent devan Sèvis Nasyonal Migrasyon an e, pou nasyonalite, devan Soukrè Enteryè a</div>
+            <div class="diag-feature">Swivi 5 jou travay lalwa bay pou yo reponn</div>
+            <div class="diag-feature">Sètifika ki montre pa gen desizyon ak demann pa Lwa Transparans</div>
+            <div class="diag-feature">Si yo pa reponn, prèv la pare pou yon rekou pwoteksyon</div>
+          </div>
+          <div class="diag-cta-row">
+            <a href="https://wa.me/56948920125?text=Hola%2C%20mi%20tr%C3%A1mite%20en%20Migraciones%20lleva%20m%C3%A1s%20de%206%20meses%20sin%20respuesta%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa." class="btn-primary" target="_blank" rel="noopener">Mwen vle fè plent pou reta a →</a>
+          </div>
+        </div>
+        <div>
+          <div class="diag-precio-box">
+            <div class="diag-precio-label">Pri</div>
+            <div class="diag-precio">$120.000</div>
+            <div class="diag-precio-clp">CLP · 50% peye davans</div>
+            <div class="diag-precio-bullets">
+              <div>Oswa 3 vèsman san enterè de $40 000</div>
+              <div>Viza tanporè, rezidans definitif oswa nasyonalite</div>
+              <div>Yo retire tout lajan an si apre sa ou bezwen rekou pwoteksyon an</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EMPRESAS -->
+  <div class="tab-panel" id="tab-empresas">
+    <div class="panel-intro">
+      <h2>Pou <em>antrepriz ak ti antrepriz</em></h2>
+      <p>Kreyasyon antrepriz, konfòmite imigrasyon pou antrepriz ak viza pou ekip ou. Si w ap chèche akonpayman chak mwa, gade onglè <strong>Plan chak mwa</strong> (Anteros Asesor).</p>
+    </div>
+    <div class="servicios-grid">
+      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-empresas">Anpil demann</span><h3>Kreyasyon antrepriz nan 48 èdtan</h3><p>SpA, EIRL, SRL oswa SA. Konstitisyon konplè, kòmansman aktivite ak RUT. Ideyal pou antreprenè migran ak fondatè etranje.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card" id="diagnostico"><div class="s-num">02</div><span class="s-badge badge-diferenciador">Dyagnostik Express</span><h3>Konfòmite imigrasyon pou antrepriz</h3><p>Nou fè odit anplwaye etranje w yo nan yon seyans 30 a 45 minit e, nan 48 èdtan travay, nou ba w yon rapò "limyè trafik" ak yon plan aksyon pou 30, 60 ak 90 jou, anvan yon enspeksyon oswa yon amann rive. <strong>$80 000</strong>, yo retire l si apre sa ou pran yon lòt sèvis.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-empresas">Anpil demann</span><h3>Viza ak kontra — Pou antrepriz</h3><p>Demach viza ki mare ak kontra travay pou antrepriz k ap anboche travayè migran espesifik.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Reyaktif</span><h3>Odit lè gen enspeksyon</h3><p>Sèvis reyaktif pou antrepriz Enspeksyon Travay, SERMIG oswa PDI deja notifye. Nou aji nan premye 48 èdtan yo.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Ijans WhatsApp</a></div>
+      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Sezonye</span><h3>Konfòmite sezonye — Touris Antatik</h3><p>Odit ak regilarizasyon pou antrepriz touris antatik ki anboche ekipaj etranje pou sezon an.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-empresas">Envestisman</span><h3>Viza pou asosye ak envestisè</h3><p>Pou etranje ki vle envesti oswa vin asosye nan antrepriz chilyen. Viza rezidan envestisè ak lòt opsyon Lwa Migrasyon an.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+    </div>
+    <!-- DIAGNÓSTICO EXPRESS — BLOQUE DESTACADO PRE-TABS -->
+</div>
+
+  <!-- VENEZUELA -->
+  <div class="tab-panel" id="tab-venezuela">
+    <div class="panel-intro" id="venezuela">
+      <h2>Venezyela <em>soti Chili</em></h2>
+      <p>Pou Venezyelyen ki nan Chili e ki gen demach nan Venezyela, oswa ki bezwen papye an règ nan toude peyi yo. Konsèy sou dwa venezyelyen ak José Manuel Simons, avoka nan Venezyela, ak demach sou plas nan Karakas ak yon avoka patnè. Ou pa bezwen vwayaje.</p>
+    </div>
+    <div class="servicios-grid">
+      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-remoto">Venezyela</span><h3>Amparo konstitisyonèl</h3><p>Aksyon amparo devan tribinal venezyelyen pou pwoteje dwa konstitisyonèl: idantite, dokiman, pwosè jis ak zak abitrè administrasyon an.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Amparos%20constitucionales." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-remoto">Venezyela</span><h3>Dwa administratif</h3><p>Rekou ak reklamasyon devan òganis piblik venezyelyen (SAREN, SAIME, rejis, ministè ak meri) lè yon demach bloke oswa yo refize l.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20administrativo." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-remoto">Venezyela</span><h3>Dwa komèsyal</h3><p>Antrepriz venezyelyen: pwosè vèbal asanble, transfè aksyon, fèmen oswa regilarize konpayi ak anrejistreman yo nan rejis komès, san vwayaje.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20mercantil." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-remoto">Venezyela</span><h3>Prokirasyon pou siyen nan Chili oswa nan Amerik Latin</h3><p>Nou redije prokirasyon an nan fòma Venezyela egzije, pou w siyen l devan yon notè nan Chili oswa nan yon lòt peyi nan rejyon an epi apostiye l. Nou prepare l pou yo ka anrejistre l laba a.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Poderes%20para%20firmar%20en%20Chile%20o%20en%20LATAM." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-remoto">Venezyela</span><h3>Dokiman ak rejis</h3><p>Ak nesans, ak maryaj, dosye kriminèl, diplòm ak relve nòt sètifye: nou jwenn yo nan Venezyela e nou gide w pou legalizasyon ak apostiy.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Documentos%20y%20registros." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-remoto">Venezyela</span><h3>Paspò ak demach konsilè</h3><p>Nou gide w e nou prepare demann paspò, pwolongasyon ak lòt demach devan SAIME ak konsila Venezyela a, pou w gen tout bagay an règ.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pasaporte%20y%20tr%C3%A1mites%20consulares." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">07</div><span class="s-badge badge-remoto">Venezyela</span><h3>Fanmi ak eritaj</h3><p>Divòs, deklarasyon eritye, pataj ak regilarizasyon byen nan Venezyela, nou okipe yo soti Chili atravè yon mandatè.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Familia%20y%20herencias." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">08</div><span class="s-badge badge-remoto">Venezyela</span><h3>Doub filyasyon</h3><p>Rekonesans pitit ki gen de manman oswa de papa nan Venezyela, ak eksperyans desizyon 1187/2016 Chanm Konstitisyonèl la, ke nou te pote e nou te genyen.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Doble%20filiaci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">09</div><span class="s-badge badge-remoto">Venezyela</span><h3>Retire lajan pansyon AFP nan Chili</h3><p>Pou Venezyelyen k ap kite Chili oswa ki deja retounen: nou gide w nan demach pou retire lajan pansyon lalwa pèmèt travayè etranje retire, e nou prepare dokiman yo.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Retiro%20de%20fondos%20de%20AFP%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Konsilte kounye a</a></div>
+    </div>
+    <p style="margin-top:1.5rem;font-size:.85rem;opacity:.75;">José Manuel Simons pratike dwa venezyelyen kòm avoka nan Venezyela. Nan Chili, Anteros Legal pa reprezante moun devan tribinal chilyen san yon avoka ki gen otorizasyon nan Chili.</p>
+  </div>
+
+  <!-- LATAM REMOTO -->
+  <div class="tab-panel" id="tab-latam">
+    <div class="panel-intro">
+      <h2>Amerik Latin <em>a distans</em></h2>
+      <p>Sèvis dijital pou moun Amerik Latin ki vle vin Chili. Nou kòmanse akonpaye w anvan w vwayaje e nou kontinye jiska rezidans definitif ou.</p>
+    </div>
+    <div class="servicios-grid">
+      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-remoto">100% a distans</span><h3>Akonpayman imigrasyon konplè</h3><p>Yon plan pèsonalize depi peyi w jiska rezidans definitif nan Chili: kisa pou apostiye, kisa pou tradui, kisa pou depoze, ki lè ak bay kiyès. Ou ka peye pa etap.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-remoto">100% a distans</span><h3>Pake rezidans definitif</h3><p>Akonpayman konplè depi premye viza a jiska rezidans definitif. Pou moun ki deja nan Chili oswa ki pral rive talè. San sipriz, san demach ki pèdi.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-emergente">Antrepriz</span><h3>Ti antrepriz Amerik Latin nan Chili</h3><p>Pou antrepriz Venezyela, Kolonbi, Pewou oswa Meksik ki vle travay nan Chili. Konstitisyon legal, konfòmite imigrasyon ak viza pou asosye ak anplwaye kle.</p><a href="https://forms.gle/Z4fJoRXPGiLX9ZTF9" class="btn-contratar" target="_blank">Konsilte kounye a</a></div>
+    </div>
+
+  </div>
+  <!-- RECURSOS DIGITALES -->
+  <div class="tab-panel" id="tab-recursos">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:2rem;flex-wrap:wrap;gap:1rem;">
+      <h3 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.9rem;color:var(--marfil);">Gid ak manyèl <em style="color:var(--dorado);">pou w kenbe avè w</em></h3>
+      <p style="color:#888;font-size:.85rem;max-width:340px;line-height:1.6;">Dokiman pou telechaje, ekri an panyòl. Achte dirèk, aksè imedya, san abònman. Pri an CLP ak ekivalan an USD.</p>
+    </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5px;background:rgba(255,255,255,0.06);">
+  
+      <!-- Expediente Migratorio 2026 (GRATIS, acceso libre) -->
+      <div class="producto-card">
+        <div class="producto-img-wrap">
+          <img src="../../images/expediente-2026.jpg" alt="Expediente Migratorio 2026: 295 lòd ekspilsyon nan Magallanes, sèlman 48 egzekite" onerror="this.parentElement.style.background='#1a1a1a'">
+          <span class="producto-badge producto-badge--gold">Nouvo</span>
+        </div>
+        <div class="producto-body">
+          <h3 class="producto-titulo">Expediente Migratorio 2026</h3>
+          <p class="producto-desc">42 repons 35 òganis Leta sou migrasyon: done pa rejyon, vil ak peyi, ak sa Leta poko reponn (an panyòl).</p>
+          <div class="producto-precio">
+            <span class="precio-clp">Gratis</span> <span class="precio-usd">Aksè lib</span>
+          </div>
+          <a href="../../expediente/" class="btn-comprar">Li rapò a →</a>
+        </div>
+      </div>
+  
+      <!-- Barómetro Emprendedor 2026 (GRATIS) -->
+      <div class="producto-card">
+        <div class="producto-img-wrap">
+          <img src="../../images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
+          <span class="producto-badge producto-badge--gold">Gratis</span>
+        </div>
+        <div class="producto-body">
+          <h3 class="producto-titulo">Barómetro Emprendedor 2026</h3>
+          <p class="producto-desc">Rapò anyèl ak done jiridik ak imigrasyon tout antreprenè nan Magallanes bezwen: chif, enspeksyon ak chanjman 2026 (an panyòl). Aksè gratis ak imèl ou.</p>
+          <div class="producto-precio">
+            <span class="precio-clp">Gratis</span> <span class="precio-usd">Aksè imedya</span>
+          </div>
+          <a href="../../barometro/" class="btn-comprar" target="_blank">Antre →</a>
+        </div>
+      </div>
+  
+      <!-- Producto 5 · Reunificación Familiar (nuevo) -->
+      <div class="producto-card">
+        <div class="producto-img-wrap">
+          <div class="portada-tipo"><small>Ebook · Anteros Legal</small><strong>Gid reyinifikasyon <em>fanmi</em> nan Chili</strong></div>
+          <img src="../../images/reunificacion.jpg" alt="Gid reyinifikasyon fanmi nan Chili" class="sobre-portada" onerror="this.style.display='none'">
+          <span class="producto-badge producto-badge--gold" style="z-index:2;">Nouvo</span>
+        </div>
+        <div class="producto-body">
+          <h3 class="producto-titulo">Gid reyinifikasyon fanmi nan Chili</h3>
+          <p class="producto-desc">Pou moun ki deja bati yon lavi nan Chili e ki vle fè fanmi yo vini. Kondisyon, dokiman ak etap, eksplike klè.</p>
+          <div class="producto-precio">
+            <span class="precio-clp">$8 000 <small>CLP</small></span> <span class="precio-usd">USD $8 · aksè imedya</span>
+          </div>
+          <a href="https://anteroslegal.gumroad.com/l/ftjop" class="btn-comprar" target="_blank">Achte →</a>
+        </div>
+      </div>
+  
+      <!-- Producto 1 -->
+      <div class="producto-card">
+        <div class="producto-img-wrap">
+          <img src="../../images/recursos.jpg" alt="Gid resous pou migran nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <span class="producto-badge">Ebook</span>
+        </div>
+        <div class="producto-body">
+          <h3 class="producto-titulo">Gid resous pou migran nan Chili</h3>
+          <p class="producto-desc">Tout sa w bezwen konnen sou enstitisyon, dwa ak sèvis ki disponib pou migran nan Chili.</p>
+          <div class="producto-precio">
+            <span class="precio-clp">$7 000 <small>CLP</small></span> <span class="precio-usd">USD $7</span>
+          </div>
+          <a href="https://anteroslegal.gumroad.com/l/jcramm" class="btn-comprar" target="_blank">Achte →</a>
+        </div>
+      </div>
+  
+      <!-- Producto 2 -->
+      <div class="producto-card">
+        <div class="producto-img-wrap">
+          <img src="../../images/salud.jpg" alt="Gid sistèm sante nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <span class="producto-badge">Ebook</span>
+        </div>
+        <div class="producto-body">
+          <h3 class="producto-titulo">Kijan pou w sèvi ak sistèm sante Chili kòm migran</h3>
+          <p class="producto-desc">Fonasa, Isapres, ijans ak dwa sou sante. Gid pratik pou jwenn aksè nan sistèm nan kèlkeswa sitiyasyon imigrasyon w.</p>
+          <div class="producto-precio">
+            <span class="precio-clp">$7 000 <small>CLP</small></span> <span class="precio-usd">USD $7</span>
+          </div>
+          <a href="https://anteroslegal.gumroad.com/l/gbqzu" class="btn-comprar" target="_blank">Achte →</a>
+        </div>
+      </div>
+  
+      <!-- Producto 3 -->
+      <div class="producto-card">
+        <div class="producto-img-wrap">
+          <img src="../../images/trabajadores.jpg" alt="Manyèl dwa travayè etranje" onerror="this.parentElement.style.background='#1a1a1a'">
+          <span class="producto-badge">Manyèl</span>
+        </div>
+        <div class="producto-body">
+          <h3 class="producto-titulo">Dwa ak obligasyon travayè etranje nan Chili</h3>
+          <p class="producto-desc">Manyèl konplè sou kontra travay, viza travay, dwa sendika ak pwoteksyon devan patwon an.</p>
+          <div class="producto-precio">
+            <span class="precio-clp">$13 000 <small>CLP</small></span> <span class="precio-usd">USD $13</span>
+          </div>
+          <a href="https://anteroslegal.gumroad.com/l/aeyhem" class="btn-comprar" target="_blank">Achte →</a>
+        </div>
+      </div>
+  
+      <!-- Producto 4 -->
+      <div class="producto-card producto-card--destacado">
+        <div class="producto-img-wrap">
+          <img src="../../images/invertir.jpg" alt="Gid pou envesti nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <span class="producto-badge producto-badge--gold">Premium</span>
+        </div>
+        <div class="producto-body">
+          <h3 class="producto-titulo">Gid pou envesti nan Chili: estrateji pou envesti ak lanse biznis</h3>
+          <p class="producto-desc">Kad legal, estrikti sosyete, avantaj fiskal ak chemen reyèl pou envestisè ak antreprenè etranje.</p>
+          <div class="producto-precio">
+            <span class="precio-clp">$25 000 <small>CLP</small></span> <span class="precio-usd">USD $25</span>
+          </div>
+          <a href="https://anteroslegal.gumroad.com/l/svthjr" class="btn-comprar" target="_blank">Achte →</a>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+
+  <!-- PLANES MENSUALES -->
+  <div class="tab-panel" id="tab-planes">
+<!-- ANTEROS ASESOR -->
+<div class="asesor" id="anteros-asesor">
+  <div class="asesor-header">
+    <div class="asesor-eyebrow">Akonpayman kontinyèl</div>
+    <h2>Anteros <em>Asesor</em></h2>
+    <p>Abònman chak mwa pou antreprenè ak antrepriz ki bezwen yon avoka disponib tout ane a, pa sèlman lè pwoblèm parèt. Twa nivo ki fèt pou akonpaye kwasans reyèl biznis la.</p>
+    <p class="asesor-frase">Yon antreprenè migran oswa yon ti antrepriz lokal pa bezwen "yon avoka de tanzantan". Li bezwen yon kabinè ki akonpaye l douz mwa pa ane.</p>
+  </div>
+
+  <div class="planes">
+    <!-- PLAN BÁSICO -->
+    <div class="plan">
+      <div class="plan-nivel">Nivo 1</div>
+      <div class="plan-nombre">Debaz</div>
+      <div class="plan-precio"><span class="moneda">$</span>80.000</div>
+      <div class="plan-periodo">CLP / mwa · angajman 3 mwa</div>
+      <div class="plan-desc">Pou antreprenè ki poukont li oswa ki gen 1–2 travayè e ki vle yon kouvèti jiridik minimòm toutan.</div>
+      <ul class="plan-features">
+        <li>1 konsiltasyon pa mwa, jiska 30 min</li>
+        <li>Revizyon 1 kontra senp pa mwa</li>
+        <li>WhatsApp priyoritè ak repons nan 24 èdtan travay</li>
+        <li>Bilten prive chak mwa sou chanjman nan règleman yo</li>
+        <li>10% rabè sou sèvis ki pa nan plan an</li>
+      </ul>
+      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="plan-cta" target="_blank">Mwen vle plan Debaz →</a>
+    </div>
+
+    <!-- PLAN PRO -->
+    <div class="plan plan-destacado">
+      <div class="plan-nivel">Nivo 2</div>
+      <div class="plan-nombre">Pro</div>
+      <div class="plan-precio"><span class="moneda">$</span>180.000</div>
+      <div class="plan-periodo">CLP / mwa · angajman 3 mwa</div>
+      <div class="plan-desc">Pou ti antrepriz (3–8 travayè) ki aktif e ki bezwen yon akonpayman serye.</div>
+      <ul class="plan-features">
+        <li class="incluido-todo">Tout sa ki nan plan Debaz la</li>
+        <li>3 konsiltasyon pa mwa, jiska 45 min</li>
+        <li>Revizyon jiska 3 kontra pa mwa (kontra travay ladan yo)</li>
+        <li>Konfòmite imigrasyon travay chak sis mwa ak rapò "limyè trafik"</li>
+        <li>Bouyon kominikasyon jiridik (lèt, repons, revokasyon)</li>
+        <li>Reprezantasyon devan Enspeksyon Travay (premye ka a enkli)</li>
+        <li>20% rabè sou sèvis ki pa nan plan an</li>
+      </ul>
+      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="plan-cta plan-cta-destacada" target="_blank">Mwen vle plan Pro →</a>
+    </div>
+
+    <!-- PLAN PREMIUM -->
+    <div class="plan">
+      <div class="plan-nivel">Nivo 3</div>
+      <div class="plan-nombre">Premium</div>
+      <div class="plan-precio"><span class="moneda">$</span>350.000</div>
+      <div class="plan-periodo">CLP / mwa · angajman 3 mwa</div>
+      <div class="plan-desc">Pou ti antrepriz ki byen etabli (10 travayè oswa plis) oswa antreprenè ki travay nan plizyè peyi.</div>
+      <ul class="plan-features">
+        <li class="incluido-todo">Tout sa ki nan plan Pro a</li>
+        <li>Konsiltasyon san limit</li>
+        <li>Revizyon kontra san limit</li>
+        <li>Konfòmite imigrasyon travay chak twa mwa ak aksyon korektif</li>
+        <li>Konfòmite travay konplè: Lwa Karin, règleman enteryè, AFP/FONASA</li>
+        <li>Reprezantasyon devan SERMIG / Enspeksyon / Meri (jiska 2 pa ane)</li>
+        <li>Retainer priyoritè: liy dirèk pou kriz</li>
+        <li>30% rabè sou sèvis ki pa nan plan an</li>
+      </ul>
+      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="plan-cta" target="_blank">Mwen vle plan Premium →</a>
+    </div>
+  </div>
+
+  <div class="asesor-nota">
+    Ou pa sèten ki plan ki bon pou sitiyasyon w? Kòmanse ak yon <a onclick="document.querySelector('#diagnostico').scrollIntoView({behavior:'smooth'})">Dyagnostik Express</a> e n ap deside ansanm.
+  </div>
+</div>
+  </div>
+</div>
+
+
+<!-- PROCESO -->
+<div class="proceso">
+  <div class="label">Kijan nou travay</div>
+  <h2>Yon pwosesis <em>klè</em> depi kòmansman jiska lafen</h2>
+  <div class="pasos">
+    <div class="paso"><div class="paso-n">01</div><h3>Dyagnostik</h3><p>Nou egzamine ka w, nou idantifye bon chemen an e nou di w egzakteman sa w bezwen. San detou.</p></div>
+    <div class="paso"><div class="paso-n">02</div><h3>Plan aksyon</h3><p>Nou trase tout kat la: dokiman, delè reyèl, pri ak etap pwosesis la.</p></div>
+    <div class="paso"><div class="paso-n">03</div><h3>Egzekisyon</h3><p>Nou okipe chak etap: rasanble dokiman, depo ak swivi devan òganis yo.</p></div>
+    <div class="paso"><div class="paso-n">04</div><h3>Desizyon</h3><p>Nou akonpaye w jiska desizyon final la. Nou fèmen dosye a nèt, san anyen ki rete pandye.</p></div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta">
+  <div class="cta-inner">
+    <div>
+      <h2>Pare pou avanse?</h2>
+      <p>Nou egzamine ka w e nou trase yon plan klè. Randevou sou plas Punta Arenas ak Santiago, e a distans nan tout Amerik Latin. Nou sèvi moun an panyòl ak an angle.</p>
+    </div>
+    <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-dark" target="_blank">Ann pale →</a>
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Anteros Legal SpA</span>
+  <div class="footer-links">
+    <a href="../">Akèy</a> <a href="../../la-firma/">Kabinè a (ES)</a> <a href="../responsabilidad-social/">Responsablite sosyal</a> <a href="../#contacto">Kontak</a> <a href="../../privacidad/">Konfidansyalite (ES)</a>
+  </div>
+</footer>
+
+<script>
+function switchTab(tab, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + tab).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+<script>
+(function(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el.closest('.tab-panel');if(!p)return;var k=p.id.replace('tab-','');var b=[...document.querySelectorAll('.tab-btn')].find(x=>(x.getAttribute('onclick')||'').indexOf("'"+k+"'")>-1);if(b){switchTab(k,b);setTimeout(function(){el.scrollIntoView();},50);}})();
+</script>
+</body>
+</html>
