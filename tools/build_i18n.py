@@ -29,6 +29,9 @@ def url(l):
 
 
 def page(l):
+    legal = ('<a href="privacidad/">{0}</a>\n      <a href="terminos/">{1}</a>' if l == 'en' else
+             '<a href="../privacidad/" hreflang="es">{0}</a>\n      <a href="../terminos/" hreflang="es">{1}</a>'
+             ).format(T[l]['privacy'], T[l]['terms'])
     t = T[l]
     alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{url(x)}">\n' for x in ['es'] + LANGS)
     alts += '<link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/">\n'
@@ -276,8 +279,7 @@ def page(l):
     <span>© 2026 Anteros Legal. {t["rights"]}</span>
     <span class="footer-langs">{footer_langs}</span>
     <div class="footer-legal">
-      <a href="../privacidad/" hreflang="es">{t["privacy"]}</a>
-      <a href="../terminos/" hreflang="es">{t["terms"]}</a>
+      {legal}
     </div>
   </div>
 </footer>

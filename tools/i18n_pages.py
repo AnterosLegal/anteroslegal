@@ -218,6 +218,35 @@ def js_strings(code):
     return out
 
 
+POST = {
+    ('expediente', 'en'): [
+        ('toLocaleString("es-CL"', 'toLocaleString("en-US"'),
+        ('fmt(r.g,1).replace(".",",")', 'fmt(r.g,1)'),
+        ('".º de 16"', '" of 16"'),
+        ('"Metropolitana"', '"Metropolitan"'),
+        ('["Denuncias",0],["Fiscalizaciones",1]', '["Complaints",0],["Inspections",1]'),
+        ('["Reclamos",3]', '["Claims",3]'),
+        ('"Respondió"', '"Answered"'), ('"Cero"', '"None"'), ('"Parcial"', '"Partial"'),
+        ('"Pendiente"', '"Pending"'), ('"Municipios"', '"Municipalities"'),
+        ('" inmigrantes): "', '" immigrants): "'), ('" inmigrantes"', '" immigrants"'),
+        ('"Finiquitos"', '"Severance"'), ('"Renuncias"', '"Resignations"'), ('"Constancias"', '"Records"'),
+        ('"Copiado"', '"Copied"'), ('"Enviando…"', '"Sending…"'),
+        ('["+100 a +149%",2],["+150 a +199%",3],["+200 a +249%",4]', '["+100 to +149%",2],["+150 to +199%",3],["+200 to +249%",4]'),
+        ('Las Condes: +0,2%', 'Las Condes: +0.2%'),
+    ],
+    ('columnas', 'en'): [
+        ('>Leer la columna <', '>Read the column <'),
+        ('<span>Fundador de Anteros Legal</span>', '<span>Founder of Anteros Legal</span>'),
+        ('<strong>Fundador de Anteros Legal</strong>', '<strong>Founder of Anteros Legal</strong>'),
+        ('>Compartir esta columna<', '>Share this column<'),
+        ('Consultora Boutique · Migración & Empresas', 'Boutique firm · Immigration & Business'),
+        ('🔗 Copiar enlace</button>', '🔗 Copy link</button>'),
+    ],
+}
+
+JS_KEEP = {'Región ', 'Región: '}  # prefijos de una palabra que se concatenan con datos
+
+
 def script_spans(text):
     """Textos visibles dentro de scripts en línea: (inicio, fin, 'js' + comilla)."""
     out = []
@@ -225,7 +254,8 @@ def script_spans(text):
         base = m.start(2)
         for a, b, q in js_strings(m.group(2)):
             t = m.group(2)[a:b]
-            if ' ' in t.strip() and LETTERS.search(t) and not JS_SKIP.search(t) and len(re.findall(r'[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]', t)) > 3:
+            prose = q == '`' and t.lstrip().startswith('<') and len(t) > 200 and '${' not in t  # cuerpos HTML de columnas
+            if t in JS_KEEP or prose or ' ' in t.strip() and LETTERS.search(t) and not JS_SKIP.search(t) and len(re.findall(r'[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]', t)) > 3:
                 out.append((base + a, base + b, 'js' + q))
     return out
 
@@ -385,6 +415,8 @@ def build():
             t = re.sub(r'(\s(?:href|src|action)=")([^"]*)(")', lambda m: m.group(1) + rel_link(m.group(2), l, page) + m.group(3), t)
             t = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + page_url(l, page), t)
             t = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + page_url(l, page), t)
+            for a, b in POST.get((page, l), []):  # textos dentro de plantillas JS con ${…}
+                t = t.replace(a, b)
             t = add_chrome(t, l, page)
             os.makedirs(os.path.dirname(out_file(l, page)), exist_ok=True)
             open(out_file(l, page), 'w', encoding='utf-8').write(t)
