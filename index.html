@@ -35,6 +35,12 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
 <meta name="author" content="José Manuel Simons Domínguez">
 <meta name="robots" content="index, follow, max-snippet:-1">
 <link rel="canonical" href="https://anteroslegal.cl/">
+<link rel="alternate" hreflang="es" href="https://anteroslegal.cl/">
+<link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/">
+<link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/">
+<link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/">
+<link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/">
+<link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/">
 
 <!-- OG -->
 <meta property="og:title" content="Anteros Legal | Derecho migratorio y empresarial en Chile">
@@ -292,7 +298,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
      "name": "¿Atienden solo en Punta Arenas?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Atendemos presencialmente en Punta Arenas y de forma 100% remota en todo Chile y Latinoamérica."
+      "text": "No. Atendemos presencialmente en Punta Arenas y en Santiago, con hora agendada, y de forma remota en todo Chile y Latinoamérica."
      }
     },
     {
@@ -1014,6 +1020,28 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
   @media (max-width: 600px) {
     .tab-panel.active { grid-template-columns: 1fr; }
   }
+
+  /* ---- PULIDO DIC-2026: WhatsApp, idiomas, prensa, servicios compactos ---- */
+  .nav-wa { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--negro) !important; font-weight: 500 !important; letter-spacing: 0.04em !important; white-space: nowrap; }
+  .nav-wa svg { width: 16px; height: 16px; fill: #1f9d55; }
+  .nav-wa:hover { color: var(--dorado) !important; }
+  .lang-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1.6rem; }
+  .lang-switch a { font-size: 0.72rem; letter-spacing: 0.12em; text-decoration: none; color: var(--gris); border: 1px solid var(--gris-claro); padding: 0.45rem 0.75rem; min-height: 32px; display: inline-flex; align-items: center; border-radius: 2px; transition: all 0.2s; }
+  .lang-switch a:hover { border-color: var(--dorado); color: var(--negro); }
+  .lang-switch a[aria-current="page"] { background: var(--negro); color: var(--marfil); border-color: var(--negro); }
+  .press-band { padding: 2.4rem 7%; background: var(--marfil); border-top: 1px solid var(--gris-claro); border-bottom: 1px solid var(--gris-claro); display: flex; align-items: center; gap: 2.5rem; flex-wrap: wrap; }
+  .press-band-label { font-size: 0.68rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--dorado); font-weight: 600; white-space: nowrap; }
+  .press-band-items { display: flex; flex-wrap: wrap; gap: 1rem 2.6rem; align-items: center; }
+  .press-band-items a { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: #4a4a4a; text-decoration: none; transition: color 0.2s; }
+  .press-band-items a:hover { color: var(--negro); }
+  .sv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--gris-claro); }
+  .sv-card-link { text-decoration: none; color: inherit; display: block; }
+  .sv-mas { margin-top: 2.2rem; }
+  .footer-langs a { color: inherit; text-decoration: none; }
+  .footer-langs a:hover { color: var(--dorado); }
+  @media (max-width: 1180px) { .nav-wa-li { display: none; } }
+  @media (max-width: 900px) { .sv-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .sv-grid { grid-template-columns: 1fr; } .press-band { gap: 1rem; } .press-band-items a { font-size: 1.15rem; } }
 </style>
 </head>
 <body>
@@ -1030,6 +1058,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
     <li><a href="#servicios">Servicios</a></li>
     <li><a href="responsabilidad-social/">Responsabilidad Social</a></li>
     <li><a href="prensa/">Prensa</a></li>
+    <li class="nav-wa-li"><a href="https://wa.me/56948920125" class="nav-wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.9 9.9 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.47-1.38-1.71-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></svg>+56 9 4892 0125</a></li>
     <li><a href="#contacto" class="nav-cta">Agendar Consulta</a></li>
   </ul>
   <button class="nav-mobile-btn" onclick="toggleMenu()" aria-label="Menú">
@@ -1046,6 +1075,13 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
     <div class="hero-actions animate delay-3">
       <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-primary" target="_blank">Hablemos de tu Caso</a>
       <a href="#servicios" class="btn-secondary">Ver Servicios</a>
+    </div>
+    <div class="lang-switch" role="navigation" aria-label="Idioma">
+      <a href="./" hreflang="es" lang="es" aria-current="page">ES</a>
+      <a href="en/" hreflang="en" lang="en">EN</a>
+      <a href="pt/" hreflang="pt" lang="pt">PT</a>
+      <a href="fr/" hreflang="fr" lang="fr">FR</a>
+      <a href="ht/" hreflang="ht" lang="ht">KREYÒL</a>
     </div>
     <div class="hero-stats animate delay-3">
       <div>
@@ -1085,450 +1121,6 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
     <span class="trust-item">Atención 100% Remota</span>
   </div>
 </div>
-
-<!-- LA FIRMA -->
-<section class="firma-section" id="la-firma">
-  <div class="section-label">Quiénes somos</div>
-  <div class="firma-grid">
-    <div class="firma-image-wrap">
-      <div class="firma-image-accent"></div>
-      <img src="images/sesion.jpg" alt="José Manuel Simons - Fundador Anteros Legal">
-      <div class="firma-years">
-        <div class="firma-years-num">13</div>
-        <div class="firma-years-label">Años</div>
-      </div>
-    </div>
-    <div class="firma-content">
-      <div class="section-label">José Manuel Simons</div>
-      <h2>Trece años. Tres países.<br><em>Un solo criterio.</em></h2>
-      <p>Desde hace <strong>13 años acompañamos a migrantes, familias, emprendedores y pymes</strong> en decisiones que no admiten errores. Empezamos en Venezuela, crecimos en Chile y hoy atendemos en toda Latinoamérica.</p>
-      <p>Quien vive entre dos países tiene trámites en los dos: una residencia en Chile, un poder o una herencia en Venezuela, una empresa que cruza fronteras. Los llevamos juntos, con una sola estrategia y seguimiento hasta el final.</p>
-      <p>Nuestro nombre viene de <strong>Anteros</strong>, la figura griega del afecto correspondido: un vínculo que se construye con compromiso y confianza mutua. Así trabajamos contigo.</p>
-      <div class="firma-valores">
-        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Derecho migratorio en Chile</span></div>
-        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Derecho venezolano desde Chile</span></div>
-        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Defensa constitucional</span></div>
-        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Empresas y compliance</span></div>
-        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Atención remota en LATAM</span></div>
-        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Gobierno corporativo y políticas públicas</span></div>
-      </div>
-      <a href="la-firma/" class="btn-secondary">Conoce más sobre la firma</a>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICIOS (consulta y pestañas; Diagnóstico Express y Anteros Asesor dentro de Para Empresas) -->
-<section id="servicios">
-  <div class="sv-intro">
-    <div class="section-label">Servicios</div>
-    <h2>Cómo podemos <em>ayudarte</em></h2>
-    <p>Elige tu situación. Si aún no sabes qué trámite te corresponde, empieza con una consulta.</p>
-    <div class="sv-consulta">
-      <div><span class="sv-consulta-label">Consulta</span><span class="sv-consulta-precio">$60.000 <small>CLP</small></span></div>
-      <a href="https://calendly.com/anteroslegal" target="_blank" class="btn-primary">Agendar consulta →</a>
-    </div>
-  </div>
-
-  <div class="servicios-tabs">
-    <button class="tab-btn active" onclick="switchTab('personas', this)">Chile</button>
-    <button class="tab-btn" onclick="switchTab('venezuela', this)">Venezuela</button>
-    <button class="tab-btn" onclick="switchTab('latam', this)">LATAM</button>
-    <button class="tab-btn" onclick="switchTab('empresas', this)">Empresas</button>
-    <button class="tab-btn" onclick="switchTab('planes', this)">Planes Mensuales</button>
-    <button class="tab-btn" onclick="switchTab('recursos', this)">Recursos Digitales</button>
-  </div>
-
-  <!-- TAB CHILE (personas + defensa) -->
-  <div class="tab-panel active" id="tab-personas">
-    <div class="tab-grid">
-      <div class="servicio-card">
-        <div class="servicio-num">01</div>
-        <h3>Residencia Temporal</h3>
-        <p>Tu primera residencia en Chile, presentada ante el SERMIG sin errores que la retrasen.</p>
-        <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-      </div>
-      <div class="servicio-card">
-        <div class="servicio-num">02</div>
-        <h3>Residencia Definitiva</h3>
-        <p>El paso a la permanencia legal completa, para quienes ya cumplen el tiempo de residencia temporal.</p>
-        <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-      </div>
-      <div class="servicio-card">
-        <div class="servicio-num">03</div>
-        <h3>Nacionalización Chilena</h3>
-        <p>Para quienes construyeron su vida aquí. Acompañamiento hasta la resolución ante el Ministerio del Interior.</p>
-        <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-      </div>
-  </div>
-    <h3 class="tab-subtitulo">Defensa y urgencia</h3>
-    <div class="tab-grid">
-      <div class="servicio-card">
-        <div class="servicio-num">01</div>
-        <h3>Defensa ante Expulsión</h3>
-        <p>Si recibes una orden de expulsión, tienes derechos y plazos que corren. Actuamos de inmediato.</p>
-        <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Atención urgente</a>
-      </div>
-      <div class="servicio-card">
-        <div class="servicio-num">02</div>
-        <h3>Recurso de Protección</h3>
-        <p>Acción constitucional ante la Corte de Apelaciones frente a actos arbitrarios que afecten tus derechos.</p>
-        <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-      </div>
-      <div class="servicio-card">
-        <div class="servicio-num">03</div>
-        <h3>Apelación de Rechazo</h3>
-        <p>Un rechazo no es el final. Revisamos la resolución, identificamos el error y construimos la defensa.</p>
-        <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-      </div>
-    </div>
-
-    <!-- DENUNCIA POR DEMORA ADMINISTRATIVA -->
-    <div class="sv-diagnostico" id="denuncia-demora">
-      <div class="sv-diagnostico-texto">
-        <div class="sv-kicker">Tu trámite lleva más de 6 meses</div>
-        <h3>Denuncia por <em>Demora Administrativa</em></h3>
-        <p>La ley fija 6 meses como plazo máximo para que la autoridad resuelva. Si tu visa temporaria, residencia definitiva o carta de nacionalización ya lo superó, denunciamos formalmente la demora y le exigimos una respuesta, sin ir todavía a tribunales.</p>
-        <ul class="sv-lista">
-          <li>Denuncia ante el Servicio Nacional de Migraciones y, en nacionalidad, ante la Subsecretaría del Interior</li>
-          <li>Seguimiento de los 5 días hábiles que la ley da para responder</li>
-          <li>Certificado de no resolución y solicitud por Transparencia</li>
-          <li>Si no responden, la prueba queda lista para un recurso de protección</li>
-        </ul>
-        <a href="https://wa.me/56948920125?text=Hola%2C%20mi%20tr%C3%A1mite%20en%20Migraciones%20lleva%20m%C3%A1s%20de%206%20meses%20sin%20respuesta%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa." target="_blank" rel="noopener" class="btn-primary">Quiero denunciar la demora →</a>
-      </div>
-      <div class="sv-precio">
-        <div class="sv-precio-label">Valor</div>
-        <div class="sv-precio-num">$120.000</div>
-        <div class="sv-precio-nota">CLP · pago inicial del 50%</div>
-        <ul>
-          <li>O 3 cuotas sin interés de $40.000</li>
-          <li>Visa temporaria, definitiva o nacionalidad</li>
-          <li>Se descuenta completo si luego necesitas el recurso de protección</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- TAB EMPRESAS -->
-  <div class="tab-panel" id="tab-empresas">
-    <div class="tab-grid">
-      <div class="servicio-card" id="diagnostico">
-        <div class="servicio-num">01</div>
-        <h3>Compliance Migratorio · Diagnóstico Express</h3>
-        <p>Auditamos tu dotación extranjera en una sesión de 30 a 45 minutos y en 48 horas hábiles te entregamos un informe semáforo con plan de acción a 30, 60 y 90 días, antes de que llegue una fiscalización o una multa. <strong>$80.000</strong>, descontable si luego contratas otro servicio.</p>
-        <a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." class="btn-contratar" target="_blank" rel="noopener">Agendar diagnóstico</a>
-      </div>
-      <div class="servicio-card">
-        <div class="servicio-num">02</div>
-        <h3>Constitución de Empresas</h3>
-        <p>SpA, EIRL, SRL o SA. Constitución, inicio de actividades y RUT, con criterio legal desde el primer día.</p>
-        <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-      </div>
-      <div class="servicio-card">
-        <div class="servicio-num">03</div>
-        <h3>Visa por Contrato (ALR)</h3>
-        <p>Para empresas que necesitan contratar trabajadores migrantes específicos. Tramitación guiada de la visa sujeta a contrato.</p>
-        <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- TAB PLANES MENSUALES -->
-  <div class="tab-panel" id="tab-planes">
-    <!-- ANTEROS ASESOR -->
-    <div class="sv-asesor" id="anteros-asesor">
-      <div class="sv-asesor-head">
-        <div class="sv-kicker">Acompañamiento todo el año</div>
-        <h3 class="sv-titulo">Anteros <em>Asesor</em></h3>
-        <p>Una suscripción mensual para emprendedores y empresas que quieren respaldo legal antes de que aparezca el problema, no después. Tres niveles que crecen con tu negocio.</p>
-        <p class="sv-cita">Una pyme no necesita asesoría legal de a ratos. Necesita a alguien que conozca su negocio los doce meses del año.</p>
-      </div>
-
-      <div class="planes-grid">
-        <div class="plan">
-          <div class="plan-nivel">Nivel 1</div>
-          <div class="plan-nombre">Básico</div>
-          <div class="plan-precio"><span>$</span>80.000</div>
-          <div class="plan-nota">CLP / mes · compromiso 3 meses</div>
-          <div class="plan-para">Para emprendedor solo o con 1-2 trabajadores que quiere cobertura legal mínima continua.</div>
-          <ul>
-            <li>1 consulta mensual de hasta 30 min</li>
-            <li>Revisión de 1 contrato simple al mes</li>
-            <li>WhatsApp prioritario, respuesta en 24 h</li>
-            <li>Newsletter privado de cambios normativos</li>
-            <li>10% de descuento en servicios fuera del plan</li>
-          </ul>
-          <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" target="_blank" class="plan-btn">Quiero el Básico →</a>
-        </div>
-
-        <div class="plan plan--destacado">
-          <div class="plan-sello">Recomendado</div>
-          <div class="plan-nivel">Nivel 2</div>
-          <div class="plan-nombre">Pro</div>
-          <div class="plan-precio"><span>$</span>180.000</div>
-          <div class="plan-nota">CLP / mes · compromiso 3 meses</div>
-          <div class="plan-para">Para empresa pequeña (3-8 trabajadores) con actividad activa que necesita acompañamiento serio.</div>
-          <ul>
-            <li class="plan-incluye">Todo lo del plan Básico</li>
-            <li>3 consultas mensuales de hasta 45 min</li>
-            <li>Revisión de hasta 3 contratos al mes</li>
-            <li>Compliance migratorio semestral</li>
-            <li>Borradores de comunicaciones legales</li>
-            <li>20% de descuento en servicios fuera del plan</li>
-          </ul>
-          <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" target="_blank" class="plan-btn plan-btn--lleno">Quiero el Pro →</a>
-        </div>
-
-        <div class="plan">
-          <div class="plan-nivel">Nivel 3</div>
-          <div class="plan-nombre">Premium</div>
-          <div class="plan-precio"><span>$</span>350.000</div>
-          <div class="plan-nota">CLP / mes · compromiso 3 meses</div>
-          <div class="plan-para">Para pyme establecida (10+ trabajadores) o emprendedor con operación multi-país.</div>
-          <ul>
-            <li class="plan-incluye">Todo lo del plan Pro</li>
-            <li>Consultas ilimitadas</li>
-            <li>Revisión de contratos ilimitada</li>
-            <li>Compliance trimestral con seguimiento</li>
-            <li>Compliance laboral completo (Ley Karin)</li>
-            <li>Representación ante SERMIG / Inspección</li>
-            <li>30% de descuento en servicios fuera del plan</li>
-          </ul>
-          <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" target="_blank" class="plan-btn">Quiero el Premium →</a>
-        </div>
-      </div>
-
-      <p class="sv-cierre">¿No sabes cuál te corresponde? Empieza por el <a href="#diagnostico" onclick="var b=[...document.querySelectorAll('.tab-btn')].find(x=>x.textContent.trim()==='Empresas');switchTab('empresas',b);">Diagnóstico Express</a> y lo decidimos juntos.</p>
-    </div>
-  </div>
-
-  <!-- TAB RECURSOS DIGITALES -->
-  <div class="tab-panel" id="tab-recursos" style="background:var(--negro);padding:3rem 2.5rem;">
-    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:2rem;flex-wrap:wrap;gap:1rem;">
-      <h3 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.9rem;color:var(--marfil);">Guías y manuales <em style="color:var(--dorado);">para llevar contigo</em></h3>
-      <p style="color:#888;font-size:.85rem;max-width:340px;line-height:1.6;">Documentos descargables. Compra directa, acceso inmediato, sin suscripciones. Precios en CLP y su equivalente en USD.</p>
-    </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5px;background:rgba(255,255,255,0.06);">
-  
-      <!-- Expediente Migratorio 2026 (GRATIS, acceso libre) -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/expediente-2026.jpg" alt="Expediente Migratorio 2026: 295 expulsiones decretadas en Magallanes, solo 48 cumplidas" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge producto-badge--gold">Nuevo</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Expediente Migratorio 2026</h3>
-          <p class="producto-desc">42 respuestas de 35 organismos del Estado sobre migración: datos por región, ciudad y país, y lo que el Estado aún no responde.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">Gratis</span>
-            <span class="precio-usd">Acceso libre</span>
-          </div>
-          <a href="expediente/" class="btn-comprar">Leer el informe →</a>
-        </div>
-      </div>
-  
-      <!-- Barómetro Emprendedor 2026 (GRATIS) -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge producto-badge--gold">Gratis</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Barómetro Emprendedor 2026</h3>
-          <p class="producto-desc">Informe anual con los datos legales y migratorios que todo emprendedor de Magallanes necesita: cifras, fiscalizaciones y cambios 2026. Acceso gratuito con tu correo.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">Gratis</span>
-            <span class="precio-usd">Acceso inmediato</span>
-          </div>
-          <a href="barometro/" class="btn-comprar" target="_blank">Acceder →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 5 · Reunificación Familiar (nuevo) -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <div class="portada-tipo"><small>Ebook · Anteros Legal</small><strong>Guía de Reunificación <em>Familiar</em> en Chile</strong></div>
-          <img src="images/reunificacion.jpg" alt="Guía de Reunificación Familiar en Chile" class="sobre-portada" onerror="this.style.display='none'">
-          <span class="producto-badge producto-badge--gold" style="z-index:2;">Nuevo</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Guía de Reunificación Familiar en Chile</h3>
-          <p class="producto-desc">Para quienes ya construyeron una vida en Chile y quieren traer a su familia. Requisitos, documentos y pasos, explicados con claridad.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$8.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $8 · acceso inmediato</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/ftjop" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 1 -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/recursos.jpg" alt="Guía de Recursos para Migrantes en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge">Ebook</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Guía de Recursos para Migrantes en Chile</h3>
-          <p class="producto-desc">Todo lo que necesitas saber sobre instituciones, derechos y servicios disponibles para migrantes en Chile.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$7.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $7</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/jcramm" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 2 -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/salud.jpg" alt="Guía Sistema de Salud en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge">Ebook</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Cómo Navegar el Sistema de Salud en Chile como Migrante</h3>
-          <p class="producto-desc">Fonasa, Isapres, urgencias y derechos de salud. Guía práctica para acceder al sistema sin importar tu estatus migratorio.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$7.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $7</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/gbqzu" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 3 -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/trabajadores.jpg" alt="Manual Derechos Trabajadores Extranjeros" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge">Manual</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Derechos y Obligaciones de Trabajadores Extranjeros en Chile</h3>
-          <p class="producto-desc">Manual completo sobre contrato de trabajo, visas laborales, derechos sindicales y protección ante el empleador.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$13.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $13</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/aeyhem" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 4 -->
-      <div class="producto-card producto-card--destacado">
-        <div class="producto-img-wrap">
-          <img src="images/invertir.jpg" alt="Guía para Invertir en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge producto-badge--gold">Premium</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Guía para Invertir en Chile: Estrategias para Invertir y Emprender</h3>
-          <p class="producto-desc">Marcos legales, estructuras societarias, beneficios tributarios y rutas reales para inversionistas y emprendedores extranjeros.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$25.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $25</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/svthjr" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-    </div>
-  </div>
-
-  <!-- TAB VENEZUELA -->
-  <div class="tab-panel" id="tab-venezuela">
-    <div class="servicio-card">
-      <div class="servicio-num">01</div>
-      <h3>Amparos constitucionales</h3>
-      <p>Acciones de amparo ante tribunales venezolanos para proteger tus derechos: identidad, documentos y debido proceso.</p>
-      <a href="https://wa.me/56948920125?text=Hola%2C%20tengo%20un%20tr%C3%A1mite%20en%20Venezuela." class="btn-contratar" target="_blank" rel="noopener">Consultar</a>
-    </div>
-    <div class="servicio-card">
-      <div class="servicio-num">02</div>
-      <h3>Administrativo y mercantil</h3>
-      <p>Reclamos ante SAREN, SAIME, registros y ministerios; actas, acciones y registro mercantil de empresas venezolanas.</p>
-      <a href="https://wa.me/56948920125?text=Hola%2C%20tengo%20un%20tr%C3%A1mite%20en%20Venezuela." class="btn-contratar" target="_blank" rel="noopener">Consultar</a>
-    </div>
-    <div class="servicio-card">
-      <div class="servicio-num">03</div>
-      <h3>Poderes con formato venezolano</h3>
-      <p>Redactados para firmar en notarías de Chile o de otros países y apostillar. Listos para su registro en Venezuela.</p>
-      <a href="https://wa.me/56948920125?text=Hola%2C%20tengo%20un%20tr%C3%A1mite%20en%20Venezuela." class="btn-contratar" target="_blank" rel="noopener">Consultar</a>
-    </div>
-    <div class="servicio-card">
-      <div class="servicio-num">04</div>
-      <h3>Pasaporte, consulado y documentos</h3>
-      <p>Solicitud de pasaporte, trámites consulares, partidas, actas, títulos y antecedentes con legalización y apostilla.</p>
-      <a href="https://wa.me/56948920125?text=Hola%2C%20tengo%20un%20tr%C3%A1mite%20en%20Venezuela." class="btn-contratar" target="_blank" rel="noopener">Consultar</a>
-    </div>
-    <div class="servicio-card">
-      <div class="servicio-num">05</div>
-      <h3>Familia, herencias y AFP</h3>
-      <p>Divorcios y sucesiones en Venezuela mediante apoderado, y retiro de fondos de AFP en Chile cuando la ley lo permite.</p>
-      <a href="https://wa.me/56948920125?text=Hola%2C%20tengo%20un%20tr%C3%A1mite%20en%20Venezuela." class="btn-contratar" target="_blank" rel="noopener">Consultar</a>
-    </div>
-    <div class="servicio-card servicio-card--precedente">
-      <div class="servicio-num">06</div>
-      <h3>Doble filiación en Venezuela</h3>
-      <p>Reconocimiento de hijas e hijos de dos madres o dos padres ante el registro civil venezolano. Lo dirige el abogado que promovió y ganó la sentencia 1187/2016 de la Sala Constitucional.</p>
-      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-    </div>
-
-  </div>
-
-  <p id="ve-mas" style="display:none;text-align:center;margin-top:1.5rem;"><a href="servicios/#venezuela" class="btn-contratar">Ver todos los servicios para Venezuela</a></p>
-
-  <!-- TAB LATAM REMOTO -->
-  <div class="tab-panel" id="tab-latam">
-    <div class="servicio-card">
-      <div class="servicio-num">01</div>
-      <h3>Acompañamiento Migratorio Completo</h3>
-      <p>Hoja de ruta desde tu país hasta la residencia definitiva: qué apostillar, qué traducir y cuándo. Pago por etapas.</p>
-      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-    </div>
-    <div class="servicio-card">
-      <div class="servicio-num">02</div>
-      <h3>PYMES LATAM en Chile</h3>
-      <p>Para empresas de la región que quieren operar en Chile. Constitución, compliance migratorio y visas para socios y equipo clave.</p>
-      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Consultar</a>
-    </div>
-  </div>
-
-</section>
-
-<!-- RECURSO GRATUITO -->
-<section class="recursos-section" id="recurso">
-  <div class="recursos-grid">
-    <div class="recurso-card">
-      <div class="recurso-version">PDF v2.6 · Actualizado 2026</div>
-      <h3>Guía de Migración Chile 2026</h3>
-      <p>El recurso técnico más completo para venezolanos, colombianos y latinoamericanos que quieren regularizarse en Chile.</p>
-      <ul class="recurso-items">
-        <li>Checklist de admisibilidad (Visa Temp/Def)</li>
-        <li>Tabla de plazos reales vs. legales</li>
-        <li>Matriz de costos oficiales 2026</li>
-        <li>Cambios por la Ley 21.325</li>
-      </ul>
-      <form class="recurso-form" onsubmit="sendGuia(event)" id="guia-form">
-        <input type="text" placeholder="Tu nombre (opcional)" id="guia-nombre" style="padding:0.9rem 1.2rem;border:1px solid var(--gris-claro);font-family:'DM Sans',sans-serif;font-size:0.88rem;background:var(--blanco);color:var(--negro);border-radius:2px;outline:none;transition:border-color 0.2s;">
-        <input type="email" placeholder="tu@correo.com" required id="guia-email">
-        <button type="submit" id="guia-btn">Enviar Guía PDF</button>
-        <span class="form-note">Sin spam. Solo contenido de alto valor técnico.</span>
-      </form>
-    </div>
-    <div class="recursos-texto">
-      <div class="section-label">¿Por qué nosotros?</div>
-      <h3>No solo presentamos tu caso.<br><em>Lo llevamos hasta el final.</em></h3>
-      <ul class="diferencial">
-        <li><span class="diferencial-num">I</span><div><strong>Hasta que se cumpla</strong><p>Si la autoridad no responde, recurrimos a la Corte. Si la sentencia no se cumple, insistimos hasta que se cumpla. Tenemos fallos favorables en Cortes de Apelaciones y en la Corte Suprema.</p></div></li>
-        <li><span class="diferencial-num">II</span><div><strong>Criterio probado</strong><p>Nuestro fundador promovió y ganó la sentencia 1187/2016 de la Sala Constitucional del Tribunal Supremo de Justicia de Venezuela, que reconoció a un niño como hijo de sus dos madres.</p></div></li>
-        <li><span class="diferencial-num">III</span><div><strong>Siempre sabes en qué va</strong><p>Respuesta en un día hábil e informes de avance cada semana, por escrito.</p></div></li>
-        <li><span class="diferencial-num">IV</span><div><strong>Información de primera mano</strong><p>Publicamos el Barómetro Emprendedor y el <a href="expediente/" style="color:var(--dorado);text-decoration:underline;text-underline-offset:3px;">Expediente Migratorio 2026</a>, con datos oficiales obtenidos vía Ley de Transparencia. Decidimos con evidencia, no con rumores.</p></div></li>
-      </ul>
-      <p>Atención presencial en Punta Arenas y 100% remota en toda Latinoamérica.</p>
-      <a href="https://calendly.com/anteroslegal" class="btn-primary" target="_blank" style="margin-top:1.5rem; display:inline-flex;">Agendar consulta</a>
-    </div>
-  </div>
-</section>
 
 <!-- TESTIMONIOS -->
 <section id="testimonios">
@@ -1580,6 +1172,137 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
   </div>
 </section>
 
+<!-- DESTACADO EN -->
+<section class="press-band" aria-label="Destacado en medios">
+  <div class="press-band-label">Destacado en</div>
+  <div class="press-band-items">
+    <a href="prensa/">La Prensa Austral</a>
+    <a href="prensa/">Radio Polar</a>
+    <a href="prensa/">ITV Patagonia</a>
+    <a href="prensa/">Urgente.cl</a>
+    <a href="prensa/">Ovejero Noticias</a>
+  </div>
+</section>
+
+<!-- LA FIRMA -->
+<section class="firma-section" id="la-firma">
+  <div class="section-label">Quiénes somos</div>
+  <div class="firma-grid">
+    <div class="firma-image-wrap">
+      <div class="firma-image-accent"></div>
+      <img src="images/sesion.jpg" alt="José Manuel Simons - Fundador Anteros Legal">
+      <div class="firma-years">
+        <div class="firma-years-num">13</div>
+        <div class="firma-years-label">Años</div>
+      </div>
+    </div>
+    <div class="firma-content">
+      <div class="section-label">José Manuel Simons</div>
+      <h2>Trece años. Tres países.<br><em>Un solo criterio.</em></h2>
+      <p>Desde hace <strong>13 años acompañamos a migrantes, familias, emprendedores y pymes</strong> en decisiones que no admiten errores. Empezamos en Venezuela, crecimos en Chile y hoy atendemos en toda Latinoamérica.</p>
+      <p>Quien vive entre dos países tiene trámites en los dos: una residencia en Chile, un poder o una herencia en Venezuela, una empresa que cruza fronteras. Los llevamos juntos, con una sola estrategia y seguimiento hasta el final.</p>
+      <p>Nuestro nombre viene de <strong>Anteros</strong>, la figura griega del afecto correspondido: un vínculo que se construye con compromiso y confianza mutua. Así trabajamos contigo.</p>
+      <div class="firma-valores">
+        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Derecho migratorio en Chile</span></div>
+        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Derecho venezolano desde Chile</span></div>
+        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Defensa constitucional</span></div>
+        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Empresas y compliance</span></div>
+        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Atención remota en LATAM</span></div>
+        <div class="valor-item"><div class="valor-dot"></div><span class="valor-text">Gobierno corporativo y políticas públicas</span></div>
+      </div>
+      <a href="la-firma/" class="btn-secondary">Conoce más sobre la firma</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS (consulta y pestañas; Diagnóstico Express y Anteros Asesor dentro de Para Empresas) -->
+<section id="servicios">
+  <div class="sv-intro">
+    <div class="section-label">Servicios</div>
+    <h2>Cómo podemos <em>ayudarte</em></h2>
+    <p>Elige tu situación. Si aún no sabes qué trámite te corresponde, empieza con una consulta.</p>
+    <div class="sv-consulta">
+      <div><span class="sv-consulta-label">Consulta</span><span class="sv-consulta-precio">$60.000 <small>CLP</small></span></div>
+      <a href="https://calendly.com/anteroslegal" target="_blank" class="btn-primary">Agendar consulta →</a>
+    </div>
+  </div>
+
+  <div class="sv-grid">
+    <a class="servicio-card sv-card-link" href="servicios/#tab-personas">
+      <div class="servicio-num">01</div>
+      <h3>Residencias</h3>
+      <p>Temporal, definitiva y reunificación familiar, presentadas sin errores que las retrasen.</p>
+      <span class="btn-contratar">Ver más</span>
+    </a>
+    <a class="servicio-card sv-card-link" href="servicios/#tab-personas">
+      <div class="servicio-num">02</div>
+      <h3>Nacionalización</h3>
+      <p>Para quienes construyeron su vida en Chile, hasta la resolución final.</p>
+      <span class="btn-contratar">Ver más</span>
+    </a>
+    <a class="servicio-card sv-card-link" href="servicios/#denuncia-demora">
+      <div class="servicio-num">03</div>
+      <h3>Demoras y recursos</h3>
+      <p>Denuncia por demora, recurso de protección y apelación de rechazos.</p>
+      <span class="btn-contratar">Ver más</span>
+    </a>
+    <a class="servicio-card sv-card-link" href="servicios/#tab-personas">
+      <div class="servicio-num">04</div>
+      <h3>Defensa ante expulsión</h3>
+      <p>Los plazos corren desde la notificación. Actuar a tiempo cambia el resultado.</p>
+      <span class="btn-contratar">Ver más</span>
+    </a>
+    <a class="servicio-card sv-card-link" href="servicios/#tab-venezuela">
+      <div class="servicio-num">05</div>
+      <h3>Venezuela desde Chile</h3>
+      <p>Poderes, documentos, herencias y doble filiación, con apoyo presencial en Caracas.</p>
+      <span class="btn-contratar">Ver más</span>
+    </a>
+    <a class="servicio-card sv-card-link" href="servicios/#tab-empresas">
+      <div class="servicio-num">06</div>
+      <h3>Empresas</h3>
+      <p>Constitución, compliance migratorio, visas por contrato y Anteros Asesor.</p>
+      <span class="btn-contratar">Ver más</span>
+    </a>
+  </div>
+  <p class="sv-mas"><a href="servicios/" class="btn-secondary">Ver todos los servicios y valores →</a></p>
+</section>
+
+<!-- RECURSO GRATUITO -->
+<section class="recursos-section" id="recurso">
+  <div class="recursos-grid">
+    <div class="recurso-card">
+      <div class="recurso-version">PDF v2.6 · Actualizado 2026</div>
+      <h3>Guía de Migración Chile 2026</h3>
+      <p>El recurso técnico más completo para venezolanos, colombianos y latinoamericanos que quieren regularizarse en Chile.</p>
+      <ul class="recurso-items">
+        <li>Checklist de admisibilidad (Visa Temp/Def)</li>
+        <li>Tabla de plazos reales vs. legales</li>
+        <li>Matriz de costos oficiales 2026</li>
+        <li>Cambios por la Ley 21.325</li>
+      </ul>
+      <form class="recurso-form" onsubmit="sendGuia(event)" id="guia-form">
+        <input type="text" placeholder="Tu nombre (opcional)" id="guia-nombre" style="padding:0.9rem 1.2rem;border:1px solid var(--gris-claro);font-family:'DM Sans',sans-serif;font-size:0.88rem;background:var(--blanco);color:var(--negro);border-radius:2px;outline:none;transition:border-color 0.2s;">
+        <input type="email" placeholder="tu@correo.com" required id="guia-email">
+        <button type="submit" id="guia-btn">Enviar Guía PDF</button>
+        <span class="form-note">Sin spam. Solo contenido de alto valor técnico.</span>
+      </form>
+    </div>
+    <div class="recursos-texto">
+      <div class="section-label">¿Por qué nosotros?</div>
+      <h3>No solo presentamos tu caso.<br><em>Lo llevamos hasta el final.</em></h3>
+      <ul class="diferencial">
+        <li><span class="diferencial-num">I</span><div><strong>Hasta que se cumpla</strong><p>Si la autoridad no responde, recurrimos a la Corte. Si la sentencia no se cumple, insistimos hasta que se cumpla. Tenemos fallos favorables en Cortes de Apelaciones y en la Corte Suprema.</p></div></li>
+        <li><span class="diferencial-num">II</span><div><strong>Criterio probado</strong><p>Nuestro fundador promovió y ganó la sentencia 1187/2016 de la Sala Constitucional del Tribunal Supremo de Justicia de Venezuela, que reconoció a un niño como hijo de sus dos madres.</p></div></li>
+        <li><span class="diferencial-num">III</span><div><strong>Siempre sabes en qué va</strong><p>Respuesta en un día hábil e informes de avance cada semana, por escrito.</p></div></li>
+        <li><span class="diferencial-num">IV</span><div><strong>Información de primera mano</strong><p>Publicamos el Barómetro Emprendedor y el <a href="expediente/" style="color:var(--dorado);text-decoration:underline;text-underline-offset:3px;">Expediente Migratorio 2026</a>, con datos oficiales obtenidos vía Ley de Transparencia. Decidimos con evidencia, no con rumores.</p></div></li>
+      </ul>
+      <p>Atención presencial en Punta Arenas y en Santiago, y remota en toda Latinoamérica.</p>
+      <a href="https://calendly.com/anteroslegal" class="btn-primary" target="_blank" style="margin-top:1.5rem; display:inline-flex;">Agendar consulta</a>
+    </div>
+  </div>
+</section>
+
 <!-- RESPONSABILIDAD SOCIAL -->
 <section class="rs-section" id="responsabilidad-social">
   <div class="rs-grid">
@@ -1617,7 +1340,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
   <h2>Lo que más <em>nos preguntan</em></h2>
   <div class="faq-lista">
     <details class="faq-item"><summary>¿Por dónde empiezo si no sé qué trámite me corresponde?</summary><p>Con una consulta, que cuesta $60.000 CLP. Si eres una empresa, el punto de partida es el Diagnóstico Express: una sesión de 30 a 45 minutos y un informe escrito en 48 horas hábiles sobre la situación migratoria de tu equipo, por $80.000 CLP, con descuento si luego contratas otro servicio.</p></details>
-    <details class="faq-item"><summary>¿Atienden solo en Punta Arenas?</summary><p>No. Atendemos presencialmente en Punta Arenas y de forma 100% remota en todo Chile y Latinoamérica.</p></details>
+    <details class="faq-item"><summary>¿Atienden solo en Punta Arenas?</summary><p>No. Atendemos presencialmente en Punta Arenas y en Santiago, con hora agendada, y de forma remota en todo Chile y Latinoamérica.</p></details>
     <details class="faq-item"><summary>¿Qué hago si recibí una orden de expulsión?</summary><p>Escríbenos de inmediato por WhatsApp. Una expulsión tiene plazos que corren desde la notificación, y actuar a tiempo cambia el resultado.</p></details>
     <details class="faq-item"><summary>¿Qué pasa si Migraciones o el Ministerio no responden o no cumplen una sentencia?</summary><p>Presentamos un recurso de protección ante la Corte de Apelaciones y, si la sentencia no se cumple, seguimos ante la Corte hasta que se cumpla.</p></details>
     <details class="faq-item"><summary>¿Pueden inscribir en Venezuela a un hijo o hija con sus dos madres o sus dos padres?</summary><p>Sí. Nuestro fundador promovió y ganó la sentencia 1187/2016 de la Sala Constitucional del Tribunal Supremo de Justicia de Venezuela, que reconoció a un niño como hijo de sus dos madres. Llevamos estos casos con apoyo presencial en Caracas.</p></details>
@@ -1753,6 +1476,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
   </div>
   <div class="footer-bottom">
     <span>© 2026 Anteros Legal. Todos los derechos reservados.</span>
+    <span class="footer-langs"><a href="./">Español</a> · <a href="en/">English</a> · <a href="pt/">Português</a> · <a href="fr/">Français</a> · <a href="ht/">Kreyòl</a></span>
     <div class="footer-legal">
       <a href="privacidad/">Política de Privacidad</a>
       <a href="terminos/">Términos de Uso</a>

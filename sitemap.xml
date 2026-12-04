@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://anteroslegal.cl/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://anteroslegal.cl/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://anteroslegal.cl/la-firma/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://anteroslegal.cl/servicios/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://anteroslegal.cl/responsabilidad-social/</loc><lastmod>2026-11-12</lastmod></url>
@@ -12,4 +12,8 @@
   <url><loc>https://anteroslegal.cl/consulta/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://anteroslegal.cl/privacidad/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://anteroslegal.cl/terminos/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://anteroslegal.cl/en/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://anteroslegal.cl/pt/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://anteroslegal.cl/fr/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://anteroslegal.cl/ht/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
