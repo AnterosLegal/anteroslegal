@@ -49,7 +49,7 @@ T['en'] = dict(
     c_wa='WhatsApp', c_wa_val='+56 9 4892 0125', c_cal='Online booking', c_cal_val='Book your consultation on Calendly', c_mail='Email', c_office='In person', c_office_val='Punta Arenas and Santiago, Chile · by appointment',
     lang_note='We assist in Spanish and English, in person or online.',
     footer_tag='Immigration and business law in Chile, Venezuela and Latin America. 13 years of experience.',
-    rights='All rights reserved.', privacy='Privacy policy (in Spanish)', terms='Terms of use (in Spanish)',
+    rights='All rights reserved.', privacy='Privacy policy', terms='Terms of use',
 )
 
 T['pt'] = dict(

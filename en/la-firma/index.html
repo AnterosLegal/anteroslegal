@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1Z9K5XKKYJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1Z9K5XKKYJ');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Firm — José Manuel Simons | Anteros Legal</title>
+<meta name="description" content="Meet José Manuel Simons, founder of Anteros Legal: an international immigration and business law firm practicing in Chile and Venezuela, with 13 years of experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --negro:#0a0a0a; --marfil:#f5f0e8; --dorado:#b8963e; --gris:#5a5a5a; --gris-claro:#e8e4dc; --blanco:#fafaf7; }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'DM Sans',sans-serif;background:var(--blanco);color:var(--negro);overflow-x:hidden;}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.2rem 4%;background:rgba(250,250,247,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(184,150,62,0.15);}
+  .nav-logo{display:flex;align-items:center;gap:0.7rem;text-decoration:none;color:var(--negro);}
+  .nav-logo img{height:38px;}
+  .nav-logo-text{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;letter-spacing:0.05em;}
+  .nav-links{display:flex;gap:2.5rem;list-style:none;}
+  .nav-links a{text-decoration:none;color:var(--gris);font-size:0.85rem;font-weight:400;letter-spacing:0.08em;text-transform:uppercase;transition:color 0.2s;}
+  .nav-links a:hover{color:var(--dorado);}
+  .nav-cta{background:var(--negro);color:var(--marfil)!important;padding:0.6rem 1.4rem;border-radius:2px;font-size:0.78rem!important;}
+
+  /* HERO FIRMA */
+  .firma-hero{min-height:60vh;display:grid;grid-template-columns:1fr 1fr;padding-top:72px;overflow:hidden;}
+  .firma-hero-content{display:flex;flex-direction:column;justify-content:center;padding:5% 6% 5% 7%;}
+  .eyebrow{display:flex;align-items:center;gap:0.8rem;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--dorado);font-weight:500;margin-bottom:1.5rem;}
+  .eyebrow::before{content:'';width:40px;height:1px;background:var(--dorado);}
+  .firma-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,4.5vw,3.8rem);font-weight:300;line-height:1.1;margin-bottom:1rem;}
+  .firma-hero h1 em{font-style:italic;color:var(--dorado);}
+  .firma-hero .subtitle{font-size:0.95rem;color:var(--gris);line-height:1.7;max-width:420px;}
+  .firma-hero-img{position:relative;background:var(--negro);overflow:hidden;}
+  .firma-hero-img img{width:100%;height:100%;object-fit:cover;opacity:0.8;mix-blend-mode:luminosity;}
+  .firma-hero-img-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(184,150,62,0.25) 0%,transparent 60%);}
+
+  /* CONTENIDO */
+  section{padding:5rem 7%;}
+  .section-label{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--dorado);font-weight:500;display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;}
+  .section-label::before{content:'';width:30px;height:1px;background:var(--dorado);}
+
+  /* BIO */
+  .bio-section{background:var(--blanco);}
+  .bio-grid{display:grid;grid-template-columns:300px 1fr;gap:4rem;align-items:start;margin-top:2.5rem;}
+  .bio-photo-wrap{position:relative;}
+  .bio-photo-wrap img{width:100%;border-radius:3px;}
+  .bio-photo-accent{position:absolute;top:-1.2rem;left:-1.2rem;right:1.2rem;bottom:1.2rem;border:1px solid var(--dorado);border-radius:3px;z-index:-1;}
+  .bio-card{background:var(--negro);color:var(--marfil);padding:1.5rem;margin-top:1.5rem;border-radius:3px;}
+  .bio-card-row{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 0;border-bottom:1px solid rgba(255,255,255,0.08);font-size:0.8rem;}
+  .bio-card-row:last-child{border:none;}
+  .bio-card-label{color:#666;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;}
+  .bio-card-val{color:var(--marfil);}
+
+  .bio-content h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.5rem);font-weight:300;line-height:1.2;margin-bottom:1.5rem;}
+  .bio-content h2 em{font-style:italic;color:var(--dorado);}
+  .bio-content p{color:var(--gris);line-height:1.85;margin-bottom:1.2rem;font-size:0.95rem;}
+  .bio-content p strong{color:var(--negro);}
+  .bio-content blockquote{border-left:3px solid var(--dorado);padding:1rem 1.5rem;margin:2rem 0;background:var(--marfil);}
+  .bio-content blockquote p{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-style:italic;color:var(--negro);margin:0;}
+
+  /* ÁREAS */
+  .areas-section{background:var(--marfil);}
+  .areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--gris-claro);margin-top:2.5rem;}
+  .area-card{background:var(--blanco);padding:2rem;position:relative;overflow:hidden;}
+  .area-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:transparent;transition:0.3s;}
+  .area-card:hover{background:var(--marfil);}
+  .area-card:hover::before{background:var(--dorado);}
+  .area-icon{font-size:1.8rem;margin-bottom:1rem;}
+  .area-card h3{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;margin-bottom:0.5rem;}
+  .area-card p{font-size:0.82rem;color:var(--gris);line-height:1.6;}
+
+  /* VALORES */
+  .valores-section{background:var(--negro);}
+  .valores-section .section-label{color:var(--dorado);}
+  .valores-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.5rem);font-weight:300;color:var(--marfil);margin-bottom:3rem;}
+  .valores-section h2 em{font-style:italic;color:var(--dorado);}
+  .valores-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+  .valor-card{padding:2.5rem 2rem;border-right:1px solid rgba(255,255,255,0.07);}
+  .valor-card:last-child{border:none;}
+  .valor-num{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:rgba(184,150,62,0.2);line-height:1;margin-bottom:0.5rem;}
+  .valor-card h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--marfil);margin-bottom:0.5rem;}
+  .valor-card p{font-size:0.8rem;color:#777;line-height:1.6;}
+
+  /* CTA */
+  .cta-section{background:var(--dorado);}
+  .cta-inner{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;}
+  .cta-text h2{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;color:var(--negro);}
+  .cta-text p{color:rgba(10,10,10,0.7);margin-top:0.5rem;}
+  .btn-dark{display:inline-flex;align-items:center;gap:0.5rem;background:var(--negro);color:var(--marfil);padding:0.9rem 2rem;text-decoration:none;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:all 0.3s;}
+  .btn-dark:hover{background:var(--blanco);color:var(--negro);}
+
+  footer{background:#060606;color:#777;padding:3.5rem 7% 2rem;}
+  .footer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,0.08);}
+  .footer-brand{max-width:300px;}
+  .footer-brand-name{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:var(--marfil);letter-spacing:0.05em;margin-bottom:0.6rem;}
+  .footer-brand p{font-size:0.8rem;line-height:1.7;color:#888;}
+  .footer-col h4{font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--dorado);font-weight:500;margin-bottom:1rem;}
+  .footer-col a{display:block;color:#999;text-decoration:none;font-size:0.85rem;margin-bottom:0.6rem;transition:color 0.3s;}
+  .footer-col a:hover{color:var(--marfil);}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:1.8rem;font-size:0.75rem;color:#555;}
+  .footer-bottom a{color:#666;text-decoration:none;}
+  .footer-bottom a:hover{color:var(--dorado);}
+
+  @media(max-width:900px){
+    .nav-links{display:none;}
+    .firma-hero{grid-template-columns:1fr;}
+    .firma-hero-img{height:280px;order:-1;}
+    .bio-grid{grid-template-columns:1fr;}
+    .areas-grid{grid-template-columns:1fr;}
+    .valores-grid{grid-template-columns:1fr 1fr;}
+    .cta-inner{flex-direction:column;text-align:center;}
+    .footer-top{flex-direction:column;gap:2rem;}
+    .footer-bottom{flex-direction:column;text-align:center;}
+    section{padding:3.5rem 5%;}
+  }
+</style>
+
+
+
+
+<!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/la-firma/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/la-firma/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/la-firma/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
+</head>
+<body>
+<nav>
+  <a href="../" class="nav-logo">
+    <img src="../../images/logo.jpg" alt="Anteros Legal" onerror="this.style.display='none'">
+    <span class="nav-logo-text">Anteros Legal</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../">Home</a></li>
+    <li><a href="./">The Firm</a></li>
+    <li><a href="../#servicios">Services</a></li>
+    <li><a href="../responsabilidad-social/">Social Responsibility</a></li>
+    <li><a href="../prensa/">Press</a></li>
+    <li><a href="../#contacto" class="nav-cta">Book a Consultation</a></li>
+  </ul>
+
+
+
+
+<!-- i18n:switch --><div class="lang-mini" role="navigation" aria-label="Idioma / Language"><a href="../../la-firma/" hreflang="es" lang="es">ES</a><a href="./" hreflang="en" lang="en" aria-current="page">EN</a></div><!-- /i18n:switch -->
+</nav>
+
+<!-- HERO -->
+<div class="firma-hero">
+  <div class="firma-hero-content">
+    <div class="eyebrow">The Firm</div>
+    <h1>Anteros Legal<br><em>A firm without borders</em></h1>
+    <p class="subtitle">An international firm in immigration, business and human rights law. Based in Punta Arenas, practicing in Chile and Venezuela, and serving clients remotely throughout Latin America. Thirteen years building trust with migrants, families and companies.</p>
+  </div>
+  <div class="firma-hero-img">
+    <img src="../../images/caminando.jpg" alt="Anteros Legal">
+    <div class="firma-hero-img-overlay"></div>
+  </div>
+</div>
+
+<!-- BIO -->
+<section class="bio-section">
+  <div class="section-label">Founder</div>
+  <div class="bio-grid">
+    <div>
+      <div class="bio-photo-wrap">
+        <div class="bio-photo-accent"></div>
+        <img src="../../images/restaurante.jpg" alt="José Manuel Simons">
+      </div>
+      <div class="bio-card">
+        <div class="bio-card-row">
+          <span class="bio-card-label">Specialty</span> <span class="bio-card-val">Immigration and human rights</span>
+        </div>
+        <div class="bio-card-row">
+          <span class="bio-card-label">Second specialty</span> <span class="bio-card-val">Business</span>
+        </div>
+        <div class="bio-card-row">
+          <span class="bio-card-label">Based in</span> <span class="bio-card-val">Punta Arenas, Chile</span>
+        </div>
+        <div class="bio-card-row">
+          <span class="bio-card-label">Practice</span> <span class="bio-card-val">Chile and Venezuela</span>
+</div>
+<div class="bio-card-row">
+<span class="bio-card-label">Remote service</span> <span class="bio-card-val">All of Latin America</span>
+        </div>
+        <div class="bio-card-row">
+          <span class="bio-card-label">Experience</span> <span class="bio-card-val">13 years</span>
+        </div>
+        <div class="bio-card-row">
+          <span class="bio-card-label">Languages</span> <span class="bio-card-val">Spanish, English, French</span>
+        </div>
+      </div>
+    </div>
+    <div class="bio-content">
+      <h2>José Manuel Simons<br><em>Founder</em></h2>
+
+      <p>A lawyer in Venezuela, with his degree undergoing revalidation at the University of Chile, and a specialist in <strong>immigration law and business advisory</strong>. He practices Venezuelan law from Chile and has supported immigration processes in Chile since 2016. He founded Anteros Legal on a clear premise: access to a quality legal strategy should not depend on the city you live in or the country you come from.</p>
+
+      <blockquote><p>"In Greek mythology, Anteros is the god of a passion built over time, through commitment and reciprocity. That is our philosophy: a professional relationship founded on mutual trust and real results."</p></blockquote>
+
+      <p>Over <strong>13 years of practice</strong> he has supported more than a thousand people and companies through complex immigration processes, company formations and deportation defenses. He holds a <strong>Master’s in Government and Public Management</strong>, earned on a Konrad-Adenauer-Stiftung scholarship, and completed training at Harvard Business School on a Banco Santander scholarship. In 2016 he won a ruling from the Constitutional Chamber of Venezuela’s Supreme Court that recognized the parental rights of a child with two mothers, setting precedent for the country’s LGBTIQ+ community.</p>
+
+      <p>He has worked with <strong>international organizations (UNHCR, IOM, IACHR) and civil society networks</strong> on migration and human rights, and in 2026 he was selected for the <strong>Mentor Austral Magallanes</strong> program (Netmentora · HUB FPYME · CORFO). His vision is to make Anteros Legal <strong>the go-to firm for the Latin American diaspora</strong>: a strategic ally for those building their lives in Chile while still handling matters in their home country.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREAS DE PRÁCTICA -->
+<section class="areas-section">
+  <div class="section-label">Specialties</div>
+  <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.5rem);font-weight:300;">Practice areas</h2>
+  <div class="areas-grid">
+    <div class="area-card">
+      <h3>Immigration Advisory</h3>
+      <p>Temporary and permanent residence, naturalization, family reunification, deportation defense and constitutional appeals. Specialist in Law 21.325.</p>
+    </div>
+    <div class="area-card">
+      <h3>Business Support</h3>
+      <p>Company formation, commercial contracts, labor compliance, mentoring for migrant entrepreneurs and monthly plans for SMEs.</p>
+    </div>
+    <div class="area-card">
+      <h3>Constitutional Defense</h3>
+      <p>Constitutional appeals (recursos de protección) in Chile and amparo actions in Venezuela, in cases affecting fundamental rights.</p>
+    </div>
+    <div class="area-card">
+      <h3>Corporate Immigration Compliance</h3>
+      <p>Audits, internal policies, contracts for migrant workers and regular-employer certification. For companies that hire migrants in Chile.</p>
+    </div>
+    <div class="area-card">
+      <h3>Remote LATAM Advisory</h3>
+      <p>100% digital support for those planning their move to Chile or with processes in more than one country.</p>
+    </div>
+    <div class="area-card">
+      <h3>Venezuelan Law from Chile</h3>
+      <p>Amparo actions, administrative and commercial law, powers of attorney, documents, inheritance and dual parentage in Venezuela, without traveling. In-person procedures in Caracas with a partner lawyer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VALORES -->
+<section class="valores-section">
+  <div class="section-label">Our philosophy</div>
+  <h2>What <em>defines</em> us</h2>
+  <div class="valores-grid">
+    <div class="valor-card">
+      <div class="valor-num">01</div>
+      <h3>Clarity</h3>
+      <p>We tell you exactly what to expect, how long it takes and what it costs. No fine print.</p>
+    </div>
+    <div class="valor-card">
+      <div class="valor-num">02</div>
+      <h3>Commitment</h3>
+      <p>Your case is not a file. It is a person, a family or a project. We treat it that way.</p>
+    </div>
+    <div class="valor-card">
+      <div class="valor-num">03</div>
+      <h3>Technology</h3>
+      <p>Our own CRM, automations and real-time tracking. We know where your case stands at all times.</p>
+    </div>
+    <div class="valor-card">
+      <div class="valor-num">04</div>
+      <h3>Access</h3>
+      <p>Service in Chile, Venezuela and all of Latin America. Quality does not depend on geography.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <h2>Let’s talk about your case</h2>
+      <p>An initial consultation to assess your situation and define the path. We assist in Spanish and English.</p>
+    </div>
+    <a href="https://calendly.com/anteroslegal" class="btn-dark" target="_blank">Book a consultation →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-brand-name">Anteros Legal</div>
+      <p>An international immigration and business law firm. Based in Punta Arenas, practicing in Chile and Venezuela and serving clients remotely throughout Latin America.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="../">Home</a> <a href="../#servicios">Services</a> <a href="../#contacto">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" target="_blank">WhatsApp</a> <a href="mailto:anteros.spa@gmail.com">anteros.spa@gmail.com</a> <a href="https://calendly.com/anteroslegal" target="_blank">Book a consultation</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Anteros Legal — Punta Arenas, Chile</span> <a href="../privacidad/">Privacy policy</a>
+  </div>
+</footer>
+</body>
+</html>

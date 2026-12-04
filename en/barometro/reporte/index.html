@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1Z9K5XKKYJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1Z9K5XKKYJ');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barómetro Emprendedor 2026 (Entrepreneur Barometer) — Anteros Legal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0d;--papel:#f4f0e6;--crema:#ece7d8;--rojo:#c0392b;--dorado:#b8963e;--gris:#7a7165;--gris-claro:#ddd8cc;--verde:#1a5a30;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--papel);color:var(--ink);overflow-x:hidden;}
+nav{position:sticky;top:0;z-index:200;background:var(--ink);padding:0.8rem 5%;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.nav-brand{font-family:'Playfair Display',serif;font-size:0.95rem;color:var(--papel);text-decoration:none;font-weight:700;}
+.nav-title{font-family:'IBM Plex Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(244,240,230,0.4);text-align:center;flex:1;}
+.nav-cta{font-family:'IBM Plex Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--dorado);text-decoration:none;white-space:nowrap;}
+.portada{min-height:82vh;background:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;padding:4rem 7% 5rem;position:relative;overflow:hidden;}
+.portada::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 59px,rgba(255,255,255,0.02) 60px);}
+.portada-volanta{font-family:'IBM Plex Mono',monospace;font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--dorado);margin-bottom:1.5rem;display:flex;align-items:center;gap:1rem;position:relative;z-index:1;}
+.portada-volanta::before{content:'';width:24px;height:1px;background:var(--dorado);}
+.portada h1{font-family:'Playfair Display',serif;font-size:clamp(3rem,7vw,6rem);font-weight:900;line-height:0.95;color:var(--papel);position:relative;z-index:1;margin-bottom:1.5rem;}
+.portada h1 em{font-style:italic;display:block;color:var(--dorado);}
+.portada-sub{font-size:0.88rem;line-height:1.7;color:rgba(244,240,230,0.5);max-width:560px;margin-bottom:3rem;position:relative;z-index:1;}
+.portada-kpis{display:flex;gap:2rem;flex-wrap:wrap;position:relative;z-index:1;}
+.pkpi{padding-right:2rem;border-right:1px solid rgba(255,255,255,0.1);}
+.pkpi:last-child{border:none;}
+.pkpi-n{font-family:'Playfair Display',serif;font-size:2rem;font-weight:900;color:var(--dorado);line-height:1;}
+.pkpi-l{font-size:0.68rem;color:rgba(244,240,230,0.4);letter-spacing:0.04em;margin-top:0.2rem;}
+.bg-num{position:absolute;right:-2rem;bottom:-3rem;font-family:'Playfair Display',serif;font-size:22rem;font-weight:900;line-height:1;color:rgba(255,255,255,0.025);pointer-events:none;user-select:none;}
+.indice{background:var(--crema);padding:1.8rem 7%;border-bottom:1px solid var(--gris-claro);}
+.indice-label{font-family:'IBM Plex Mono',monospace;font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gris);margin-bottom:0.8rem;}
+.indice-links{display:flex;flex-wrap:wrap;gap:0.5rem;}
+.indice-link{font-size:0.76rem;color:var(--gris);text-decoration:none;padding:0.28rem 0.75rem;border:1px solid var(--gris-claro);transition:all 0.2s;}
+.indice-link:hover{border-color:var(--ink);color:var(--ink);}
+.acord{border-bottom:1px solid var(--gris-claro);}
+.acord-hd{width:100%;background:none;border:none;cursor:pointer;padding:1.8rem 7%;display:flex;align-items:center;justify-content:space-between;gap:2rem;text-align:left;transition:background 0.2s;}
+.acord-hd:hover,.acord-hd.open{background:var(--crema);}
+.acord-left{display:flex;align-items:center;gap:1.5rem;flex:1;}
+.acord-num{font-family:'IBM Plex Mono',monospace;font-size:0.65rem;letter-spacing:0.18em;color:var(--gris);flex-shrink:0;}
+.acord-tit{font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2vw,1.5rem);font-weight:700;line-height:1.2;}
+.acord-tit em{font-style:italic;color:var(--rojo);}
+.acord-prev{font-size:0.75rem;color:var(--gris);max-width:380px;line-height:1.4;margin-top:0.2rem;}
+.acord-arr{font-size:1rem;color:var(--gris);transition:transform 0.3s;flex-shrink:0;}
+.acord-hd.open .acord-arr{transform:rotate(180deg);}
+.acord-body{display:none;padding:0 7% 3rem;}
+.acord-body.open{display:block;}
+.txt{font-size:0.86rem;line-height:1.8;color:var(--gris);margin-bottom:1rem;}
+.txt strong{color:var(--ink);}
+.cita{border-left:3px solid var(--rojo);padding:1.2rem 1.5rem;margin:2rem 0;background:var(--crema);}
+.cita p{font-family:'Playfair Display',serif;font-size:0.98rem;font-style:italic;line-height:1.6;margin-bottom:0.5rem;}
+.cita-f{font-family:'IBM Plex Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gris);}
+.dato{background:var(--ink);color:var(--papel);padding:1.8rem 2.5rem;margin:2rem 0;display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center;}
+.dato-n{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:900;color:var(--dorado);line-height:1;white-space:nowrap;}
+.dato-c h4{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--papel);margin-bottom:0.3rem;}
+.dato-c p{font-size:0.78rem;color:rgba(244,240,230,0.55);line-height:1.6;}
+.grid-k{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:1px;background:var(--gris-claro);margin:2rem 0;}
+.kcard{background:var(--papel);padding:1.4rem;transition:background 0.2s;}
+.kcard:hover{background:var(--crema);}
+.kcard-n{font-family:'Playfair Display',serif;font-size:2.1rem;font-weight:900;color:var(--rojo);line-height:1;margin-bottom:0.4rem;}
+.kcard-l{font-size:0.76rem;color:var(--gris);line-height:1.4;}
+.kcard-s{font-family:'IBM Plex Mono',monospace;font-size:0.57rem;letter-spacing:0.06em;color:var(--gris-claro);text-transform:uppercase;margin-top:0.3rem;}
+.tw{overflow-x:auto;margin:2rem 0;}
+table{width:100%;border-collapse:collapse;font-size:0.8rem;}
+thead tr{background:var(--ink);}
+thead th{font-family:'IBM Plex Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(244,240,230,0.7);padding:0.8rem 0.9rem;text-align:left;font-weight:500;}
+tbody tr{border-bottom:1px solid var(--gris-claro);}
+tbody tr:hover{background:var(--crema);}
+tbody td{padding:0.7rem 0.9rem;vertical-align:top;line-height:1.5;}
+.bd{display:inline-block;padding:0.18rem 0.45rem;border-radius:2px;font-family:'IBM Plex Mono',monospace;font-size:0.56rem;letter-spacing:0.08em;text-transform:uppercase;}
+.bd-r{background:#fde8e6;color:var(--rojo);}
+.bd-g{background:#e6f4ea;color:var(--verde);}
+.bd-d{background:#fdf5e6;color:var(--dorado);}
+.err-item{display:grid;grid-template-columns:44px 1fr;gap:1.2rem;padding:1.4rem 0;border-bottom:1px solid var(--gris-claro);align-items:start;}
+.err-item:last-child{border:none;}
+.err-n{font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;color:var(--gris-claro);line-height:1;}
+.err-c h4{font-family:'Playfair Display',serif;font-size:0.98rem;font-weight:700;margin-bottom:0.3rem;}
+.err-c p{font-size:0.78rem;color:var(--gris);line-height:1.6;}
+.err-a{display:inline-flex;align-items:center;gap:0.3rem;margin-top:0.4rem;font-size:0.68rem;color:var(--rojo);font-family:'IBM Plex Mono',monospace;}
+.perfil-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--ink);margin:2rem 0;}
+.pfitem{background:var(--papel);padding:1.6rem;}
+.pfitem h4{font-family:'Playfair Display',serif;font-size:0.98rem;font-weight:700;margin-bottom:0.4rem;}
+.pfitem p{font-size:0.78rem;color:var(--gris);line-height:1.6;}
+.cambios-g{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:2rem 0;}
+.cc{border:1px solid var(--gris-claro);padding:1.3rem;transition:all 0.2s;}
+.cc:hover{border-color:var(--ink);background:var(--crema);}
+.cc-tag{font-family:'IBM Plex Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--rojo);margin-bottom:0.5rem;display:block;}
+.cc h4{font-family:'Playfair Display',serif;font-size:0.92rem;font-weight:700;margin-bottom:0.3rem;}
+.cc p{font-size:0.76rem;color:var(--gris);line-height:1.5;}
+.dir-cat{font-family:'IBM Plex Mono',monospace;font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--rojo);padding-bottom:0.5rem;border-bottom:1px solid var(--gris-claro);margin:2rem 0 1rem;}
+.der-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0.7rem;margin-bottom:1.5rem;}
+.der-c{background:var(--crema);padding:1.1rem;display:flex;gap:0.7rem;align-items:flex-start;}
+.der-c h4{font-size:0.82rem;font-weight:500;color:var(--ink);margin-bottom:0.2rem;}
+.der-c p{font-size:0.75rem;color:var(--gris);line-height:1.5;}
+.tel-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--ink);margin:1.5rem 0;}
+.tel-i{background:var(--papel);padding:1.4rem;text-align:center;}
+.tel-n{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--rojo);line-height:1;margin-bottom:0.3rem;}
+.tel-l{font-size:0.72rem;color:var(--gris);}
+.cta-f{background:var(--ink);padding:5rem 7%;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
+.cta-f h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.5rem);font-weight:900;color:var(--papel);line-height:1.15;margin-bottom:1rem;}
+.cta-f h2 em{font-style:italic;color:var(--dorado);}
+.cta-f p{font-size:0.84rem;color:rgba(244,240,230,0.55);line-height:1.7;margin-bottom:1.8rem;}
+.btn-p{display:inline-flex;padding:0.85rem 1.8rem;background:var(--rojo);color:var(--papel);text-decoration:none;font-family:'IBM Plex Mono',monospace;font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;transition:background 0.2s;}
+.btn-p:hover{background:var(--dorado);color:var(--ink);}
+.btn-s{display:inline-flex;padding:0.85rem 1.8rem;border:1px solid rgba(255,255,255,0.2);color:rgba(244,240,230,0.6);text-decoration:none;font-family:'IBM Plex Mono',monospace;font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;transition:all 0.2s;margin-left:0.8rem;}
+.btn-s:hover{border-color:var(--papel);color:var(--papel);}
+.sv-g{display:flex;flex-direction:column;gap:0.5rem;}
+.sv-i{display:flex;align-items:center;gap:0.9rem;padding:0.85rem 1rem;border:1px solid rgba(255,255,255,0.08);transition:border-color 0.2s;}
+.sv-i:hover{border-color:rgba(255,255,255,0.25);}
+.sv-n{font-size:0.8rem;color:rgba(244,240,230,0.7);}
+.sv-d{font-size:0.68rem;color:rgba(244,240,230,0.35);margin-top:0.1rem;}
+footer{background:#060606;padding:2rem 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-family:'IBM Plex Mono',monospace;font-size:0.6rem;letter-spacing:0.06em;color:#444;}
+footer a{color:#555;text-decoration:none;}
+footer a:hover{color:var(--dorado);}
+#puerta{position:fixed;inset:0;z-index:999;background:var(--papel);display:none;align-items:center;justify-content:center;flex-direction:column;gap:1rem;text-align:center;padding:2rem;}
+#puerta h2{font-family:'Playfair Display',serif;font-size:1.4rem;}
+#puerta p{font-size:0.85rem;color:var(--gris);}
+#puerta a{display:inline-block;margin-top:0.5rem;padding:0.8rem 1.8rem;background:var(--ink);color:var(--papel);text-decoration:none;font-family:'IBM Plex Mono',monospace;font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;}
+.chart-label{font-family:'IBM Plex Mono',monospace;font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gris);margin:2rem 0 0.8rem;}
+@media(max-width:900px){.cta-f,.cambios-g,.perfil-g{grid-template-columns:1fr;}.dato{grid-template-columns:1fr;}.portada h1{font-size:3rem;}.bg-num{display:none;}.tel-g{grid-template-columns:repeat(2,1fr);}.acord-prev{display:none;}}
+</style>
+
+
+
+
+<!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/barometro/reporte/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/barometro/reporte/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/barometro/reporte/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
+</head>
+<body>
+<div id="puerta"><h2>Access required</h2><p>This report is free — you just need to register.</p><a href="../">Sign in →</a></div>
+
+<nav><a href="../../" class="nav-brand">Anteros Legal</a><span class="nav-title">Barómetro Emprendedor 2026</span><a href="../../consulta/" class="nav-cta">Consult →</a>
+
+
+
+<!-- i18n:switch --><div class="lang-mini" role="navigation" aria-label="Idioma / Language"><a href="../../../barometro/reporte/" hreflang="es" lang="es">ES</a><a href="./" hreflang="en" lang="en" aria-current="page">EN</a></div><!-- /i18n:switch -->
+</nav>
+
+<header class="portada">
+  <div class="portada-volanta">Annual Report · 2026 Edition · Anteros Legal SpA</div>
+  <h1>Barómetro<br><em>Emprendedor</em><br>Punta Arenas</h1>
+  <p class="portada-sub">Hard data on the legal and immigration landscape for entrepreneurs in the Magallanes Region. Sources: SERMIG Report No. 5 · IOM Chile · Anteros Legal, 2026.</p>
+  <div class="portada-kpis">
+    <div class="pkpi"><div class="pkpi-n">+842%</div><div class="pkpi-l">Bolivian MERCOSUR visas<br>2023 → 2025</div></div>
+    <div class="pkpi"><div class="pkpi-n">23.778</div><div class="pkpi-l">Deportation orders issued<br>in 2025 — a record</div></div>
+    <div class="pkpi"><div class="pkpi-n">8</div><div class="pkpi-l">Data sections<br>in this report</div></div>
+    <div class="pkpi"><div class="pkpi-n">100%</div><div class="pkpi-l">Free · Instant<br>access</div></div>
+  </div>
+  <div class="bg-num">26</div>
+</header>
+
+<div class="indice">
+  <div class="indice-label">Table of contents — click to expand</div>
+  <div class="indice-links">
+    <a href="#s1" class="indice-link">01 · Chile in figures</a> <a href="#s2" class="indice-link">02 · Magallanes profile</a> <a href="#s3" class="indice-link">03 · 5 entrepreneur mistakes</a> <a href="#s4" class="indice-link">04 · Inspections by sector</a> <a href="#s5" class="indice-link">05 · 2026 legal changes</a> <a href="#s6" class="indice-link">06 · The 7 key figures</a> <a href="#s7" class="indice-link">A · Resources for businesses</a> <a href="#s8" class="indice-link">B · Directory for migrants</a>
+  </div>
+</div>
+<!-- S1 -->
+<div class="acord" id="s1">
+<button class="acord-hd open" onclick="tog(this)">
+  <div class="acord-left"><span class="acord-num">01</span><div><div class="acord-tit">Chile in figures: <em>migration by the numbers</em></div><div class="acord-prev">1.6 million foreigners · +68.6% in residence permits · 49,114 naturalization applications</div></div></div>
+  <span class="acord-arr">▼</span>
+</button>
+<div class="acord-body open">
+  <p class="txt">Chile is home to <strong>1,608,650 foreigners</strong> — 8.8% of the population. 41.6% are Venezuelan. This is a structural transformation of the labor market, not a passing trend.</p>
+  <div class="dato"><div class="dato-n">1.608.650</div><div class="dato-c"><h4>Foreigners in Chile — 2024 Census</h4><p>The size of the entire Santiago Metropolitan Region 20 years ago. Venezuela (41.6%), Colombia (14.9%), Peru (11.3%), Bolivia (8.3%).</p></div></div>
+  <p class="chart-label">Composition by nationality — Chile 2024</p>
+  <div style="position:relative;width:100%;height:250px;margin-bottom:2rem;"><canvas id="c-nac" role="img" aria-label="Bars: Venezuela 41.6%, Colombia 14.9%, Peru 11.3%, Bolivia 8.3%, Haiti 6.2%, Others 17.7%">Venezuela 41.6% · Colombia 14.9% · Peru 11.3% · Bolivia 8.3%</canvas></div>
+  <div class="grid-k">
+    <div class="kcard"><div class="kcard-n">+68,6%</div><div class="kcard-l">Increase in temporary residence permits granted, 2025 vs 2024</div><div class="kcard-s">SERMIG 2026</div></div>
+    <div class="kcard"><div class="kcard-n">239.414</div><div class="kcard-l">Temporary residence permits granted in 2025</div><div class="kcard-s">SERMIG 2026</div></div>
+    <div class="kcard"><div class="kcard-n">79,6%</div><div class="kcard-l">Of 2025 temporary residence permits decided in under 1 year (vs 61.1% in 2024)</div><div class="kcard-s">SERMIG 2026</div></div>
+    <div class="kcard"><div class="kcard-n">73,6%</div><div class="kcard-l">Of migrants in Chile are employed (vs 52.9% of Chileans)</div><div class="kcard-s">CASEN/SERMIG</div></div>
+    <div class="kcard"><div class="kcard-n">49.114</div><div class="kcard-l">Naturalization applications in 2024 — an all-time record</div><div class="kcard-s">SERMIG 2026</div></div>
+    <div class="kcard"><div class="kcard-n">58,7%</div><div class="kcard-l">Of permanent residence permits take between 1 and 2 years</div><div class="kcard-s">SERMIG 2026</div></div>
+  </div>
+  <p class="chart-label">Temporary residence permits granted, 2021–2025</p>
+  <div style="position:relative;width:100%;height:230px;margin-bottom:2rem;"><canvas id="c-rt" role="img" aria-label="Line: 2021 70k, 2022 118k, 2023 142k, 2024 142k, 2025 239k">2021: 70.000 · 2025: 239.414</canvas></div>
+  <div class="cita"><p>"Migrants in Chile have an employment rate 20 points above the Chilean population. They are the most active workforce in the country."</p><span class="cita-f">CASEN / SERMIG — Anteros Legal analysis 2026</span></div>
+</div>
+</div>
+<!-- S2 -->
+<div class="acord" id="s2">
+<button class="acord-hd" onclick="tog(this)">
+  <div class="acord-left"><span class="acord-num">02</span><div><div class="acord-tit">Migrants in Magallanes: <em>a different profile</em></div><div class="acord-prev">A place of permanent settlement · +842% MERCOSUR visas · A workforce with contracts</div></div></div>
+  <span class="acord-arr">▼</span>
+</button>
+<div class="acord-body">
+  <p class="txt">Magallanes is not a transit zone — it is a place of <strong>permanent settlement</strong>. Those who arrive, stay. Migrants in Punta Arenas have contracts, work and bring their families.</p>
+  <div style="display:grid;grid-template-columns:1fr 280px;gap:3rem;align-items:start;margin:2rem 0;">
+    <div>
+      <div class="perfil-g">
+        <div class="pfitem"><h4>Greater share of ALR permits</h4><p>Workers arrive with paid-work (Actividad Lícita Remunerada) permits: they have formal contracts in food service, services, tourism and retail.</p></div>
+        <div class="pfitem"><h4>High family reunification</h4><p>Families choose Punta Arenas as their permanent home and reunite here. They do not come alone — they come with the whole family.</p></div>
+        <div class="pfitem"><h4>Permanent settlement</h4><p>Greater demand for long-term legal services: permanent residence, naturalization and family reunification.</p></div>
+      </div>
+    </div>
+    <div>
+      <p style="font-family:'IBM Plex Mono',monospace;font-size:0.58rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gris);margin-bottom:0.8rem;text-align:center;">Magallanes Region</p>
+      <svg viewBox="0 0 200 440" width="100%" style="display:block;">
+        <path d="M110,8 C114,10 118,16 116,23 C120,29 121,39 116,48 C120,56 118,66 112,73 C116,82 114,94 108,103 C112,114 110,127 103,138 C107,150 104,165 97,177 C101,190 98,207 90,220 C94,234 90,252 81,266 C85,282 80,302 68,317 C72,334 66,354 53,369 C55,388 48,408 34,422 C35,438 27,456 15,466 C11,470 7,472 4,469 C8,455 13,442 11,429 C20,415 26,399 24,385 C37,370 42,352 40,336 C53,320 58,300 56,282 C68,265 71,246 69,230 C80,213 82,194 80,179 C90,165 91,147 89,133 C97,120 97,104 95,92 C102,79 102,63 100,52 C106,40 106,26 110,8 Z" fill="#ddd8cc" stroke="#7a7165" stroke-width="0.8"/>
+        <path d="M15,466 C11,472 7,476 4,473 C2,468 5,460 10,454 C16,446 22,438 26,428 C31,416 34,404 32,392 C41,380 47,366 45,353 C57,338 62,320 60,304 C71,288 74,270 72,254 C82,238 84,220 82,205 C92,190 93,172 91,158 C99,144 99,127 97,114 C104,100 104,84 102,73 C108,60 108,45 112,28 C115,23 119,20 124,21 C128,23 131,30 131,38 C136,47 136,58 131,67 C136,76 134,88 128,96 C132,106 130,119 124,130 C128,142 126,157 119,169 C123,182 120,199 112,212 C116,227 113,246 104,260 C108,276 103,297 90,311 C94,329 89,349 76,363 C79,382 70,402 56,415 C59,432 50,450 37,462 C32,466 28,469 24,467 C20,464 18,460 15,466 Z" fill="#c0392b" stroke="#8b1e1a" stroke-width="0.8" opacity="0.88"/>
+        <circle cx="46" cy="420" r="3.5" fill="#b8963e"/>
+        <line x1="50" y1="420" x2="65" y2="408" stroke="#b8963e" stroke-width="0.8"/>
+        <text x="67" y="412" font-family="Playfair Display,serif" font-size="9" fill="#0d0d0d" font-style="italic">Punta Arenas</text>
+        <circle cx="86" cy="200" r="2.5" fill="#7a7165"/>
+        <text x="91" y="204" font-family="IBM Plex Mono,monospace" font-size="7" fill="#7a7165">Santiago</text>
+        <rect x="4" y="428" width="10" height="6" fill="#c0392b" rx="1"/>
+        <text x="17" y="434" font-family="IBM Plex Mono,monospace" font-size="7" fill="#7a7165">Magallanes</text>
+        <text x="162" y="432" font-family="IBM Plex Mono,monospace" font-size="8" fill="#7a7165">N↑</text>
+      </svg>
+    </div>
+  </div>
+  <div class="dato"><div class="dato-n">+842%</div><div class="dato-c"><h4>MERCOSUR visas for Bolivians — 2023 to 2025</h4><p>Free of charge since Sept. 2023. Result: 129,220 visas in 2025 vs 13,700 in 2023. Most with an employment contract.</p></div></div>
+  <p class="chart-label">Bolivian MERCOSUR visas granted in Chile</p>
+  <div style="position:relative;width:100%;height:210px;margin-bottom:2rem;"><canvas id="c-merc" role="img" aria-label="Bars: 2023 13700, 2024 68000, 2025 129220">2023: 13.700 · 2024: 68.000 · 2025: 129.220</canvas></div>
+  <p class="txt"><strong>What many employers do not know:</strong> the MERCOSUR permit authorizes work, but the employer must still register the contract and pay social security contributions from day one, even while the visa is being processed.</p>
+</div>
+</div>
+<!-- S3 -->
+<div class="acord" id="s3">
+<button class="acord-hd" onclick="tog(this)">
+  <div class="acord-left"><span class="acord-num">03</span><div><div class="acord-tit">The 5 <em>most common</em> legal mistakes</div><div class="acord-prev">Expired business license · Unverified visa · No Labor Directorate registration · No health permit · Wrong company type</div></div></div>
+  <span class="acord-arr">▼</span>
+</button>
+<div class="acord-body">
+  <p class="txt">In 13 years of practice in Punta Arenas, we have seen the same mistakes again and again. These are the ones that most often end in fines, closures or labor disputes.</p>
+  <div style="margin:1.5rem 0;">
+    <div class="err-item"><div class="err-n">01</div><div class="err-c"><h4>Operating without a valid business license</h4><p>The municipal business license is renewed every year between January and March. Regular inspections — fines of 1 to 5 UTM and possible temporary closure.</p><span class="err-a">⚠ Inspected by: Municipality of Punta Arenas</span></div></div>
+    <div class="err-item"><div class="err-n">02</div><div class="err-c"><h4>Hiring foreign workers without checking their visa type</h4><p>Not every visa authorizes work. A tourist, a visa in process or an expired visa does not grant work authorization. Fines from 3 UTM.</p><span class="err-a">⚠ Inspected by: Labor Inspectorate + Immigration</span></div></div>
+    <div class="err-item"><div class="err-n">03</div><div class="err-c"><h4>Not registering contracts with the Labor Inspectorate</h4><p>The contract with a foreign worker must be registered. Without registration, the employer cannot prove compliance in an inspection.</p><span class="err-a">⚠ Inspected by: Labor Directorate</span></div></div>
+    <div class="err-item"><div class="err-n">04</div><div class="err-c"><h4>Not having a valid health permit</h4><p>Critical in food service, food production and tourism. It is valid for a limited time and must be renewed. The Regional Health Secretariat can close the premises on the spot.</p><span class="err-a">⚠ Inspected by: Magallanes Regional Health Secretariat</span></div></div>
+    <div class="err-item"><div class="err-n">05</div><div class="err-c"><h4>Forming a company without legal advice</h4><p>ReactChile makes digital incorporation easy, but it does not advise on the right company type. SRL vs SpA has tax consequences that are costly to fix later.</p><span class="err-a">⚠ Impact: Tax and civil liability</span></div></div>
+  </div>
+  <p class="chart-label">Risk level by type of mistake (1–5)</p>
+  <div style="position:relative;width:100%;height:210px;margin-bottom:1rem;"><canvas id="c-err" role="img" aria-label="Horizontal bars of risk by mistake">Risk level from 1 to 5 for each mistake</canvas></div>
+</div>
+</div>
+<!-- S4 -->
+<div class="acord" id="s4">
+<button class="acord-hd" onclick="tog(this)">
+  <div class="acord-left"><span class="acord-num">04</span><div><div class="acord-tit">Inspections: <em>who and why</em></div><div class="acord-prev">Food service and tourism = high risk · 23,778 deportation orders = risk for employers</div></div></div>
+  <span class="acord-arr">▼</span>
+</button>
+<div class="acord-body">
+  <p class="txt">Not all sectors carry the same risk. These are the most inspected sectors in Magallanes and the violations public agencies prioritize.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Sector</th><th>Inspecting agency</th><th>Most common violation</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Food service</strong></td><td>Health Secretariat + Labor Inspectorate</td><td>Health permit + migrant contracts</td><td><span class="bd bd-r">High</span></td></tr>
+      <tr><td><strong>Tourism</strong></td><td>Sernatur + Labor Inspectorate</td><td>Licensing + migrant contracts</td><td><span class="bd bd-r">High</span></td></tr>
+      <tr><td><strong>Retail</strong></td><td>Municipality + SII (tax service)</td><td>License + receipts</td><td><span class="bd bd-d">Medium</span></td></tr>
+      <tr><td><strong>Construction</strong></td><td>Municipal Works Department + Labor Inspectorate</td><td>Building permits + subcontractors</td><td><span class="bd bd-d">Medium</span></td></tr>
+      <tr><td><strong>Transport</strong></td><td>Ministry of Transport</td><td>Vehicle licensing</td><td><span class="bd bd-g">Low-Medium</span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="dato"><div class="dato-n">23.778</div><div class="dato-c"><h4>Administrative deportation orders in 2025 — an all-time record</h4><p>Every deportation is also a problem for the employer: an immediate vacancy, possible labor complaints and exposure to inspections. Prevention is always cheaper than crisis.</p></div></div>
+  <p class="chart-label">Risk map by sector in Magallanes</p>
+  <div style="position:relative;width:100%;max-width:440px;height:320px;margin:0 auto 2rem;"><canvas id="c-rad" role="img" aria-label="Tax-risk radar by sector">Food service, tourism, retail, construction, transport</canvas></div>
+</div>
+</div>
+<!-- S5 -->
+<div class="acord" id="s5">
+<button class="acord-hd" onclick="tog(this)">
+  <div class="acord-left"><span class="acord-num">05</span><div><div class="acord-tit">2026 legal changes <em>that affect your business</em></div><div class="acord-prev">40 hours · MERCOSUR updated · Stricter health rules · ReactChile and its risks</div></div></div>
+  <span class="acord-arr">▼</span>
+</button>
+<div class="acord-body">
+  <p class="txt">The regulatory framework has changed significantly over the last 12 months. These are the most relevant changes for entrepreneurs in Magallanes.</p>
+  <div class="cambios-g">
+    <div class="cc"><span class="cc-tag">Labor · Gradual rollout</span><h4>40-Hour Work Week Law</h4><p>Contracts must be updated. Employers with foreign workers have a double obligation: comply with the working-hours rule and keep the contract valid for the visa.</p></div>
+    <div class="cc"><span class="cc-tag">Immigration · New requirements</span><h4>2026 work visa updates</h4><p>New document requirements for ALR and MERCOSUR visas. Update forms and check that contracts meet SERMIG’s new standards.</p></div>
+    <div class="cc"><span class="cc-tag">Health · Stricter</span><h4>New health requirements</h4><p>The Regional Health Secretariat has tightened health-permit standards. Owners with permits issued before 2023 should check they are still valid.</p></div>
+    <div class="cc"><span class="cc-tag">Corporate · Digital but risky</span><h4>ReactChile and digital incorporation</h4><p>The platform makes online incorporation easy, but the most common mistake is choosing the wrong company type. SRL vs SpA has significant tax consequences.</p></div>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>Regulatory change</th><th>Impact on entrepreneurs</th></tr></thead>
+    <tbody>
+      <tr><td><strong>40-hour law</strong></td><td>Contract adjustments, especially for young workers and extended shifts</td></tr>
+      <tr><td><strong>2026 migrant work visas</strong></td><td>New ALR and MERCOSUR requirements — review contracts and documents</td></tr>
+      <tr><td><strong>Health requirements</strong></td><td>Stricter permits in food service and tourism</td></tr>
+      <tr><td><strong>ReactChile</strong></td><td>Easier digital process, greater risk of choosing the wrong company type</td></tr>
+      <tr><td><strong>More deportations</strong></td><td>Workers at risk = employers at risk — immigration compliance is urgent</td></tr>
+    </tbody>
+  </table></div>
+</div>
+</div>
+
+<!-- S6 -->
+<div class="acord" id="s6">
+<button class="acord-hd" onclick="tog(this)">
+  <div class="acord-left"><span class="acord-num">06</span><div><div class="acord-tit">The 7 figures <em>that change everything</em></div><div class="acord-prev">The highest-impact numbers in the 2026 Barometer</div></div></div>
+  <span class="acord-arr">▼</span>
+</button>
+<div class="acord-body">
+  <div class="grid-k">
+    <div class="kcard"><div class="kcard-n">+842%</div><div class="kcard-l">Bolivian MERCOSUR visas 2023 → 2025. Is your company ready?</div></div>
+    <div class="kcard"><div class="kcard-n">44,8%</div><div class="kcard-l">Of households with foreign workers have informal employment — almost 1 in 2</div></div>
+    <div class="kcard"><div class="kcard-n">23.778</div><div class="kcard-l">Deportation orders in 2025 — an all-time record. Early defense is essential</div></div>
+    <div class="kcard"><div class="kcard-n">73,6%</div><div class="kcard-l">Of migrants in Chile are employed (vs 52.9% of Chileans)</div></div>
+    <div class="kcard"><div class="kcard-n">1.608.650</div><div class="kcard-l">Foreigners in Chile — the size of the Metropolitan Region 20 years ago</div></div>
+    <div class="kcard"><div class="kcard-n">49.114</div><div class="kcard-l">Naturalization applications in 2024 — a record. Migrants want to stay</div></div>
+    <div class="kcard"><div class="kcard-n">79,6%</div><div class="kcard-l">Of 2025 temporary residence permits decided in under 1 year. Processing times improved</div></div>
+  </div>
+  <p class="chart-label">Temporary residence permits decided in under 1 year: 2024 vs 2025</p>
+  <div style="position:relative;width:100%;height:170px;margin-bottom:2rem;"><canvas id="c-rtc" role="img" aria-label="Bars: 2024 61.1%, 2025 79.6%">2024: 61,1% · 2025: 79,6%</canvas></div>
+</div>
+</div>
+<!-- S7 -->
+<div class="acord" id="s7" style="background:rgba(236,231,216,0.35);">
+<button class="acord-hd" onclick="tog(this)" style="background:rgba(236,231,216,0.35);">
+  <div class="acord-left"><span class="acord-num">A</span><div><div class="acord-tit">If you are an employer: <em>where to check and regularize</em></div><div class="acord-prev">SERMIG · Labor Inspectorate · Health Secretariat · Municipality · Civil Registry</div></div></div>
+  <span class="acord-arr">▼</span>
+</button>
+<div class="acord-body">
+  <p class="txt">These are the public agencies you need to know as an employer of foreign workers in Magallanes. Each one can inspect you — and each one can also help you regularize before the fine arrives.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Agency</th><th>How it helps you as an employer</th><th>Contact in Punta Arenas</th><th>Hours</th></tr></thead>
+    <tbody>
+      <tr><td><strong>SERMIG</strong></td><td>Check visas. Look up ALR and MERCOSUR requirements. Regularize before an inspection.</td><td>Av. Manuel Bulnes #353<br><a href="https://tramites.serviciomigraciones.cl" target="_blank" style="color:var(--rojo);font-size:0.76rem;">tramites.serviciomigraciones.cl</a></td><td>Mon, Wed, Thu<br>8:30–12:30</td></tr>
+      <tr><td><strong>Labor Inspectorate</strong></td><td>Register contracts with foreign workers. Labor inquiries. Correct issues before formal proceedings.</td><td><a href="https://www.dt.gob.cl" target="_blank" style="color:var(--rojo);font-size:0.76rem;">www.dt.gob.cl</a> / 600 450 4000</td><td>Mon–Fri 8:30–14:00</td></tr>
+      <tr><td><strong>Regional Health Secretariat</strong></td><td>Health permit. Check validity. Request renewal.</td><td>Angamos #58, PA · +56 61 2244631</td><td>Mon–Fri 8:30–14:00</td></tr>
+      <tr><td><strong>Municipality</strong></td><td>Business license renewal (Jan–Mar). Ask about premises licensing.</td><td>Pedro Montt #1176 · +56 61 2200500</td><td>Mon–Fri 8:30–14:00</td></tr>
+      <tr><td><strong>Civil Registry</strong></td><td>Enrollment of foreign workers (RUN). Verification of identity documents.</td><td>I. Carrera Pinto #618 · <a href="https://www.registrocivil.cl" target="_blank" style="color:var(--rojo);font-size:0.76rem;">registrocivil.cl</a></td><td>Mon–Fri 8:30–14:00</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cita"><p>"Not knowing the law does not exempt the employer from liability. Checking the visa type before signing the contract is the single most important action a company can take."</p><span class="cita-f">Anteros Legal analysis — Law 21.325 on Migration and Foreigners</span></div>
+  <p class="txt" style="margin-top:1.5rem;">Questions about your company’s compliance? <a href="../../consulta/" style="color:var(--rojo);font-weight:500;">Request a compliance audit →</a></p>
+</div>
+</div>
+<!-- S8 -->
+<div class="acord" id="s8">
+<button class="acord-hd" onclick="tog(this)">
+  <div class="acord-left"><span class="acord-num">B</span><div><div class="acord-tit">If you are a migrant in Magallanes: <em>the resources available here</em></div><div class="acord-prev">Legal guidance · Health · Education · Emergencies · Source: IOM Chile 2024</div></div></div>
+  <span class="acord-arr">▼</span>
+</button>
+<div class="acord-body">
+  <p class="txt">Directory based on the <strong>IOM (UN Migration)</strong> leaflet — Useful Information for Refugees and Migrants in the Magallanes Region, updated April 2024. Contact details may have changed.</p>
+  <div class="dir-cat">Legal and immigration guidance</div>
+  <div class="tw"><table>
+    <thead><tr><th>Organization</th><th>What it helps with</th><th>Contact</th><th>Hours</th></tr></thead>
+    <tbody>
+      <tr><td><strong>SERMIG</strong></td><td>Residence permits, procedures, deportations, asylum, integration</td><td>Av. Manuel Bulnes #353<br><a href="https://reservatuhora.serviciomigraciones.cl" target="_blank" style="color:var(--rojo);font-size:0.76rem;">Book an appointment online</a></td><td>Mon, Wed, Thu<br>8:30–12:30</td></tr>
+      <tr><td><strong>INCAMI Magallanes</strong></td><td>Residence applications, procedures, explanatory letters. Free service by appointment.</td><td>Fagnano #630, piso 2<br>📧 puntaarenas@incami.cl<br>💬 +56 944020367</td><td>Mon, Wed, Fri<br>9:00–13:00 (by appointment)</td></tr>
+      <tr><td><strong>INDH Magallanes (National Human Rights Institute)</strong></td><td>Legal advice on deportation, asylum and discrimination. No documents needed to ask.</td><td>Croacia #499 · +56 94428 8309</td><td>Mon–Thu 9:30–12:30<br>Fri 9:30–12:30</td></tr>
+      <tr><td><strong>CAJ — Legal Aid Corporation</strong></td><td>Legal guidance: family, civil, labor. Defense against deportation orders.</td><td>Magallanes #809 / Julio Roca #1022</td><td>Tue, Wed, Thu 8:30–13:00</td></tr>
+      <tr><td><strong>SJM — MigrApp</strong></td><td>Regularization and rights. An app in several languages for all of Latin America.</td><td><a href="https://www.migrapp.sjmchile.org" target="_blank" style="color:var(--rojo);">migrapp.sjmchile.org</a></td><td>Mon–Fri 9:00–18:00</td></tr>
+      <tr><td><strong>UNHCR Chile</strong></td><td>Asylum procedures, stateless persons. No documents needed to ask.</td><td>Independencia #538<br>📧 albergue@fidexii.cl</td><td>Tue–Thu 9:00–13:00</td></tr>
+    </tbody>
+  </table></div>
+  <div class="dir-cat">Health — fundamental rights</div>
+  <div class="der-g">
+    <div class="der-c"><span style="font-size:1.3rem;flex-shrink:0;">✅</span><div><h4>Universal access</h4><p>Everyone in Chile has the right to public health care, regardless of their immigration status.</p></div></div>
+    <div class="der-c"><span style="font-size:1.3rem;flex-shrink:0;">🤰</span><div><h4>Pregnancy</h4><p>Full access during pregnancy, childbirth and up to 12 months after birth. No health center can deny care.</p></div></div>
+    <div class="der-c"><span style="font-size:1.3rem;flex-shrink:0;">🚨</span><div><h4>Emergencies</h4><p>The Emergency Law guarantees care at any facility. They cannot demand a cash deposit.</p></div></div>
+    <div class="der-c"><span style="font-size:1.3rem;flex-shrink:0;">📝</span><div><h4>Without an NIP</h4><p>If your status is irregular, go to the nearest CESFAM (primary care center) and ask Social Services to process your NIP (provisional ID number).</p></div></div>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>Service</th><th>What it offers</th><th>Contact</th><th>Hours</th></tr></thead>
+    <tbody>
+      <tr><td><strong>CESFAM Carlos Ibáñez</strong></td><td>Primary care. NIP processing for migrants without regular documents.</td><td>Av. Eduardo Frei #1102 · +56 612282579</td><td>Mon–Fri 8:00–20:00</td></tr>
+      <tr><td><strong>CESFAM Dr. Lautaro Navarro</strong></td><td>Primary care. 24-hour SAPU emergency service.</td><td>Los Flamencos #01364 · +56 612293000</td><td>24 hrs.</td></tr>
+      <tr><td><strong>FONASA Magallanes</strong></td><td>Public health insurance. Tier A is free for migrants without resources.</td><td>Bories #432 · +56 61 2291696<br><a href="https://www.fonasa.cl" target="_blank" style="color:var(--rojo);font-size:0.76rem;">fonasa.cl</a></td><td>Mon–Fri 8:40–14:00</td></tr>
+      <tr><td><strong>Hospital Clínico Magallanes</strong></td><td>Emergencies. No restrictions based on immigration status.</td><td>Los Flamencos #01364 · +56 61 2293000</td><td>24 hrs.</td></tr>
+      <tr><td><strong>Salud Responde</strong></td><td>Guidance from health professionals. No documents needed.</td><td>600.360.7777 · <a href="https://www.saludresponde.cl" target="_blank" style="color:var(--rojo);font-size:0.76rem;">saludresponde.cl</a></td><td>24 hrs.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="dir-cat">Education — rights and how to enroll</div>
+  <p class="txt">Education <strong>cannot be denied</strong> because of the irregular immigration status of the child or adolescent or of their parents. All children and adolescents have the right to enroll.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Service</th><th>What for</th><th>Contact</th><th>Hours</th></tr></thead>
+    <tbody>
+      <tr><td><strong>SECREDUC Magallanes</strong> (ages 5–18)</td><td>School enrollment. IPE (provisional school ID) for children without documents. <a href="https://www.solicitud-ipe.mineduc.cl" target="_blank" style="color:var(--rojo);font-size:0.76rem;">Request an IPE online</a></td><td>I. Carrera Pinto #1259 · +56 612740200</td><td>Mon, Wed, Fri 9:00–12:30</td></tr>
+      <tr><td><strong>JUNJI</strong> (ages 0–4)</td><td>Nursery schools. Accepts a passport, ID card or birth certificate.</td><td>José Menéndez #788 · +56 612223253</td><td>Mon–Thu 8:30–17:30</td></tr>
+      <tr><td><strong>Fundación Integra</strong> (ages 0–4)</td><td>Nurseries and kindergartens. Same document requirements as JUNJI.</td><td>José Menéndez #756, 2nd floor · +56 61 2297300</td><td>Mon–Thu 8:30–17:30</td></tr>
+    </tbody>
+  </table></div>
+  <div class="dir-cat">Emergency numbers — free, no phone credit needed</div>
+  <div class="tel-g">
+    <div class="tel-i"><div class="tel-n">133</div><div class="tel-l">Police (Carabineros)</div></div>
+    <div class="tel-i"><div class="tel-n">131</div><div class="tel-l">SAMU Ambulance</div></div>
+    <div class="tel-i"><div class="tel-n">132</div><div class="tel-l">Fire Department</div></div>
+    <div class="tel-i"><div class="tel-n">134</div><div class="tel-l">PDI (Investigative Police)</div></div>
+    <div class="tel-i"><div class="tel-n">1455</div><div class="tel-l">Violence against women</div></div>
+    <div class="tel-i"><div class="tel-n">600.360.7777</div><div class="tel-l">Salud Responde</div></div>
+  </div>
+  <p style="font-size:0.68rem;color:var(--gris);margin-top:1.5rem;font-family:'IBM Plex Mono',monospace;">Source: IOM Chile — Useful Information for Refugees and Migrants in the Magallanes and Chilean Antarctic Region. Updated April 2024. <a href="https://chile.iom.int" target="_blank" style="color:var(--gris);">chile.iom.int</a></p>
+</div>
+</div>
+<!-- CTA + FOOTER + JS -->
+<section class="cta-f">
+  <div>
+    <h2>Is your company<br><em>compliant</em>?</h2>
+    <p>If you have doubts about your company’s legal status, your contracts with foreign workers or your current licenses and permits, the next step is a consultation with us. Quick, direct and with no commitment. We assist in Spanish and English.</p>
+    <div><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-p" target="_blank">Direct WhatsApp →</a><a href="https://calendly.com/anteroslegal" class="btn-s" target="_blank">Book a diagnosis</a></div>
+  </div>
+  <div class="sv-g">
+    <div class="sv-i"><span style="font-size:1.1rem;">🏢</span><div><div class="sv-n">Corporate Immigration Compliance</div><div class="sv-d">Audit, contracts and regular-employer certification</div></div></div>
+    <div class="sv-i"><span style="font-size:1.1rem;">⚡</span><div><div class="sv-n">Inspection Response Audit</div><div class="sv-d">If you have already been notified, we act immediately</div></div></div>
+    <div class="sv-i"><span style="font-size:1.1rem;">📋</span><div><div class="sv-n">Company Formation</div><div class="sv-d">SpA, EIRL, SRL with legal advice in 48 hours</div></div></div>
+    <div class="sv-i"><span style="font-size:1.1rem;">⚖️</span><div><div class="sv-n">Monthly Legal Partner</div><div class="sv-d">Ongoing advice — unlimited consultations</div></div></div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Anteros Legal SpA · Punta Arenas, Chile</span> <span>Sources: SERMIG Report No. 5 · 2024 Census · CASEN · IOM Chile 2024</span>
+  <div style="display:flex;gap:1.5rem;"><a href="../../">Home</a><a href="../../privacidad/">Privacy</a><a href="../../consulta/">Consultation</a></div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+(function(){
+  const ok=sessionStorage.getItem('barometro_acceso');
+  if(!ok){const p=document.getElementById('puerta');p.style.display='flex';}
+  const n=sessionStorage.getItem('barometro_nombre');
+  if(n){const s=document.querySelector('.portada-sub');if(s){const sp=document.createElement('span');sp.style.cssText='display:block;font-family:IBM Plex Mono,monospace;font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(244,240,230,0.35);margin-top:1rem;';sp.textContent='Por '+n;s.appendChild(sp);}}
+})();
+
+function tog(btn){
+  const b=btn.nextElementSibling;
+  const isO=b.classList.contains('open');
+  btn.classList.toggle('open',!isO);
+  b.classList.toggle('open',!isO);
+  if(!isO)setTimeout(()=>btn.scrollIntoView({behavior:'smooth',block:'start'}),50);
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  const first=document.querySelector('.acord-hd');
+  if(first&&!first.classList.contains('open'))tog(first);
+});
+
+document.querySelectorAll('.indice-link').forEach(l=>{
+  l.addEventListener('click',()=>{
+    const t=document.querySelector(l.getAttribute('href'));
+    if(!t)return;
+    const btn=t.querySelector('.acord-hd');
+    if(btn&&!btn.classList.contains('open'))tog(btn);
+  });
+});
+
+const ROJO='#c0392b',DORADO='#b8963e',GRIS='#aaa8a0',VERDE='#1a5a30';
+
+new Chart(document.getElementById('c-nac'),{type:'bar',data:{labels:['Venezuela','Colombia','Perú','Bolivia','Haití','Otros'],datasets:[{label:'% migrant',data:[41.6,14.9,11.3,8.3,6.2,17.7],backgroundColor:[ROJO,DORADO,GRIS,'#c9803a','#5a7a5a','#6a8a9a'],borderRadius:2}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y+'%'}}},scales:{y:{beginAtZero:true,ticks:{callback:v=>v+'%'},grid:{color:'rgba(0,0,0,0.05)'}},x:{grid:{display:false}}}}});
+
+new Chart(document.getElementById('c-rt'),{type:'line',data:{labels:['2021','2022','2023','2024','2025'],datasets:[{label:'Temporary Residence Permits',data:[70000,118000,142000,142000,239414],borderColor:ROJO,backgroundColor:'rgba(192,57,43,0.1)',tension:0.35,fill:true,pointBackgroundColor:ROJO,pointRadius:5}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y.toLocaleString('es-CL')}}},scales:{y:{beginAtZero:false,ticks:{callback:v=>v>=1000?Math.round(v/1000)+'k':v},grid:{color:'rgba(0,0,0,0.05)'}},x:{grid:{display:false}}}}});
+
+new Chart(document.getElementById('c-merc'),{type:'bar',data:{labels:['2023','2024','2025'],datasets:[{label:'Bolivian MERCOSUR visas',data:[13700,68000,129220],backgroundColor:[GRIS,DORADO,ROJO],borderRadius:3}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y.toLocaleString('es-CL')+' visas'}}},scales:{y:{beginAtZero:true,ticks:{callback:v=>v>=1000?Math.round(v/1000)+'k':v},grid:{color:'rgba(0,0,0,0.05)'}},x:{grid:{display:false}}}}});
+
+new Chart(document.getElementById('c-err'),{type:'bar',data:{labels:['Incorporation without advice','No health permit','Not registered with Labor Directorate','Unverified visa','Expired license'],datasets:[{label:'Risk level (1–5)',data:[4,5,4,5,3],backgroundColor:[DORADO,ROJO,DORADO,ROJO,GRIS],borderRadius:2}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.x+' / 5'}}},scales:{x:{beginAtZero:true,max:5,ticks:{stepSize:1},grid:{color:'rgba(0,0,0,0.05)'}},y:{grid:{display:false}}}}});
+
+new Chart(document.getElementById('c-rad'),{type:'radar',data:{labels:['Gastronomía','Turismo','Comercio','Construcción','Transporte'],datasets:[{label:'Tax risk',data:[5,5,3,3,2],backgroundColor:'rgba(192,57,43,0.15)',borderColor:ROJO,pointBackgroundColor:ROJO,pointRadius:5,pointHoverRadius:7}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{r:{min:0,max:5,ticks:{stepSize:1,callback:v=>v===0?'':v===5?'Very high':v===3?'Medio':v===1?'Bajo':''},grid:{color:'rgba(0,0,0,0.08)'},angleLines:{color:'rgba(0,0,0,0.08)'}}}}});
+
+new Chart(document.getElementById('c-rtc'),{type:'bar',data:{labels:['2024','2025'],datasets:[{label:'% temporary residence permits decided in under 1 year',data:[61.1,79.6],backgroundColor:[GRIS,ROJO],borderRadius:4}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y+'%'}}},scales:{y:{beginAtZero:false,min:50,max:85,ticks:{callback:v=>v+'%'},grid:{color:'rgba(0,0,0,0.05)'}},x:{grid:{display:false}}}}});
+</script>
+</body>
+</html>
