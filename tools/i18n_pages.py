@@ -1,0 +1,312 @@
+# -*- coding: utf-8 -*-
+"""Traducción por segmentos de las páginas internas de anteroslegal.cl.
+
+  python3 tools/i18n_pages.py extract   # textos en español -> tools/i18n/<pagina>.es.json
+  python3 tools/i18n_pages.py build     # genera /<idioma>/<pagina>/index.html
+
+Las traducciones viven en tools/i18n/<pagina>.<idioma>.json como
+{"texto en español": "traducción"}. Si un texto cambia en la página en
+español, `extract` lo muestra como pendiente y `build` lo deja en español
+hasta que se traduzca. Las páginas en español no se tocan salvo para
+agregar el selector de idioma y los hreflang (idempotente).
+"""
+import html, json, os, posixpath, re, sys
+from html.parser import HTMLParser
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, quote
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DIR = os.path.join(ROOT, 'tools', 'i18n')
+SITE = 'https://anteroslegal.cl'
+PAGES = ['servicios', 'consulta', 'responsabilidad-social', 'prensa']
+LANGS = ['en', 'pt', 'fr', 'ht']
+ALL = ['es'] + LANGS
+SHORT = {'es': 'ES', 'en': 'EN', 'pt': 'PT', 'fr': 'FR', 'ht': 'KREYÒL'}
+NAMES = {'es': 'Español', 'en': 'English', 'pt': 'Português', 'fr': 'Français', 'ht': 'Kreyòl'}
+TRANSLATED = {'/'} | {f'/{p}/' for p in PAGES}
+
+INLINE = {'a', 'strong', 'em', 'b', 'i', 'span', 'small', 'br', 'sup', 'sub', 'code', 'abbr', 'u', 's', 'mark', 'cite', 'q'}
+VOID = {'br', 'img', 'input', 'meta', 'link', 'hr', 'source', 'wbr', 'area', 'base', 'col', 'embed', 'param', 'track'}
+SKIP = {'script', 'style', 'svg', 'noscript', 'textarea'}
+ATTRS = {'alt', 'title', 'aria-label', 'placeholder'}
+LETTERS = re.compile(r'[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,}')
+
+
+def src_path(page):
+    return os.path.join(ROOT, page, 'index.html')
+
+
+class Seg(HTMLParser):
+    """Finds translatable spans: runs of text + inline tags between block boundaries."""
+
+    def __init__(self, text):
+        super().__init__(convert_charrefs=False)
+        self.text = text
+        self.lines = [0]
+        for m in re.finditer('\n', text):
+            self.lines.append(m.end())
+        self.segs = []      # (start, end)
+        self.attrs = []     # (start, end) of attribute values
+        self.run = []       # list of (start, end, kind, tag) tokens
+        self.skip = 0
+
+    def off(self):
+        l, c = self.getpos()
+        return self.lines[l - 1] + c
+
+    def flush(self):
+        run, self.run = self.run, []
+        if not any(k == 'text' and LETTERS.search(self.text[a:b]) for a, b, k, _ in run):
+            return
+        # trim tokens at both ends that carry no text (whitespace, stray tags)
+        while run and not (run[0][2] == 'text' and self.text[run[0][0]:run[0][1]].strip()) and run[0][2] != 'open':
+            run.pop(0)
+        while run and not (run[-1][2] == 'text' and self.text[run[-1][0]:run[-1][1]].strip()) and run[-1][2] != 'close':
+            run.pop()
+        stack, ok = [], True
+        for a, b, k, t in run:
+            if k == 'open' and t not in VOID:
+                stack.append(t)
+            elif k == 'close':
+                if stack and stack[-1] == t:
+                    stack.pop()
+                else:
+                    ok = False
+        if ok and not stack and run:
+            a, b = run[0][0], run[-1][1]
+            raw = self.text[a:b]
+            lead = len(raw) - len(raw.lstrip())
+            trail = len(raw) - len(raw.rstrip())
+            self.segs.append((a + lead, b - trail))
+        else:
+            for a, b, k, _ in run:
+                if k == 'text' and LETTERS.search(self.text[a:b]):
+                    raw = self.text[a:b]
+                    lead = len(raw) - len(raw.lstrip())
+                    trail = len(raw) - len(raw.rstrip())
+                    self.segs.append((a + lead, b - trail))
+
+    def handle_starttag(self, tag, attrs):
+        start = self.off()
+        end = start + len(self.get_starttag_text())
+        if self.skip:
+            if tag in SKIP:
+                self.skip += 1
+            return
+        raw = self.get_starttag_text()
+        for name, val in attrs:
+            if val and (name in ATTRS or (tag == 'meta' and name == 'content' and
+                        re.search(r'name="description"|property="og:(title|description)"', raw))):
+                if LETTERS.search(val):
+                    m = re.search(r'\s' + re.escape(name) + r'\s*=\s*"([^"]*)"', raw)
+                    if m:
+                        self.attrs.append((start + m.start(1), start + m.end(1)))
+        if tag in SKIP:
+            self.flush()
+            self.skip = 1
+            return
+        if tag in INLINE:
+            self.run.append((start, end, 'open', tag))
+        else:
+            self.flush()
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if not self.skip and tag in INLINE and self.run and self.run[-1][3] == tag and self.run[-1][2] == 'open':
+            self.run[-1] = (self.run[-1][0], self.run[-1][1], 'void', tag)
+
+    def handle_endtag(self, tag):
+        start = self.off()
+        end = self.text.index('>', start) + 1
+        if self.skip:
+            if tag in SKIP:
+                self.skip -= 1
+            return
+        if tag in INLINE:
+            self.run.append((start, end, 'close', tag))
+        else:
+            self.flush()
+
+    def handle_data(self, data):
+        if self.skip:
+            return
+        start = self.off()
+        self.run.append((start, start + len(data), 'text', None))
+
+    def handle_entityref(self, name):
+        if not self.skip:
+            s = self.off()
+            self.run.append((s, s + len(name) + 2, 'text', None))
+
+    def handle_charref(self, name):
+        if not self.skip:
+            s = self.off()
+            self.run.append((s, s + len(name) + 3, 'text', None))
+
+    def close(self):
+        super().close()
+        self.flush()
+
+
+def norm(s):
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def wa_texts(text):
+    """Prefilled WhatsApp messages: (start, end, decoded) for each ?text= value."""
+    out = []
+    for m in re.finditer(r'https://wa\.me/\d+\?text=([^"&]+)', text):
+        from urllib.parse import unquote
+        out.append((m.start(1), m.end(1), unquote(m.group(1))))
+    return out
+
+
+def spans(text):
+    p = Seg(text)
+    p.feed(text)
+    p.close()
+    out = [(a, b, 'html') for a, b in p.segs] + [(a, b, 'attr') for a, b in p.attrs]
+    title = re.search(r'<title>(.*?)</title>', text, flags=re.S)
+    if title:
+        out.append((title.start(1), title.end(1), 'html'))
+    out += [(a, b, 'wa') for a, b, _ in wa_texts(text)]
+    out = sorted(set(out))
+    # drop spans nested in others
+    res = []
+    for s in out:
+        if res and s[0] < res[-1][1]:
+            continue
+        res.append(s)
+    return res
+
+
+def key_of(text, a, b, kind):
+    if kind == 'wa':
+        from urllib.parse import unquote
+        return unquote(text[a:b])
+    return norm(text[a:b])
+
+
+def strip_switcher(text):
+    text = re.sub(r'\n?<!-- i18n:switch -->.*?<!-- /i18n:switch -->', '', text, flags=re.S)
+    text = re.sub(r'\n?<!-- i18n:head -->.*?<!-- /i18n:head -->', '', text, flags=re.S)
+    return text
+
+
+def extract():
+    os.makedirs(DIR, exist_ok=True)
+    for page in PAGES:
+        text = strip_switcher(open(src_path(page), encoding='utf-8').read())
+        keys = []
+        for a, b, k in spans(text):
+            kk = key_of(text, a, b, k)
+            if kk not in keys:
+                keys.append(kk)
+        json.dump(keys, open(os.path.join(DIR, f'{page}.es.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        miss = {}
+        for l in LANGS:
+            f = os.path.join(DIR, f'{page}.{l}.json')
+            tr = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+            miss[l] = sum(1 for k in keys if k not in tr)
+        print(f'{page}: {len(keys)} textos · pendientes {miss}')
+
+
+def page_url(lang, page):
+    return f'{SITE}/' + ('' if lang == 'es' else lang + '/') + (page + '/' if page else '')
+
+
+def rel_link(url, lang, page):
+    """Rewrite a link from the Spanish page so it works from /<lang>/<page>/."""
+    if not url or url.startswith(('#', 'mailto:', 'tel:', 'data:', 'javascript:')):
+        return url
+    base = f'{SITE}/{page}/'
+    absu = urljoin(base, url)
+    sp = urlsplit(absu)
+    if sp.netloc != 'anteroslegal.cl':
+        return url
+    path = sp.path or '/'
+    target = (f'/{lang}' + path) if path in TRANSLATED else path
+    here = f'/{lang}/{page}/'
+    rel = posixpath.relpath(target, here)
+    if target.endswith('/') and not rel.endswith('/'):
+        rel += '/'
+    if rel == './':
+        rel = './'
+    return urlunsplit(('', '', rel, sp.query, sp.fragment))
+
+
+def switcher(lang, page):
+    here = f'/{lang}/{page}/' if lang != 'es' else f'/{page}/'
+    links = []
+    for l in ALL:
+        target = f'/{page}/' if l == 'es' else f'/{l}/{page}/'
+        href = posixpath.relpath(target, here) + '/'
+        if href == './/':
+            href = './'
+        cur = ' aria-current="page"' if l == lang else ''
+        links.append(f'<a href="{href}" hreflang="{l}" lang="{l}"{cur}>{SHORT[l]}</a>')
+    return ('\n<!-- i18n:switch --><div class="lang-mini" role="navigation" aria-label="Idioma / Language">'
+            + ''.join(links) + '</div><!-- /i18n:switch -->')
+
+
+HEAD_CSS = ('<style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}'
+            '.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;'
+            'text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;'
+            'text-transform:none;background:transparent}'
+            '.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}'
+            '.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}'
+            '@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style>')
+
+
+def head_block(lang, page):
+    alts = ''.join(f'<link rel="alternate" hreflang="{l}" href="{page_url(l, page)}">' for l in ALL)
+    alts += f'<link rel="alternate" hreflang="x-default" href="{page_url("es", page)}">'
+    return f'\n<!-- i18n:head -->{alts}{HEAD_CSS}<!-- /i18n:head -->'
+
+
+def add_chrome(text, lang, page):
+    text = strip_switcher(text)
+    text = text.replace('</head>', head_block(lang, page) + '\n</head>', 1)
+    i = text.index('</nav>')
+    text = text[:i] + switcher(lang, page) + '\n' + text[i:]
+    return text
+
+
+def build():
+    report = []
+    for page in PAGES:
+        src = strip_switcher(open(src_path(page), encoding='utf-8').read())
+        # Spanish source: switcher + hreflang only
+        open(src_path(page), 'w', encoding='utf-8').write(add_chrome(src, 'es', page))
+        for l in LANGS:
+            f = os.path.join(DIR, f'{page}.{l}.json')
+            tr = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+            out, last, missing = [], 0, 0
+            for a, b, k in spans(src):
+                kk = key_of(src, a, b, k)
+                out.append(src[last:a])
+                t = tr.get(kk)
+                if t is None:
+                    missing += 1
+                    out.append(src[a:b])
+                elif k == 'attr':
+                    out.append(html.escape(html.unescape(t), quote=True))
+                elif k == 'wa':
+                    out.append(quote(t, safe=''))
+                else:
+                    out.append(t)
+                last = b
+            out.append(src[last:])
+            t = ''.join(out)
+            t = re.sub(r'<html lang="es"', f'<html lang="{l}"', t, count=1)
+            t = re.sub(r'(\s(?:href|src|action)=")([^"]*)(")', lambda m: m.group(1) + rel_link(m.group(2), l, page) + m.group(3), t)
+            t = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + page_url(l, page), t)
+            t = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + page_url(l, page), t)
+            t = add_chrome(t, l, page)
+            os.makedirs(os.path.join(ROOT, l, page), exist_ok=True)
+            open(os.path.join(ROOT, l, page, 'index.html'), 'w', encoding='utf-8').write(t)
+            report.append(f'{l}/{page}: {missing} sin traducir')
+    print('\n'.join(report))
+
+
+if __name__ == '__main__':
+    {'extract': extract, 'build': build}[sys.argv[1]]()

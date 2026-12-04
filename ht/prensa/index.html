@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ht">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sal laprès Anteros Legal: atik nan medya, kolòn, aktivite ak kontak pou jounalis.">
+<title>Anteros Legal nan laprès</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: sala de prensa sobria — cabecera con cita, banda de cifras, hemeroteca en lista con fecha a la izquierda, actividades, ficha para periodistas */
+:root{
+  --bg:#FFFFFF; --surface:#FFFFFF; --ink:#000000; --muted:#55524a; --line:#e3dfcf;
+  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF;
+  --display:"RoxboroughCF", "Roxborough CF", "Playfair Display", Georgia, serif;
+  --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0;line-height:1.15}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+
+/* Cabecera */
+.top{border-bottom:1px solid var(--line);background:var(--surface)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-size:20px;font-weight:600;text-decoration:none}
+.brand span{color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover,.nav a[aria-current]{color:var(--ink)}
+
+.hero .wrap{padding-block:56px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(36px,6vw,62px);margin-top:12px;font-weight:800}
+.hero h1 em{font-weight:400;color:var(--accent)}
+.hero p.lede{color:var(--muted);max-width:52ch;margin:18px 0 0}
+blockquote.pull{margin:0;border-left:3px solid var(--gold);padding:4px 0 4px 22px}
+blockquote.pull p{font-family:var(--display);font-style:italic;font-size:clamp(20px,2.4vw,26px);line-height:1.35;margin:0}
+blockquote.pull footer{margin-top:12px;font-size:13px;color:var(--muted)}
+
+/* Cifras */
+.stats{background:var(--deep);color:var(--deep-ink)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:28px}
+.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1}
+.stat span{font-size:13px;opacity:.8}
+
+section.block .wrap{padding-block:56px}
+.sechead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.sechead h2{font-size:clamp(26px,3.4vw,36px)}
+.sechead p{color:var(--muted);margin:0;max-width:46ch;font-size:15px}
+
+/* Hemeroteca */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters button{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.press{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.press li{display:grid;grid-template-columns:120px 1fr auto;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
+.press li[hidden]{display:none}
+.press time{font-family:var(--mono);font-size:13px;color:var(--muted);padding-top:4px}
+.press .outlet{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.press h3{font-size:21px;margin-top:4px;font-weight:400}
+.press h3 a{text-decoration:none}
+.press h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.press p{margin:6px 0 0;color:var(--muted);font-size:15px;max-width:62ch}
+.tag{font-family:var(--mono);font-size:11px;border:1px solid var(--line);padding:3px 8px;border-radius:4px;color:var(--muted);white-space:nowrap}
+.press li>div{min-width:0}
+
+/* Actividades */
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.act{background:var(--surface);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:8px}
+.act time{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.act h3{font-size:20px}
+.act{padding:0;overflow:hidden}
+.act .body{padding:0 22px 22px;display:flex;flex-direction:column;gap:8px}
+.media{display:block;position:relative;aspect-ratio:16/10;max-width:100%;background:linear-gradient(135deg,var(--ink),color-mix(in srgb,var(--gold) 55%,var(--ink)));text-decoration:none;color:var(--gold)}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.media .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--display);font-size:22px;font-style:italic;opacity:.9}
+.media .play{position:absolute;left:16px;bottom:16px;background:var(--gold);color:#000;font:600 12px var(--body);padding:6px 12px;letter-spacing:.06em;text-transform:uppercase}
+.media:hover img{filter:brightness(.9)}
+.trayect{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid var(--line)}
+.trayect li{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.trayect time{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.trayect b{font-weight:600}
+.trayect p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.subh{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-top:40px}
+@media (max-width:820px){.trayect li{grid-template-columns:1fr;gap:4px}}
+.act p{margin:0;color:var(--muted);font-size:15px}
+
+/* Kit */
+.kit{background:var(--surface);border-top:1px solid var(--line)}
+.kitgrid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px}
+.kitgrid h3{font-size:20px;margin-bottom:10px}
+.kitgrid p{margin:0 0 14px;max-width:62ch}
+.facts{list-style:none;margin:0;padding:0;font-size:15px}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.facts li span:first-child{color:var(--muted)}
+.contact{border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:14px;background:var(--bg)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.row code{font-family:var(--mono);font-size:14px;user-select:all;overflow-wrap:anywhere}
+.copy{font:500 12px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:5px 10px;cursor:pointer;border-radius:4px}
+.cta{display:inline-block;background:var(--gold);color:#000000;text-decoration:none;padding:12px 18px;font-weight:600;font-size:14px;text-align:center}
+footer.site{border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer.site .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:820px){
+  .hero .wrap,.kitgrid{grid-template-columns:1fr;gap:32px}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .acts{grid-template-columns:1fr}
+  .press li{grid-template-columns:1fr;gap:6px}
+  .press .tag{justify-self:start}
+}
+@media (prefers-reduced-motion:no-preference){.press li{transition:background .2s}.press li:hover{background:color-mix(in srgb,var(--accent) 5%,transparent)}}
+</style>
+
+
+<!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/prensa/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/prensa/"><link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/prensa/"><link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/prensa/"><link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/prensa/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/prensa/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">Anteros <span>Legal</span></a>
+    <nav class="nav" aria-label="Prensipal">
+      <a href="../">Akèy</a> <a href="../../la-firma/">Kabinè a (ES)</a> <a href="../servicios/">Sèvis</a> <a href="../responsabilidad-social/">Responsablite sosyal</a> <a href="#hemeroteca" aria-current="page">Laprès</a> <a href="https://calendly.com/anteroslegal">Pran randevou</a>
+    
+
+<!-- i18n:switch --><div class="lang-mini" role="navigation" aria-label="Idioma / Language"><a href="../../prensa/" hreflang="es" lang="es">ES</a><a href="../../en/prensa/" hreflang="en" lang="en">EN</a><a href="../../pt/prensa/" hreflang="pt" lang="pt">PT</a><a href="../../fr/prensa/" hreflang="fr" lang="fr">FR</a><a href="./" hreflang="ht" lang="ht" aria-current="page">KREYÒL</a></div><!-- /i18n:switch -->
+</nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Sal laprès · Punta Arenas</div>
+      <h1>Anteros Legal <em>nan medya yo</em></h1>
+      <p class="lede">Atik, kolòn ak aktivite sou migrasyon, antreprenarya ak konfòmite ak règleman nan Magallanes. Done rejyonal verifye ak yon vwa ki disponib pou jounalis. Atik ak kolòn ki nan lis la an panyòl.</p>
+    </div>
+    <blockquote class="pull">
+      <p>«Magallanes pa yon zòn tranzit, li pral yon kote moun ap etabli pou toutan.»</p>
+      <footer>José Manuel Simons, fondatè Anteros Legal · <a href="https://laprensaaustral.cl/2026/05/02/lanzan-barometro-emprendedor-2026-primer-informe-de-datos-legales-y-migratorios-para-emprendedores-de-magallanes/">La Prensa Austral, 2 me 2026</a></footer>
+    </blockquote>
+  </div>
+</section>
+
+<section class="stats" aria-label="Chif">
+  <div class="wrap">
+    <div class="stat"><b>8</b><span>atik nan medya</span></div>
+    <div class="stat"><b>5</b><span>medya rejyonal ak nasyonal</span></div>
+    <div class="stat"><b>13</b><span>ane ap akonpaye migran</span></div>
+    <div class="stat"><b>3</b><span>peyi nou sèvi</span></div>
+  </div>
+</section>
+
+<section class="block" id="hemeroteca">
+  <div class="wrap">
+    <div class="sechead">
+      <h2>Achiv laprès</h2>
+      <p>Expediente Migratorio 2026 la te parèt nan La Prensa Austral kòm atik ak kòm editoryal menm jou a, e Ovejero Noticias te sèvi ak chif li yo nan panorama migrasyon rejyonal li. Barómetro Emprendedor 2026 la te gen kat atik nan kat jou, tout san peye.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtre">
+      <button type="button" id="f-all" data-f="all" aria-pressed="true">Tout</button>
+      <button type="button" id="f-cob" data-f="cobertura" aria-pressed="false">Atik</button>
+      <button type="button" id="f-col" data-f="columna" aria-pressed="false">Kolòn</button>
+      <button type="button" id="f-inf" data-f="informe" aria-pressed="false">Rapò</button>
+    </div>
+    <ol class="press">
+      <li data-k="columna">
+        <time datetime="2026-12-03">3 des 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Kolòn pa nou</div>
+          <h3><a href="../../columnas.html#esperar-en-una-fila-ilegal">Esperar en una fila ilegal</a></h3>
+          <p>Kolòn José Manuel Simons sou chanjman kritè Kou Siprèm nan sou rekou pou reta administratif: se pa moun k ap reklame ki kreye liy lan, se Leta ki pa respekte delè li yo.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="cobertura">
+        <time datetime="2026-12-02">2 des 2026</time>
+        <div>
+          <div class="outlet">Ovejero Noticias</div>
+          <h3><a href="https://www.ovejeronoticias.cl/2026/12/radiografia-migratoria-en-magallanes-2020-2026-colombia-y-venezuela-lideran-los-nuevos-flujos-mientras-el-control-administrativo-marca-el-debate-actual/">Radiografía migratoria en Magallanes (2020-2026): Colombia y Venezuela lideran los nuevos flujos, mientras el control administrativo marca el debate actual</a></h3>
+          <p>Panorama rejyonal ki site Expediente Migratorio 2026 la kòm sous de done: ogmantasyon refi rezidans definitif, soti 2,4% rive 18,2%, ak 295 lòd ekspilsyon depi 2022, kote sèlman 48 te egzekite.</p>
+        </div>
+        <span class="tag">Expediente 2026</span>
+      </li>
+      <li data-k="cobertura">
+        <time datetime="2026-12-02">2 des 2026</time>
+        <div>
+          <div class="outlet">La Prensa Austral · Editoryal</div>
+          <h3><a href="https://laprensaaustral.cl/2026/12/02/gestion-migratoria-en-magallanes/">Gestión migratoria en Magallanes</a></h3>
+          <p>Jounal la konsakre editoryal li a Expediente a: li di rapò a montre yon gwo diferans ant diskou ofisyèl la, biwokrasi Leta a ak reyalite sosyal rejyon an, e li mande yon egzekisyon efikas ansanm ak yon regilarizasyon pi rapid.</p>
+        </div>
+        <span class="tag">Expediente 2026</span>
+      </li>
+      <li data-k="cobertura">
+        <time datetime="2026-12-02">2 des 2026</time>
+        <div>
+          <div class="outlet">La Prensa Austral</div>
+          <h3><a href="https://laprensaaustral.cl/2026/12/02/expediente-migratorio-2026-revela-que-de-295-expulsiones-decretadas-en-magallanes-solo-48-estan-cumplidas/">«Expediente Migratorio 2026» revela que de 295 expulsiones decretadas en Magallanes sólo 48 están cumplidas</a></h3>
+          <p>Entèvyou ak fondatè a sou rapò a. Li dekri «yon kriz an silans andedan rejyon an» e li konpare jan Punta Arenas resevwa migran ak Natales ak Arica.</p>
+        </div>
+        <span class="tag">Expediente 2026</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-11-21">21 nov 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Kolòn pa nou</div>
+          <h3><a href="../../columnas.html#2048-no-llega-en-2048">2048 no llega en 2048</a></h3>
+          <p>Kolòn José Manuel Simons. Trete Antatik la pa fini an 2048, e Magallanes pa ka rete ap gade nan galri yon ajanda y ap ekri jodi a. Li soti nan prezantasyon li nan VIII Jounen Chilyen sou Dwa Antatik.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="informe">
+        <time datetime="2026-11-20">20 nov 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Rapò pa nou</div>
+          <h3><a href="../../expediente/">Expediente Migratorio 2026: 295 expulsiones decretadas en Magallanes, 48 cumplidas</a></h3>
+          <p>42 repons 35 òganis Leta, yo jwenn pa Lwa Transparans, ak done pa rejyon, vil ak peyi. Li gen ladan l sa Leta poko reponn.</p>
+        </div>
+        <span class="tag">Rapò 2026</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-05-24">24 me 2026</time>
+        <div>
+          <div class="outlet">Radio Polar · Opinyon</div>
+          <h3><a href="https://www.radiopolar.com/columna-opinion-ciudad-construida-migrantes-olvido-nombrarlos">La ciudad construida por migrantes que olvidó nombrarlos</a></h3>
+          <p>Kolòn José Manuel Simons. Li pwopoze pou pwochen plan devlopman komin (PLADECO) Punta Arenas gen yon chapit sou entegrasyon migran, apati 5 894 etranje ki anrejistre nan komin nan.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="cobertura">
+        <time datetime="2026-05-02">2 me 2026</time>
+        <div>
+          <div class="outlet">La Prensa Austral</div>
+          <h3><a href="https://laprensaaustral.cl/2026/05/02/lanzan-barometro-emprendedor-2026-primer-informe-de-datos-legales-y-migratorios-para-emprendedores-de-magallanes/">Lanzan Barómetro Emprendedor 2026: primer informe de datos legales y migratorios para emprendedores de Magallanes</a></h3>
+          <p>Pi ansyen jounal Magallanes la pale de rapò a e li site fondatè a sou bezwen done rejyonal, pa mwayèn nasyonal.</p>
+        </div>
+        <span class="tag">Barómetro 2026</span>
+      </li>
+      <li data-k="cobertura">
+        <time datetime="2026-05-01">1 me 2026</time>
+        <div>
+          <div class="outlet">Urgente.cl</div>
+          <h3><a href="https://urgente.cl/noticia/anteros-legal-lanza-barometro-emprendedor-2026-con-datos-clave-sobre-migracion-y-negocios-en-magallanes">Anteros Legal lanza Barómetro Emprendedor 2026 con datos clave sobre migración y negocios en Magallanes</a></h3>
+          <p>Premye atik nasyonal sou rapò a.</p>
+        </div>
+        <span class="tag">Barómetro 2026</span>
+      </li>
+      <li data-k="cobertura">
+        <time datetime="2026-05-01">1 me 2026</time>
+        <div>
+          <div class="outlet">Radio Polar</div>
+          <h3><a href="https://www.radiopolar.com/anteros-legal-lanza-barometro-emprendedor-2026-datos-clave-migracion-negocios-magallanes">Anteros Legal lanza Barómetro Emprendedor 2026 con datos clave sobre migración y negocios en Magallanes</a></h3>
+          <p>Li detaye anyè òganis piblik yo, chanjman règleman ki prevwa yo ak kat risk fiskal pa sektè.</p>
+        </div>
+        <span class="tag">Barómetro 2026</span>
+      </li>
+      <li data-k="cobertura">
+        <time datetime="2026-04-28">28 avr 2026</time>
+        <div>
+          <div class="outlet">ITV Patagonia</div>
+          <h3><a href="https://www.itvpatagonia.com/noticias/regional/28-04-2026/informe-revela-aumento-de-migracion-boliviana-y-advierte-impactos-en-el-trabajo-en-chile/">Informe revela aumento de migración boliviana y advierte impactos en el trabajo en Chile</a></h3>
+          <p>Ogmantasyon 842% viza Mercosur pou sitwayen bolivyen ant 2023 ak 2025, ak senk erè legal ki pi komen nan biznis Punta Arenas.</p>
+        </div>
+        <span class="tag">Barómetro 2026</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="actividades" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sechead">
+      <h2>Aktivite ak patisipasyon</h2>
+      <p>Espas akademik ak kominotè kote Anteros Legal pataje travay li.</p>
+    </div>
+    <div class="acts">
+      <article class="act">
+        <a class="media" href="../../expediente/" aria-label="Li Expediente Migratorio 2026 la">
+          <span class="ph">Expediente 2026</span>
+          <img src="../../prensa/img/expediente-2026.jpg" alt="Kouvèti Expediente Migratorio 2026 Anteros Legal: 295 lòd ekspilsyon, 48 egzekite" loading="lazy" onerror="this.remove()">
+        </a>
+        <div class="body">
+          <time datetime="2026-11-20">Nov 2026</time>
+          <h3><a href="../../expediente/">Expediente Migratorio 2026</a></h3>
+          <p>Rapò ak 42 repons 35 òganis Leta sou migrasyon. Done rejyonal verifye, lib pou itilize si w site sous la.</p>
+        </div>
+      </article>
+      <article class="act">
+        <a class="media" href="https://youtu.be/Tfa7gevNbJE" aria-label="Gade prezantasyon an sou YouTube">
+          <span class="ph">Prezantasyon</span>
+          <img src="../../prensa/img/jornadas-antartico-2026.jpg" alt="José Manuel Simons ap prezante nan VIII Jounen Chilyen sou Dwa Antatik" loading="lazy" onerror="this.remove()">
+          <span class="play">▶ Gade prezantasyon an</span>
+        </a>
+        <div class="body">
+          <time datetime="2026-11-05">5–6 nov 2026</time>
+          <h3>VIII Jounen Chilyen sou Dwa Antatik</h3>
+          <p>Prezantasyon sou entènèt José Manuel Simons, ki gen yon metriz nan Gouvènman ak Jesyon Piblik, sou gouvènans Antatik.</p>
+        </div>
+      </article>
+      <article class="act">
+        <div class="media">
+          <span class="ph">UMAG</span>
+          <img src="../../prensa/img/umag-2026.jpg" alt="Kou analiz ka imigrasyon nan Inivèsite Magallanes" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="body">
+          <time datetime="2026-10-22">22 okt 2026</time>
+          <h3>Inivèsite Magallanes</h3>
+          <p>Kou analiz yon ka imigrasyon pou etidyan, apati yon ka reyèl anonim.</p>
+        </div>
+      </article>
+      <article class="act">
+        <div class="media">
+          <span class="ph">Barómetro 2026</span>
+          <img src="../../prensa/img/barometro-2026.jpg" alt="Kouvèti Barómetro Emprendedor 2026 Anteros Legal" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="body">
+          <time datetime="2026-04-28">Avr 2026</time>
+          <h3>Barómetro Emprendedor 2026</h3>
+          <p>Rapò gratis ak done Sèvis Nasyonal Migrasyon, CASEN ak OIM Chili pou antreprenè nan Magallanes.</p>
+        </div>
+      </article>
+    </div>
+    <div class="subh">Pakou nan mobilite moun</div>
+    <ul class="trayect">
+      <li>
+        <time datetime="2024-10">2024</time>
+        <div><b>Rezo rejyonal pou pwoteksyon moun LGBTQIA+ ki refijye ak migran nan Amerik yo</b><p>Manm rezo Caribe Afirmativo kowòdone, kòm prezidan ak direktè legal Migración Diversa (Chili). <a href="https://caribeafirmativo.lgbt/wp-content/uploads/2024/10/directorio-digital-encuentro-red-MH.pdf">Gade anyè a</a></p></div>
+      </li>
+      <li>
+        <time datetime="2021-12-06">Des 2021</time>
+        <div><b>Vergara 240 · Inivèsite Diego Portales</b><p>Entèvyou sou mank pèspektiv migrasyon nan politik piblik yo. <a href="https://vergara240.udp.cl/doble-discriminacion-la-lucha-de-la-comunidad-migrante-lgbtiq-en-chile/">Li atik la</a></p></div>
+      </li>
+      <li>
+        <time datetime="2021-09-14">Sep 2021</time>
+        <div><b>Revista Sur · Chile a Todo Color</b><p>Envite nan emisyon sou migrasyon, refij ak entèkiltiralite, ansanm ak inivèsitè Caterine Galaz (Inivèsite Chili). <a href="https://www.revistasur.cl/revistasur.cl/2021/09/chile-a-todo-color-migracion-refugio-interculturalidad-y-comunidad-lgbti/">Gade emisyon an</a></p></div>
+      </li>
+      <li>
+        <time datetime="2021-03-03">Mas 2021</time>
+        <div><b>Diskisyon CADEF: kriz migratwa ak dwa pou migre</b><p>Oratè ansanm ak ONG CADEF sou pwoteksyon moun refijye ak migran.</p></div>
+      </li>
+      <li>
+        <time datetime="2019-09-14">Sep 2019</time>
+        <div><b>ACNUR ak FASIC · Fòmasyon sou mobilite moun</b><p>Oratè nan jounen fòmasyon ACNUR ak FASIC pou òganizasyon sosyete sivil nan Santiago. <a href="https://www.ongces.cl/2019/09/fasic-acoge-a-la-diversidad-sexual-refugiada-y-migrante/">Li atik la</a></p></div>
+      </li>
+      <li>
+        <time datetime="2019">2019</time>
+        <div><b>Kofondatè Migración Diversa</b><p>ONG ki konseye e akonpaye moun migran LGBTIQ+ nan Chili, manm Rezo Nasyonal Refijye ak Migran LGBTQ+.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block kit" id="kit">
+  <div class="wrap">
+    <div class="sechead"><h2>Pou jounalis</h2></div>
+    <div class="kitgrid">
+      <div>
+        <h3>Sou Anteros Legal</h3>
+        <p>Anteros Legal se yon ti kabinè jiridik nan Punta Arenas ki espesyalize nan dwa imigrasyon ak dwa biznis. Li akonpaye migran, antreprenè ak ti antrepriz nan rezidans, kreyasyon antrepriz, defans kont ekspilsyon ak konfòmite imigrasyon pou patwon.</p>
+        <p>Fondatè li, José Manuel Simons, gen yon metriz nan Gouvènman ak Jesyon Piblik nan Universidad Autónoma de Chile e li gen eksperyans pwofesyonèl nan plizyè peyi Amerik Latin.</p>
+        <ul class="facts">
+          <li><span>Biwo</span><span>Punta Arenas, Magallanes</span></li>
+          <li><span>Espesyalite</span><span>Dwa imigrasyon ak dwa biznis</span></li>
+          <li><span>Sijè kòm sous</span><span>Migrasyon ak travay · enspeksyon patwon · antreprenarya migran · ekspilsyon ak transparans</span></li>
+          <li><span>Chif pou site</span><span>295 lòd ekspilsyon ak 48 egzekite nan Magallanes (2022–2026) · 940 egzekite sou 23 778 lòd nan Chili an 2025 · 183 jou pou jwenn repons lan. <a href="../../expediente/">Expediente Migratorio 2026</a></span></li>
+          <li><span>Kijan pou site nou</span><span>Kabinè jiridik (pa yon konsiltan)</span></li>
+        </ul>
+      </div>
+      <aside class="contact" aria-label="Kontak laprès">
+        <div class="eyebrow">Kontak laprès</div>
+        <div class="row"><code id="mail">anteros.spa@gmail.com</code><button class="copy" type="button" id="c-mail" data-t="anteros.spa@gmail.com">Kopye</button></div>
+        <div class="row"><code id="tel">+56 9 4892 0125</code><button class="copy" type="button" id="c-tel" data-t="+56948920125">Kopye</button></div>
+        <p style="margin:0;font-size:14px;color:var(--muted)">Mande kit laprès la ak logo, foto an bon rezolisyon ak fich Barómetro a ak Expediente Migratorio a. Nou reponn nan mwens pase 24 èdtan, an panyòl oswa an angle.</p>
+        <a class="cta" href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0">Ekri sou WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Anteros Legal · Punta Arenas, Chile</span> <a href="../">www.anteroslegal.cl</a>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  const f=b.dataset.f;
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.press li').forEach(li=>{li.hidden=!(f==='all'||li.dataset.k===f)});
+}));
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.dataset.t;
+  navigator.clipboard.writeText(t).then(()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1600)})
+  .catch(()=>{const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r)});
+}));
+</script>
+
+</body>
+</html>
