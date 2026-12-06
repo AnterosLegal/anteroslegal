@@ -296,8 +296,8 @@ def key_of(text, a, b, kind):
 
 
 def strip_switcher(text):
-    text = re.sub(r'\n?<!-- i18n:switch -->.*?<!-- /i18n:switch -->', '', text, flags=re.S)
-    text = re.sub(r'\n?<!-- i18n:head -->.*?<!-- /i18n:head -->', '', text, flags=re.S)
+    text = re.sub(r'\n*<!-- i18n:switch -->.*?<!-- /i18n:switch -->', '', text, flags=re.S)
+    text = re.sub(r'\n*<!-- i18n:head -->.*?<!-- /i18n:head -->', '', text, flags=re.S)
     return text
 
 
