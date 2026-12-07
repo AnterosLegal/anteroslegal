@@ -25,6 +25,9 @@ DATES = {
     'consulado-movil-venezuela-chile': '2026-12-06',
     'tramite-sermig-mas-de-seis-meses': '2026-12-06',
     'cedula-vencida-residencia-en-tramite': '2026-12-06',
+    'residencia-definitiva-cuando-postular': '2026-12-06',
+    'nacionalizacion-chile-requisitos': '2026-12-06',
+    'perder-residencia-estampado-ratificacion': '2026-12-06',
 }
 DEFAULT_DATE = '2026-12-06'
 
