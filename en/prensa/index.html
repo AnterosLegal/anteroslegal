@@ -13,17 +13,17 @@
 /* Layout: sala de prensa sobria — cabecera con cita, banda de cifras, hemeroteca en lista con fecha a la izquierda, actividades, ficha para periodistas */
 :root{
   --bg:#FFFFFF; --surface:#FFFFFF; --ink:#000000; --muted:#55524a; --line:#e3dfcf;
-  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF;
+  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF; --statnum:#B5AB82;
   --display:"RoxboroughCF", "Roxborough CF", "Playfair Display", Georgia, serif;
   --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
-  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}}
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; --statnum:#000000; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
-  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; --statnum:#000000; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
 .wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -52,7 +52,7 @@ blockquote.pull footer{margin-top:12px;font-size:13px;color:var(--muted)}
 /* Cifras */
 .stats{background:var(--deep);color:var(--deep-ink)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:28px}
-.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1}
+.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--statnum);font-variant-numeric:tabular-nums;line-height:1}
 .stat span{font-size:13px;opacity:.8}
 
 section.block .wrap{padding-block:56px}
@@ -176,10 +176,64 @@ footer.site .wrap{padding-block:24px;display:flex;justify-content:space-between;
     </div>
     <ol class="press">
       <li data-k="columna">
+        <time datetime="2026-12-06">6 Dec 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Practical guide</div>
+          <h3><a href="../../columnas/consulado-movil-venezuela-chile/">Venezuela's mobile consulate in Chile: what you can do from 8 to 22 December</a></h3>
+          <p>A practical guide: what was announced, what was not, what to bring and why to review your case before going if there is an expulsion order in force.</p>
+        </div>
+        <span class="tag">Column</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 Dec 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Practical guide</div>
+          <h3><a href="../../columnas/tramite-sermig-mas-de-seis-meses/">Your SERMIG application has taken more than six months: what to do in 2026</a></h3>
+          <p>The routes still open after the Supreme Court's change of criterion: the article 64 complaint, administrative silence and what to avoid.</p>
+        </div>
+        <span class="tag">Column</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 Dec 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Practical guide</div>
+          <h3><a href="../../columnas/cedula-vencida-residencia-en-tramite/">Expired ID card and residence in process: how to keep working, getting paid and getting care</a></h3>
+          <p>Article 43 of Law 21.325 keeps the ID card valid with the certificate of residence in process. What to carry and what to do if it is refused.</p>
+        </div>
+        <span class="tag">Column</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 Dec 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Practical guide</div>
+          <h3><a href="../../columnas/residencia-definitiva-cuando-postular/">Permanent residence in Chile: when to apply, what to prepare and why it gets rejected</a></h3>
+          <p>The 90-day window, the months of residence required depending on absences, and the documents that most often delay the application.</p>
+        </div>
+        <span class="tag">Column</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 Dec 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Practical guide</div>
+          <h3><a href="../../columnas/nacionalizacion-chile-requisitos/">Naturalization in Chile: when the 5 years start counting and how to prepare for a long wait</a></h3>
+          <p>Requirements, the two-year route under article 85 and what to do about processing that SERMIG itself estimates at three years.</p>
+        </div>
+        <span class="tag">Column</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 Dec 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Practical guide</div>
+          <h3><a href="../../columnas/perder-residencia-estampado-ratificacion/">Your residence was approved but you never downloaded the stamp: how not to lose it and what ratification is</a></h3>
+          <p>The deadlines that make you lose your residence, the ratification the Comptroller General declared lawful, and how permanent residence is lost.</p>
+        </div>
+        <span class="tag">Column</span>
+      </li>
+      <li data-k="columna">
         <time datetime="2026-12-03">3 Dec 2026</time>
         <div>
           <div class="outlet">Anteros Legal · Own column</div>
-          <h3><a href="../../columnas/esperar-en-una-fila-ilegal/">Esperar en una fila ilegal</a></h3>
+          <h3><a href="../../columnas/esperar-en-una-fila-ilegal/">Waiting in an unlawful line</a></h3>
           <p>Column by José Manuel Simons on the Supreme Court’s change of criteria on appeals for administrative delay: the queue is not created by those who complain, but by a State that does not meet its deadlines.</p>
         </div>
         <span class="tag">Column</span>
@@ -215,7 +269,7 @@ footer.site .wrap{padding-block:24px;display:flex;justify-content:space-between;
         <time datetime="2026-11-21">21 Nov 2026</time>
         <div>
           <div class="outlet">Anteros Legal · Own column</div>
-          <h3><a href="../../columnas/2048-no-llega-en-2048/">2048 no llega en 2048</a></h3>
+          <h3><a href="../../columnas/2048-no-llega-en-2048/">2048 does not arrive in 2048</a></h3>
           <p>Column by José Manuel Simons. The Antarctic Treaty does not expire in 2048, and Magallanes cannot watch from the stands an agenda that is being written today. Based on his talk at the 8th Chilean Conference on Antarctic Law.</p>
         </div>
         <span class="tag">Column</span>

@@ -13,17 +13,17 @@
 /* Layout: sala de prensa sobria — cabecera con cita, banda de cifras, hemeroteca en lista con fecha a la izquierda, actividades, ficha para periodistas */
 :root{
   --bg:#FFFFFF; --surface:#FFFFFF; --ink:#000000; --muted:#55524a; --line:#e3dfcf;
-  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF;
+  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF; --statnum:#B5AB82;
   --display:"RoxboroughCF", "Roxborough CF", "Playfair Display", Georgia, serif;
   --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
-  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}}
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; --statnum:#000000; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
-  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; --statnum:#000000; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
 .wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -52,7 +52,7 @@ blockquote.pull footer{margin-top:12px;font-size:13px;color:var(--muted)}
 /* Cifras */
 .stats{background:var(--deep);color:var(--deep-ink)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:28px}
-.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1}
+.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--statnum);font-variant-numeric:tabular-nums;line-height:1}
 .stat span{font-size:13px;opacity:.8}
 
 section.block .wrap{padding-block:56px}
@@ -180,6 +180,60 @@ footer.site .wrap{padding-block:24px;display:flex;justify-content:space-between;
       <button type="button" id="f-inf" data-f="informe" aria-pressed="false">Informes</button>
     </div>
     <ol class="press">
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dic 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guía práctica</div>
+          <h3><a href="../columnas/consulado-movil-venezuela-chile/">Consulado móvil de Venezuela en Chile: qué puedes hacer del 8 al 22 de diciembre</a></h3>
+          <p>Guía práctica: qué se anunció, qué no, qué llevar y por qué conviene revisar el caso antes de ir si hay una orden de expulsión vigente.</p>
+        </div>
+        <span class="tag">Columna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dic 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guía práctica</div>
+          <h3><a href="../columnas/tramite-sermig-mas-de-seis-meses/">Tu trámite en el SERMIG lleva más de seis meses: qué hacer en 2026</a></h3>
+          <p>Las vías que siguen abiertas tras el cambio de criterio de la Corte Suprema: denuncia del artículo 64, silencio administrativo y lo que conviene evitar.</p>
+        </div>
+        <span class="tag">Columna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dic 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guía práctica</div>
+          <h3><a href="../columnas/cedula-vencida-residencia-en-tramite/">Cédula vencida y residencia en trámite: cómo seguir trabajando, cobrando y atendiéndote</a></h3>
+          <p>El artículo 43 de la Ley 21.325 mantiene vigente la cédula con el certificado de residencia en trámite. Qué llevar y qué hacer si no lo aceptan.</p>
+        </div>
+        <span class="tag">Columna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dic 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guía práctica</div>
+          <h3><a href="../columnas/residencia-definitiva-cuando-postular/">Residencia definitiva en Chile: cuándo postular, qué preparar y por qué la rechazan</a></h3>
+          <p>La ventana de 90 días, los meses de residencia exigidos según las ausencias y los documentos que más retrasan la postulación.</p>
+        </div>
+        <span class="tag">Columna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dic 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guía práctica</div>
+          <h3><a href="../columnas/nacionalizacion-chile-requisitos/">Nacionalización en Chile: desde cuándo se cuentan los 5 años y cómo prepararte para una espera larga</a></h3>
+          <p>Requisitos, la vía de dos años del artículo 85 y qué hacer frente a una tramitación que el propio SERMIG estima en tres años.</p>
+        </div>
+        <span class="tag">Columna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dic 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guía práctica</div>
+          <h3><a href="../columnas/perder-residencia-estampado-ratificacion/">Te aprobaron la residencia y no descargaste el estampado: cómo no perderla y qué es la ratificación</a></h3>
+          <p>Los plazos que hacen perder la residencia, la ratificación que la Contraloría declaró legal y cómo se pierde la definitiva.</p>
+        </div>
+        <span class="tag">Columna</span>
+      </li>
       <li data-k="columna">
         <time datetime="2026-12-03">3 dic 2026</time>
         <div>

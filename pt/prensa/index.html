@@ -13,17 +13,17 @@
 /* Layout: sala de prensa sobria — cabecera con cita, banda de cifras, hemeroteca en lista con fecha a la izquierda, actividades, ficha para periodistas */
 :root{
   --bg:#FFFFFF; --surface:#FFFFFF; --ink:#000000; --muted:#55524a; --line:#e3dfcf;
-  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF;
+  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF; --statnum:#B5AB82;
   --display:"RoxboroughCF", "Roxborough CF", "Playfair Display", Georgia, serif;
   --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
-  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}}
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; --statnum:#000000; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
-  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; --statnum:#000000; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
 .wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -52,7 +52,7 @@ blockquote.pull footer{margin-top:12px;font-size:13px;color:var(--muted)}
 /* Cifras */
 .stats{background:var(--deep);color:var(--deep-ink)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:28px}
-.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1}
+.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--statnum);font-variant-numeric:tabular-nums;line-height:1}
 .stat span{font-size:13px;opacity:.8}
 
 section.block .wrap{padding-block:56px}
@@ -176,10 +176,64 @@ footer.site .wrap{padding-block:24px;display:flex;justify-content:space-between;
     </div>
     <ol class="press">
       <li data-k="columna">
+        <time datetime="2026-12-06">6 dez. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guia prático</div>
+          <h3><a href="../../columnas/consulado-movil-venezuela-chile/">Consulado móvel da Venezuela no Chile: o que você pode fazer de 8 a 22 de dezembro</a></h3>
+          <p>Guia prático: o que foi anunciado, o que não foi, o que levar e por que revisar o caso antes de ir se houver uma ordem de expulsão vigente.</p>
+        </div>
+        <span class="tag">Coluna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dez. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guia prático</div>
+          <h3><a href="../../columnas/tramite-sermig-mas-de-seis-meses/">Seu processo no SERMIG passou de seis meses: o que fazer em 2026</a></h3>
+          <p>As vias que continuam abertas após a mudança de critério da Corte Suprema: denúncia do artigo 64, silêncio administrativo e o que convém evitar.</p>
+        </div>
+        <span class="tag">Coluna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dez. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guia prático</div>
+          <h3><a href="../../columnas/cedula-vencida-residencia-en-tramite/">Cédula vencida e residência em trâmite: como continuar trabalhando, recebendo e sendo atendido</a></h3>
+          <p>O artigo 43 da Lei 21.325 mantém a cédula vigente com o certificado de residência em trâmite. O que levar e o que fazer se não o aceitarem.</p>
+        </div>
+        <span class="tag">Coluna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dez. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guia prático</div>
+          <h3><a href="../../columnas/residencia-definitiva-cuando-postular/">Residência definitiva no Chile: quando solicitar, o que preparar e por que é negada</a></h3>
+          <p>A janela de 90 dias, os meses de residência exigidos conforme as ausências e os documentos que mais atrasam a solicitação.</p>
+        </div>
+        <span class="tag">Coluna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dez. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guia prático</div>
+          <h3><a href="../../columnas/nacionalizacion-chile-requisitos/">Naturalização no Chile: a partir de quando contam os 5 anos e como se preparar para uma longa espera</a></h3>
+          <p>Requisitos, a via de dois anos do artigo 85 e o que fazer diante de uma tramitação que o próprio SERMIG estima em três anos.</p>
+        </div>
+        <span class="tag">Coluna</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 dez. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Guia prático</div>
+          <h3><a href="../../columnas/perder-residencia-estampado-ratificacion/">Sua residência foi aprovada e você não baixou o carimbo: como não perdê-la e o que é a ratificação</a></h3>
+          <p>Os prazos que fazem perder a residência, a ratificação que a Contraloria declarou legal e como se perde a definitiva.</p>
+        </div>
+        <span class="tag">Coluna</span>
+      </li>
+      <li data-k="columna">
         <time datetime="2026-12-03">3 dez 2026</time>
         <div>
           <div class="outlet">Anteros Legal · Coluna própria</div>
-          <h3><a href="../../columnas/esperar-en-una-fila-ilegal/">Esperar en una fila ilegal</a></h3>
+          <h3><a href="../../columnas/esperar-en-una-fila-ilegal/">Esperar em uma fila ilegal</a></h3>
           <p>Coluna de José Manuel Simons sobre a mudança de critério da Corte Suprema nos recursos por demora administrativa: a fila não é criada por quem reclama, mas pelo Estado que não cumpre seus prazos.</p>
         </div>
         <span class="tag">Coluna</span>
@@ -215,7 +269,7 @@ footer.site .wrap{padding-block:24px;display:flex;justify-content:space-between;
         <time datetime="2026-11-21">21 nov 2026</time>
         <div>
           <div class="outlet">Anteros Legal · Coluna própria</div>
-          <h3><a href="../../columnas/2048-no-llega-en-2048/">2048 no llega en 2048</a></h3>
+          <h3><a href="../../columnas/2048-no-llega-en-2048/">2048 não chega em 2048</a></h3>
           <p>Coluna de José Manuel Simons. O Tratado da Antártida não vence em 2048, e Magallanes não pode assistir da arquibancada a uma agenda que se escreve hoje. Deriva de sua palestra nas VIII Jornadas Chilenas de Direito Antártico.</p>
         </div>
         <span class="tag">Coluna</span>
