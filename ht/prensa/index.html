@@ -13,17 +13,17 @@
 /* Layout: sala de prensa sobria — cabecera con cita, banda de cifras, hemeroteca en lista con fecha a la izquierda, actividades, ficha para periodistas */
 :root{
   --bg:#FFFFFF; --surface:#FFFFFF; --ink:#000000; --muted:#55524a; --line:#e3dfcf;
-  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF;
+  --accent:#7a7150; --gold:#B5AB82; --deep:#000000; --deep-ink:#FFFFFF; --statnum:#B5AB82;
   --display:"RoxboroughCF", "Roxborough CF", "Playfair Display", Georgia, serif;
   --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
-  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}}
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; --statnum:#000000; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#000000; --surface:#0d0d0b; --ink:#FFFFFF; --muted:#b9b5a6; --line:#2e2c24;
-  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; color-scheme:dark}
+  --accent:#B5AB82; --gold:#B5AB82; --deep:#B5AB82; --deep-ink:#000000; --statnum:#000000; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
 .wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -52,7 +52,7 @@ blockquote.pull footer{margin-top:12px;font-size:13px;color:var(--muted)}
 /* Cifras */
 .stats{background:var(--deep);color:var(--deep-ink)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:28px}
-.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1}
+.stat b{display:block;font-family:var(--display);font-size:42px;font-weight:800;color:var(--statnum);font-variant-numeric:tabular-nums;line-height:1}
 .stat span{font-size:13px;opacity:.8}
 
 section.block .wrap{padding-block:56px}
@@ -176,10 +176,64 @@ footer.site .wrap{padding-block:24px;display:flex;justify-content:space-between;
     </div>
     <ol class="press">
       <li data-k="columna">
+        <time datetime="2026-12-06">6 des. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Gid pratik</div>
+          <h3><a href="../../en/columnas/consulado-movil-venezuela-chile/">Konsila mobil Venezyela nan Chili: sa ou ka fè ant 8 ak 22 desanm</a></h3>
+          <p>Gid pratik: sa yo anonse, sa yo pa anonse, sa pou w pote ak poukisa pou w fè revize ka w anvan ou ale si gen yon lòd ekspilsyon k ap kouri.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 des. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Gid pratik</div>
+          <h3><a href="../../en/columnas/tramite-sermig-mas-de-seis-meses/">Dosye w nan SERMIG la depase sis mwa: sa pou w fè an 2026</a></h3>
+          <p>Wout ki toujou louvri apre Lakou Siprèm nan chanje kritè: plent atik 64 la, silans administratif ak sa pou w evite.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 des. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Gid pratik</div>
+          <h3><a href="../../en/columnas/cedula-vencida-residencia-en-tramite/">Kat idantite ekspire ak rezidans an kou: kijan pou w kontinye travay, touche ak jwenn swen</a></h3>
+          <p>Atik 43 Lwa 21.325 la kenbe kat idantite a valab ak sètifika rezidans an kou a. Sa pou w pote ak sa pou w fè si yo refize l.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 des. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Gid pratik</div>
+          <h3><a href="../../en/columnas/residencia-definitiva-cuando-postular/">Rezidans definitif nan Chili: ki lè pou w aplike, sa pou w prepare ak poukisa yo refize l</a></h3>
+          <p>Fenèt 90 jou a, kantite mwa rezidans yo mande selon absans yo ak dokiman ki plis retade aplikasyon an.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 des. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Gid pratik</div>
+          <h3><a href="../../en/columnas/nacionalizacion-chile-requisitos/">Natiralizasyon nan Chili: depi ki lè 5 ane yo konte ak kijan pou w prepare pou yon long tann</a></h3>
+          <p>Kondisyon yo, wout de ane atik 85 la ak sa pou w fè devan yon pwosedi SERMIG li menm estime a twa ane.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="columna">
+        <time datetime="2026-12-06">6 des. 2026</time>
+        <div>
+          <div class="outlet">Anteros Legal · Gid pratik</div>
+          <h3><a href="../../en/columnas/perder-residencia-estampado-ratificacion/">Yo apwouve rezidans ou men ou pa telechaje so a: kijan pou w pa pèdi l ak kisa ratifikasyon ye</a></h3>
+          <p>Delè ki fè w pèdi rezidans lan, ratifikasyon Contraloría deklare legal la ak kijan yo pèdi rezidans definitif la.</p>
+        </div>
+        <span class="tag">Kolòn</span>
+      </li>
+      <li data-k="columna">
         <time datetime="2026-12-03">3 des 2026</time>
         <div>
           <div class="outlet">Anteros Legal · Kolòn pa nou</div>
-          <h3><a href="../../columnas/esperar-en-una-fila-ilegal/">Esperar en una fila ilegal</a></h3>
+          <h3><a href="../../en/columnas/esperar-en-una-fila-ilegal/">Tann nan yon liy ilegal</a></h3>
           <p>Kolòn José Manuel Simons sou chanjman kritè Kou Siprèm nan sou rekou pou reta administratif: se pa moun k ap reklame ki kreye liy lan, se Leta ki pa respekte delè li yo.</p>
         </div>
         <span class="tag">Kolòn</span>
@@ -215,7 +269,7 @@ footer.site .wrap{padding-block:24px;display:flex;justify-content:space-between;
         <time datetime="2026-11-21">21 nov 2026</time>
         <div>
           <div class="outlet">Anteros Legal · Kolòn pa nou</div>
-          <h3><a href="../../columnas/2048-no-llega-en-2048/">2048 no llega en 2048</a></h3>
+          <h3><a href="../../en/columnas/2048-no-llega-en-2048/">2048 pa rive an 2048</a></h3>
           <p>Kolòn José Manuel Simons. Trete Antatik la pa fini an 2048, e Magallanes pa ka rete ap gade nan galri yon ajanda y ap ekri jodi a. Li soti nan prezantasyon li nan VIII Jounen Chilyen sou Dwa Antatik.</p>
         </div>
         <span class="tag">Kolòn</span>
