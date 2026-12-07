@@ -4,15 +4,113 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Columns & Opinion · Anteros Legal</title>
-<meta name="description" content="Opinion pieces and guides by Anteros Legal on migration, law and society in Chile: regularization, safe-conduct documents for Venezuelans, two mothers or two fathers in Venezuela, migrant children and more.">
+<meta name="description" content="Anteros Legal guides and columns on migration in Chile: Venezuela&#x27;s mobile consulate, stalled SERMIG applications, an expired ID card with a residence permit in process, travel documents for Venezuelans, regularization and more.">
 <script type="application/ld+json">
 {
 "@context": "https://schema.org",
 "@graph": [
 {
 "@type": "Article",
+"headline": "Venezuela's mobile consulate in Chile: what you can do from 8 to 22 December",
+"url": "https://anteroslegal.cl/columnas/consulado-movil-venezuela-chile/",
+"datePublished": "2026-12-06",
+"dateModified": "2026-12-06",
+"inLanguage": "es-CL",
+"about": [
+"Venezuelan consulate in Chile",
+"Venezuelan passport",
+"SAIME"
+],
+"author": {
+"@type": "Person",
+"name": "José Manuel Simons Domínguez"
+},
+"publisher": {
+"@type": "LegalService",
+"name": "Anteros Legal",
+"url": "https://anteroslegal.cl/",
+"telephone": "+56948920125"
+}
+},
+{
+"@type": "Article",
+"headline": "Your SERMIG application has taken more than six months: what to do in 2026",
+"url": "https://anteroslegal.cl/columnas/tramite-sermig-mas-de-seis-meses/",
+"datePublished": "2026-12-06",
+"dateModified": "2026-12-06",
+"inLanguage": "es-CL",
+"about": [
+"Servicio Nacional de Migraciones (National Migration Service)",
+"Administrative silence",
+"Ley 19.880"
+],
+"author": {
+"@type": "Person",
+"name": "José Manuel Simons Domínguez"
+},
+"publisher": {
+"@type": "LegalService",
+"name": "Anteros Legal",
+"url": "https://anteroslegal.cl/",
+"telephone": "+56948920125"
+}
+},
+{
+"@type": "Article",
+"headline": "Expired ID card and residence in process: how to keep working, getting paid and getting care",
+"url": "https://anteroslegal.cl/columnas/cedula-vencida-residencia-en-tramite/",
+"datePublished": "2026-12-06",
+"dateModified": "2026-12-06",
+"inLanguage": "es-CL",
+"about": [
+"Chilean ID card for foreign nationals",
+"Residence permit in process",
+"Ley 21.325"
+],
+"author": {
+"@type": "Person",
+"name": "José Manuel Simons Domínguez"
+},
+"publisher": {
+"@type": "LegalService",
+"name": "Anteros Legal",
+"url": "https://anteroslegal.cl/",
+"telephone": "+56948920125"
+}
+},
+{
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "Where is Venezuela's mobile consulate in Chile?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "From 8 to 22 December 2026 at the Instituto Católico Chileno de Migración (INCAMI), avenida Bustamante 180, Providencia. Announced services: delivery of pending passports, biometric capture and handling of SAIME issues. Hours and requirements should be confirmed on the official channels of Venezuela's foreign ministry."
+}
+},
+{
+"@type": "Question",
+"name": "What should I do if my SERMIG application has taken more than six months?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Law 19.880 sets six months to decide. Since November 2026 the Supreme Court no longer grants protection actions for delay alone, so the better route is the non-compliance complaint under article 64, and a strategic assessment of the administrative silence certificate."
+}
+},
+{
+"@type": "Question",
+"name": "Is my ID card still valid if it has expired and my residence is in process?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Yes. Article 43 of Law 21.325 provides that the ID card remains valid as long as the person holds a valid certificate of residence in process, or until the application is decided."
+}
+}
+]
+},
+{
+"@type": "Article",
 "headline": "Safe-conduct to leave Chile: which document you need, without the confusion",
-"url": "https://anteroslegal.cl/columnas.html#salvoconducto-salir-de-chile",
+"url": "https://anteroslegal.cl/columnas/salvoconducto-salir-de-chile/",
 "datePublished": "2026-11-26",
 "dateModified": "2026-11-26",
 "inLanguage": "es-CL",
@@ -30,7 +128,7 @@
 {
 "@type": "Article",
 "headline": "Two moms, two dads: how to register your child in Venezuela with both parents",
-"url": "https://anteroslegal.cl/columnas.html#doble-maternidad-paternidad-venezuela",
+"url": "https://anteroslegal.cl/columnas/doble-maternidad-paternidad-venezuela/",
 "datePublished": "2026-11-26",
 "dateModified": "2026-11-26",
 "inLanguage": "es",
@@ -237,6 +335,7 @@
     display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));
     gap:0;margin-bottom:80px;
   }
+  a.card{color:inherit;text-decoration:none}
   .card{
     border-bottom:1px solid var(--line);
     padding:34px 28px 34px 0;
@@ -413,12 +512,12 @@
   footer a{color:var(--sepia);text-decoration:none}
 
   .toast{
-    position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(120%);
+    position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(calc(100% + 40px));opacity:0;visibility:hidden;
     background:var(--navy);color:var(--paper);padding:13px 22px;border-radius:6px;
     font-size:.85rem;border:1px solid var(--sepia);z-index:80;
-    transition:transform .3s ease;box-shadow:0 10px 30px rgba(0,0,0,.3);
+    transition:transform .3s ease,opacity .3s ease,visibility .3s;box-shadow:0 10px 30px rgba(0,0,0,.3);
   }
-  .toast.show{transform:translateX(-50%) translateY(0)}
+  .toast.show{transform:translateX(-50%) translateY(0);opacity:1;visibility:visible}
 </style>
 
 <!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/columnas.html"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/columnas.html"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/columnas.html"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
@@ -476,6 +575,118 @@
 <script>
 /* ---------------- COLUMN DATA ---------------- */
 const columns = [
+  {
+    slug: "consulado-movil-venezuela-chile",
+    tag: "Procedures & Travel",
+    date: "2026-12-06",
+    title: "Venezuela's mobile consulate in Chile: what you can do from 8 to 22 December",
+    dek: "After more than two years without consular services, Venezuela will attend in Providencia for two weeks. It covers pending passports and biometric data. It does not solve everything, and some people should have their case reviewed before going.",
+    lede: "Since the end of July 2024, Venezuelans in Chile have had nowhere to get a passport, update their ID or fix a problem with SAIME. From 8 to 22 December 2026 that changes, if only for two weeks. It pays to go prepared.",
+    body: `<p>The mobile consulate will operate at the Instituto Católico Chileno de Migración (INCAMI), avenida Bustamante 180, Providencia. Venezuela's foreign ministry announced it and the Chilean Government confirmed it, citing some 700,000 Venezuelans living in the country.</p>
+
+<h3>What has been announced</h3>
+<ul>
+<li><strong>Delivery of pending passports</strong>: those that were applied for and never delivered because of the closure.</li>
+<li><strong>Biometric capture</strong> for new identity documents.</li>
+<li><strong>Handling of SAIME issues</strong>: stuck applications, wrong data, payments that do not show up.</li>
+</ul>
+<p>Service will be split into two stages depending on the type of procedure. As of 6 December, no detailed hours or requirements have been published: check the official channels of Venezuela's foreign ministry before you go.</p>
+
+<h3>What has not been announced</h3>
+<p>So far there is no word on powers of attorney, legalizations, civil records or notarial procedures. If you need to do something in Venezuela without travelling, the route is still a different one: <strong>a power of attorney signed before a notary in Chile and apostilled</strong>, which a lawyer then files in Venezuela. And if what you need is to return to Venezuela without a valid passport, there is the <a href="#salvoconducto-salir-de-chile">Travel Document</a>, which is requested online.</p>
+
+<h3>Before you go: four things</h3>
+<ol>
+<li><strong>Check the status of your application on SAIME</strong> and write down the number. Without it, service gets slow.</li>
+<li><strong>Bring all your identification</strong>: Venezuelan ID card (even if expired), your previous passport if you have it, your Chilean ID card or certificate of residence in process, and the application receipt.</li>
+<li><strong>Use only official channels.</strong> Be wary of anyone selling "appointments" or promising to move you up the line.</li>
+<li><strong>If you have an expulsion order in force, have your case reviewed before you go.</strong> The Government has said publicly that the consular reopening will let it speed up passports to "keep carrying out the migration reorganization plan". A valid passport may be exactly what was missing to carry out an expulsion.</li>
+</ol>
+
+<p class="pull">A valid passport unlocks a lot in Chile. But it is worth knowing what it will unlock in your case before you go and get it.</p>
+
+<h3>What a new passport changes in Chile</h3>
+<p>For most people it is good news: with a valid document it is easier to apply for or renew a residence permit, move forward with naturalization, open accounts, sign contracts and travel. If your residence, naturalization or regularization was stalled because of a passport problem, now is the time to review it.</p>
+<p>If you are unsure how this affects you, <a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20revisar%20mi%20caso%20antes%20de%20ir%20al%20consulado%20m%C3%B3vil" target="_blank" rel="noopener"><strong>message us on WhatsApp</strong></a> and we will review it.</p>`,
+    sourceNote: `<strong>Sources.</strong> <a href="https://www.infobae.com/america/agencias/2026/12/05/un-consulado-movil-de-venezuela-sera-habilitado-en-chile-tras-dos-anos-sin-atencion/" target="_blank" rel="noopener">EFE, via Infobae (05-12-2026)</a> · <a href="https://runrun.es/inicio/627145/chile-reactivara-el-consulado-movil-venezolano-tras-mas-de-dos-anos/" target="_blank" rel="noopener">Runrunes (06-12-2026)</a> · <a href="https://puranoticia.pnt.cl/nacional/gobierno-anuncia-que-en-muy-poco-tiempo-mas-se-realizara-la-apertura-de" target="_blank" rel="noopener">Puranoticia (04-12-2026)</a>, with the statement by the Undersecretary of the Interior · Official X account of Venezuela's foreign ministry: @Cancilleria_ve. Information current as of 6 December 2026: hours and requirements may change. This column is for information only and does not replace a review of each case.`
+  },
+  {
+    slug: "tramite-sermig-mas-de-seis-meses",
+    tag: "Procedures & Rights",
+    date: "2026-12-06",
+    title: "Your SERMIG application has taken more than six months: what to do in 2026",
+    dek: "The law sets six months to decide. Since November, the Supreme Court no longer grants protection actions for delay alone. These are the routes still open, in order, and what to avoid.",
+    lede: "The question I get most is this: \"my application has been in first review for a year, what can I do?\". The answer changed in November 2026, and it is worth knowing before spending money on the wrong path.",
+    body: `<h3>First: the deadline is yours, not the Service's</h3>
+<p>Article 27 of Law 19.880 says an administrative procedure may not last more than <strong>six months</strong> from its start. The volume of applications does not change that deadline: it is the State's problem, not yours.</p>
+
+<h3>While you wait, you are still protected</h3>
+<ul>
+<li>The <strong>certificate of residence in process</strong> keeps your ID card valid before any institution, public or private (article 43 of Law 21.325).</li>
+<li>If your certificate expires, in many cases you can request an <strong>extension</strong> on SERMIG's online portal. I explain it in the column on <a href="#cedula-vencida-residencia-en-tramite">expired ID cards and residence in process</a>.</li>
+<li>Check the <strong>stage</strong> of your application on the portal: "first review" is not the same as "decision" or "documents pending". If you were asked for something, the clock may be running against you.</li>
+</ul>
+
+<h3>What changed in November 2026</h3>
+<p>Until mid-year, the Supreme Court usually granted protection actions for excessive delay and ordered a decision within 60 days. Since 4 November, the Third Chamber rejects them: it says protection is not a tool to "speed up" a procedure with no final decision and that the route is <strong>administrative silence</strong>. In early December it expressly described this as a change of criterion. Today, a protection action for delay alone has little chance.</p>
+
+<p class="pull">The delay is still unlawful. What changed is the route to challenge it.</p>
+
+<h3>The routes still open, in order</h3>
+<ol>
+<li><strong>Complaint of non-compliance with the deadline</strong> (article 64 of Law 19.880): filed with the Service itself, which must issue a receipt and respond within five business days.</li>
+<li><strong>Silence certificate</strong>: if there is no answer, you request the certificate. Careful: in some cases, such as administrative appeals, silence counts as a <strong>rejection</strong> (article 65). Requesting it without a strategy can close a door, so assess it first.</li>
+<li><strong>Challenge the decision</strong>: with an express or presumed answer, there is a decision that can be challenged, administratively or in court. That is no longer "mere delay".</li>
+<li><strong>Oversight bodies</strong>: the Comptroller General and the INDH receive complaints about systematic failure to meet deadlines. They do not decide your case, but they leave a record.</li>
+</ol>
+
+<h3>What to avoid</h3>
+<ul>
+<li>Paying someone who promises to "speed up" your application through contacts. That route does not exist.</li>
+<li>Filing a protection action for delay alone without taking the Supreme Court's change of criterion into account.</li>
+<li>Re-filing the same application without advice: you could lose your place and complicate your certificate.</li>
+</ul>
+
+<p>If your application is past six months, <a href="https://wa.me/56948920125?text=Hola%2C%20mi%20tr%C3%A1mite%20en%20el%20SERMIG%20lleva%20m%C3%A1s%20de%20seis%20meses" target="_blank" rel="noopener"><strong>message us on WhatsApp</strong></a>. We will check what stage it is at and which of these routes works for you.</p>`,
+    sourceNote: `<strong>Sources.</strong> <a href="https://www.bcn.cl/leychile/navegar?idNorma=210676" target="_blank" rel="noopener">Law No. 19.880 (BCN)</a>, articles 27, 64 and 65 · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1158549" target="_blank" rel="noopener">Law No. 21.325 (BCN)</a>, article 43 · Supreme Court, Third Chamber, rulings of November and December 2026 · <a href="https://serviciomigraciones.cl/residencia-definitiva/etapas/" target="_blank" rel="noopener">SERMIG: application stages</a>. Analysis of the change of criterion in the column <a href="#esperar-en-una-fila-ilegal">"Waiting in an unlawful line"</a>. Information current as of 6 December 2026; it does not replace a review of each case.`
+  },
+  {
+    slug: "cedula-vencida-residencia-en-tramite",
+    tag: "Procedures & Rights",
+    date: "2026-12-06",
+    title: "Expired ID card and residence in process: how to keep working, getting paid and getting care",
+    dek: "If your residence is in process, your ID card does not lose validity even if it says otherwise. The law says so. Which document to carry, how to extend it and what to do if a bank, a notary or an employer will not accept it.",
+    lede: "It happens every day: \"the bank won't let me withdraw because my ID card has expired\", \"at the clinic they ask for a current ID\". And in most cases the institution is wrong: the law already solved this problem.",
+    body: `<h3>The rule: article 43 of Law 21.325</h3>
+<p>A foreign national's ID card <strong>remains valid</strong> as long as they hold a <strong>valid certificate of residence in process</strong>, or until the National Migration Service decides their application. SERMIG itself explains it: the certificate extends the validity of the ID card before health centres, banks, municipalities, notaries, employers and police, among others.</p>
+
+<h3>Which document to carry</h3>
+<ul>
+<li>Your ID card, even if expired.</li>
+<li>The <strong>certificate of residence in process</strong> (temporary or permanent), printed. SERMIG recommends always carrying it with your ID card.</li>
+<li>If someone doubts it, the text of the <strong>last paragraph of article 43</strong> of Law 21.325. Carry it printed or on your phone.</li>
+</ul>
+
+<h3>If your certificate has expired</h3>
+<p>For permanent residence, you can request an <strong>extension of the certificate in process</strong> on SERMIG's online portal, with ClaveÚnica or your account. According to ChileAtiende, the first extension is valid for 180 days, and the next one is requested within 150 days after it expires. While it is valid, you may carry out any lawful activity.</p>
+<p>For the Registro Social de Hogares, the Ministry of Social Development accepts these certificates and their extensions as valid documents for foreign nationals with an expired ID card.</p>
+
+<p class="pull">The certificate is not a favour from the clerk serving you. It is the law.</p>
+
+<h3>If an institution will not accept it</h3>
+<ol>
+<li>Show the certificate and article 43, calmly and in writing if possible.</li>
+<li>Ask for the refusal to be recorded: name of the person serving you, date and reason.</li>
+<li>Complain to the institution itself and, if it does not respond, to its regulator. An unjustified refusal can affect your job, your health or your pay.</li>
+<li>If your ID card was blocked at the Civil Registry despite having the certificate, you can also complain. It is not an isolated case.</li>
+</ol>
+
+<h3>What the certificate does not do</h3>
+<p>It does not replace the decision on your residence, and it may not be enough for some procedures outside Chile. If you will travel with your residence in process, check beforehand what you will be asked for on return.</p>
+
+<p>If an institution rejected your certificate or your application has been stalled for a long time, <a href="https://wa.me/56948920125?text=Hola%2C%20tengo%20la%20c%C3%A9dula%20vencida%20y%20la%20residencia%20en%20tr%C3%A1mite" target="_blank" rel="noopener"><strong>message us on WhatsApp</strong></a>.</p>`,
+    sourceNote: `<strong>Sources.</strong> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1158549" target="_blank" rel="noopener">Law No. 21.325 (BCN)</a>, article 43 · <a href="https://serviciomigraciones.cl/vigencia-cedula-de-identidad-con-residencia-en-tramite/" target="_blank" rel="noopener">SERMIG: ID card validity with residence in process</a> · <a href="https://www.chileatiende.gob.cl/fichas/109444-ampliacion-del-certificado-de-residencia-definitiva-en-tramite" target="_blank" rel="noopener">ChileAtiende: extension of the permanent residence certificate in process</a> · <a href="https://registrosocial.gob.cl/docs/Documentos_validos_extranjeros_cedula_vencida.pdf" target="_blank" rel="noopener">Registro Social de Hogares: valid documents with an expired ID card</a>. Information current as of 6 December 2026; it does not replace a review of each case.`
+  },
   {
     slug: "regularizacion-derecho-o-privilegio",
     tag: "Immigration Policy",
@@ -698,11 +909,11 @@ const columns = [
 
 /* ---------------- RENDER INDEX ---------------- */
 const grid = document.getElementById('cardsGrid');
-const romans = ['I','II','III','IV','V','VI','VII','VIII','IX','X'];
+const romans = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX'];
 columns.forEach((c,i)=>{
-  const card = document.createElement('div');
+  const card = document.createElement('a');
   card.className = 'card';
-  card.onclick = ()=>showArticle(c.slug);
+  card.href = 'columnas/' + c.slug + '/';
   card.innerHTML = `
     <span class="num">№ ${romans[i]}</span>
     <span class="tag">${c.tag}</span>
@@ -795,10 +1006,11 @@ function showToast(){
 /* ---------------- DEEP LINK ON LOAD + BACK BUTTON ---------------- */
 function routeFromHash(push=false){
   const slug = location.hash.replace('#','');
-  if(slug && columns.some(c=>c.slug===slug)){ showArticle(slug,push); }
+  if(slug && columns.some(c=>c.slug===slug)){ location.replace('columnas/' + slug + '/'); return; }
   else { showIndex(push); }
 }
 window.addEventListener('popstate',()=>routeFromHash(false));
+window.addEventListener('hashchange',()=>routeFromHash(false));
 routeFromHash(false);
 </script>
 </body>
