@@ -1,0 +1,32 @@
+name: HTTPS en vivo
+
+# Revisa el sitio publicado: que http redirija a https y que las páginas
+# principales respondan. Corre los lunes y se puede lanzar a mano.
+on:
+  schedule:
+    - cron: '17 12 * * 1'
+  workflow_dispatch:
+
+jobs:
+  https:
+    runs-on: ubuntu-latest
+    steps:
+      - name: http redirige a https
+        run: |
+          set -e
+          for u in http://anteroslegal.cl/ http://www.anteroslegal.cl/ http://anteroslegal.cl/expediente/; do
+            loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' "$u")
+            echo "$u -> $loc"
+            case "$loc" in
+              30[18]\ https://*) ;;
+              *) echo "::error::$u no redirige a https ($loc). Activa «Enforce HTTPS» en Settings › Pages."; exit 1 ;;
+            esac
+          done
+      - name: Páginas principales responden 200
+        run: |
+          set -e
+          for p in / /servicios/ /expediente/ /columnas.html /en/ /sitemap.xml; do
+            code=$(curl -s -L -o /dev/null -w '%{http_code}' "https://anteroslegal.cl$p")
+            echo "$p -> $code"
+            [ "$code" = "200" ] || { echo "::error::https://anteroslegal.cl$p responde $code"; exit 1; }
+          done

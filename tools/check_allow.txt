@@ -1,0 +1,3 @@
+# Excepciones a tools/check_site.py. Una por línea:  ruta | texto exacto permitido
+# Usa «*» como ruta para permitirlo en todo el sitio. Explica cada excepción
+# con un comentario: si no se puede explicar, probablemente no corresponde.
