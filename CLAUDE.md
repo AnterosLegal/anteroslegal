@@ -52,6 +52,11 @@ Si falla, falta activar «Enforce HTTPS» en Settings › Pages.
   agrega la columna a `columnas.html`, genera su página propia en es y en, y actualiza el
   sitemap. Para corregir una columna existente, edita su objeto en `columnas.html` y corre
   `i18n_pages.py build` y `tools/columnas_static.py`.
+- **Expediente: cifras vivas.** El registro de solicitudes (con folios y análisis) vive
+  fuera de este repo, en la carpeta interna del Expediente. Su comando `expediente.py publico`
+  genera un `publico.json` sin folios; aquí, `python3 tools/expediente_sync.py publico.json`
+  actualiza los totales de respuestas y organismos, los días de espera y sus traducciones al
+  inglés. El relato (hallazgos, tablas, metodología) se edita a mano.
 - **Canonical:** siempre `https://anteroslegal.cl/` más la ruta del archivo. Las páginas
   nuevas van al `sitemap.xml`.
 - **PRs:** una rama por cambio, descripción breve en español. José Manuel revisa y hace el
