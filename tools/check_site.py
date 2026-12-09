@@ -216,20 +216,30 @@ def check_sitemap(err, warn, canon_seen):
 
 
 def check_i18n(warn):
+    # extract reescribe los .es.json: se guardan antes y se restauran después,
+    # sin tocar nada más de tools/i18n (puede haber traducciones sin confirmar)
+    i18n = os.path.join(ROOT, 'tools', 'i18n')
+    guardados = {f: open(os.path.join(i18n, f), 'rb').read()
+                 for f in os.listdir(i18n) if f.endswith('.es.json')}
     try:
         out = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'i18n_pages.py'), 'extract'],
                              capture_output=True, text=True, cwd=ROOT, timeout=120).stdout
     except Exception as e:  # noqa
         warn.append(('tools/i18n', 'No se pudo revisar traducciones', str(e)))
-        return
+        out = ''
+    finally:
+        for f in os.listdir(i18n):
+            if f.endswith('.es.json'):
+                if f in guardados:
+                    open(os.path.join(i18n, f), 'wb').write(guardados[f])
+                else:
+                    os.remove(os.path.join(i18n, f))
     for line in out.splitlines():
         m = re.match(r'(\S+): \d+ textos · pendientes (\{.*\})', line)
         if m:
             pend = {k: v for k, v in eval(m.group(2)).items() if v}
             if pend:
                 warn.append((m.group(1), 'Textos sin traducir', ', '.join(f'{k}: {v}' for k, v in pend.items())))
-    # extract reescribe los .es.json; no se deja nada modificado
-    subprocess.run(['git', 'checkout', '--', 'tools/i18n'], cwd=ROOT, capture_output=True)
 
 
 def main():
