@@ -45,6 +45,12 @@ LANGS = {
 }
 
 
+# Última actualización, si difiere de la publicación.
+MODIFIED = {
+    'consulado-movil-venezuela-chile': '2026-12-09',
+}
+
+
 def columns_from(page):
     t = open(os.path.join(ROOT, page), encoding='utf-8').read()
     i = t.index('const columns = [')
@@ -104,8 +110,12 @@ def build(lang, cols_by_lang):
         url_es = SITE + 'columnas/' + slug + '/'
         url_en = SITE + 'en/columnas/' + slug + '/'
         date = DATES.get(slug, DEFAULT_DATE)
-        desc = strip_tags(c['dek'])
+        desc = strip_tags(c.get('seoDesc') or c['dek'])
         title = strip_tags(c['title'])
+        # seoTitle: título para buscadores (pestaña y Open Graph) si el titular es largo.
+        head_title = strip_tags(c['seoTitle']) if c.get('seoTitle') else f'{title} · Anteros Legal'
+        og_title = strip_tags(c.get('seoTitle') or c['title'])
+        modified = MODIFIED.get(slug, date)
         switch = ('<div class="lang-mini" role="navigation" aria-label="Idioma / Language">'
                   f'<a href="{"./" if lang == "es" else "../../../columnas/" + slug + "/"}" hreflang="es" lang="es"'
                   f'{" aria-current=\"page\"" if lang == "es" else ""}>ES</a>'
@@ -115,7 +125,7 @@ def build(lang, cols_by_lang):
             '@context': 'https://schema.org',
             '@graph': [
                 {'@type': 'Article', 'headline': title, 'description': desc, 'url': url,
-                 'mainEntityOfPage': url, 'datePublished': date, 'dateModified': date,
+                 'mainEntityOfPage': url, 'datePublished': date, 'dateModified': modified,
                  'inLanguage': L['inlang'], 'image': SITE + 'images/logo.jpg',
                  'author': {'@type': 'Person', 'name': 'José Manuel Simons Domínguez',
                             'url': SITE + 'la-firma/'},
@@ -146,14 +156,14 @@ def build(lang, cols_by_lang):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{html.escape(title)} · Anteros Legal</title>
+<title>{html.escape(head_title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="es" href="{url_es}">
 <link rel="alternate" hreflang="en" href="{url_en}">
 <link rel="alternate" hreflang="x-default" href="{url_es}">
 <meta property="og:type" content="article">
-<meta property="og:title" content="{html.escape(title)}">
+<meta property="og:title" content="{html.escape(og_title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}images/logo.jpg">
