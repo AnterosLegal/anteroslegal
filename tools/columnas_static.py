@@ -15,6 +15,7 @@ SITE = 'https://anteroslegal.cl/'
 
 # Fecha de publicación de cada columna (la de su primer commit).
 DATES = {
+    'protecciones-migratorias-en-cifras': '2026-12-11',
     'regularizacion-derecho-o-privilegio': '2026-11-26',
     'paradoja-del-migrante': '2026-11-26',
     'ninez-migrante-haitiana': '2026-11-26',
@@ -82,7 +83,10 @@ def prefix_rel(fragment, pre):
 
 
 def body_links(body, depth_pre):
-    """Los enlaces internos #slug apuntan a la página propia de esa columna."""
+    """Los enlaces internos #slug apuntan a la página propia de esa columna, y los
+    relativos a otras páginas del sitio (como los que deja i18n_pages en /en/) se
+    corrigen para la profundidad de la página propia."""
+    body = prefix_rel(body, depth_pre)
     return re.sub(r'href="#([a-z0-9-]+)"', lambda m: f'href="../{m.group(1)}/"', body)
 
 
