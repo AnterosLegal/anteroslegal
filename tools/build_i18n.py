@@ -196,7 +196,7 @@ def page(l):
     <h2>{t["s_h2"]}</h2>
     <p>{t["s_intro"]}</p>
     <div class="sv-consulta">
-      <div><span class="sv-consulta-label">{t["s_consult"]}</span><span class="sv-consulta-precio">$60.000 <small>CLP</small></span></div>
+      <div><span class="sv-consulta-label">{t["s_consult"]}</span></div>
       <a href="{CAL}" target="_blank" rel="noopener" class="btn-primary">{t["s_book"]}</a>
     </div>
   </div>
