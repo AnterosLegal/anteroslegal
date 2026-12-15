@@ -9,6 +9,7 @@ Uso, desde la raíz del repo:  python3 tools/build_i18n.py
 import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from i18n_content import LANGS, NAMES, SHORT, LOCALE, T
+from servicios_portada import block as sv_block, SCRIPT as SV_SCRIPT
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
@@ -64,6 +65,7 @@ def page(l):
     </a>''' for i, (h, d) in enumerate(t['s']))
     faq = '\n'.join(f'    <details class="faq-item"><summary>{q}</summary><p>{a}</p></details>' for q, a in t['f'])
 
+    SERV = sv_block(l) + '\n' + SV_SCRIPT
     return f'''<!DOCTYPE html>
 <html lang="{l}">
 <head>
@@ -194,16 +196,8 @@ def page(l):
   <div class="sv-intro">
     <div class="section-label">{t["s_label"]}</div>
     <h2>{t["s_h2"]}</h2>
-    <p>{t["s_intro"]}</p>
-    <div class="sv-consulta">
-      <div><span class="sv-consulta-label">{t["s_consult"]}</span></div>
-      <a href="{CAL}" target="_blank" rel="noopener" class="btn-primary">{t["s_book"]}</a>
-    </div>
   </div>
-  <div class="sv-grid">
-{cards}
-  </div>
-  <p class="sv-mas"><a href="servicios/" class="btn-secondary">{t["s_all"]}</a></p>
+{SERV}
 </section>
 
 <section class="faq-section" id="preguntas">

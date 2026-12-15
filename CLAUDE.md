@@ -47,6 +47,9 @@ Si falla, falta activar «Enforce HTTPS» en Settings › Pages.
   (`{"texto en español": "traducción"}`); `python3 tools/i18n_pages.py build` genera
   `/<idioma>/...`. No edites a mano las páginas generadas en `/en/`, `/pt/`, `/fr/` y `/ht/`:
   se sobrescriben.
+- **Servicios en la portada.** El bloque de pestañas de la portada es copia de `servicios/index.html`
+  (entre `<!-- TABS -->` y `<!-- PROCESO -->`). Se edita solo en servicios/; después:
+  `python3 tools/i18n_pages.py build`, `python3 tools/servicios_portada.py` y `python3 tools/build_i18n.py`.
 - **Columnas nuevas.** Escríbelas en Markdown con la cabecera que explica
   `tools/nueva_columna.py` y corre `python3 tools/nueva_columna.py archivo.md`. El script
   agrega la columna a `columnas.html`, genera su página propia en es y en, y actualiza el
