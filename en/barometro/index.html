@@ -313,7 +313,7 @@
     </div>
 
     <div id="form-wrap">
-      <form class="capture-form" id="capture-form" novalidate>
+      <form class="capture-form" id="capture-form" novalidate><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;opacity:0">
         <input type="text" id="cap-nombre" placeholder="Your name (optional)">
         <input type="email" id="cap-email" placeholder="you@email.com" required>
         <p class="error-msg" id="err-email">Please enter a valid email address.</p>
@@ -342,6 +342,8 @@
 </div>
 
 <script>
+function hpv(){var v='';document.querySelectorAll('input[name=website]').forEach(function(i){v+=i.value;});return v||undefined;}
+
 const WEBHOOK = 'https://hook.us2.make.com/uvavgjx1bp4d22cr79bn4gf2ruf7konr';
 
 const form = document.getElementById('capture-form');
@@ -366,7 +368,7 @@ form.addEventListener('submit', async (e) => {
     await fetch(WEBHOOK, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email, nombre, origen: 'Barometro Emprendedor 2026 - anteroslegal.cl' })
+      body: JSON.stringify({ email, nombre, website: hpv(), origen: 'Barometro Emprendedor 2026 - anteroslegal.cl' })
     });
   } catch (err) { console.error(err); }
 

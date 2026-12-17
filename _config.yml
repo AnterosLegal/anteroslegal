@@ -1,8 +1,6 @@
 # GitHub Pages (Jekyll): archivos del repositorio que NO se publican en anteroslegal.cl.
 # Son herramientas e instrucciones internas; el sitio no los necesita.
 exclude:
-  - CLAUDE.md
-  - README.md
   - tools/
   - .github/
   - .gitignore
