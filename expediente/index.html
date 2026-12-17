@@ -511,7 +511,7 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
       <p class="dek">Cuando lleguen las respuestas pendientes o publiquemos datos de nuevas regiones, te avisamos por correo. Sin spam: solo actualizaciones de este informe y novedades de Anteros Legal.</p>
     </div>
     <div>
-      <form id="optin-form" novalidate>
+      <form id="optin-form" novalidate><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;opacity:0">
         <label>Nombre<input type="text" id="op-nombre" autocomplete="name"></label>
         <label>Correo electrónico<input type="email" id="op-email" autocomplete="email" required></label>
         <label class="chk"><input type="checkbox" id="op-ok"><span>Acepto recibir por correo las actualizaciones del Expediente Migratorio y novedades de Anteros Legal. Puedo darme de baja cuando quiera. <a href="../privacidad/">Política de privacidad</a>.</span></label>
@@ -673,6 +673,8 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
 </div>
 
 <script>
+function hpv(){var v='';document.querySelectorAll('input[name=website]').forEach(function(i){v+=i.value;});return v||undefined;}
+
 (function(){
   "use strict";
   var NS="http://www.w3.org/2000/svg";
@@ -813,7 +815,7 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){er.textContent="Revisa tu correo.";return;}
     if(!document.getElementById("op-ok").checked){er.textContent="Marca la casilla para aceptar recibir las actualizaciones.";return;}
     er.textContent="";var bt=document.getElementById("op-btn");bt.disabled=true;bt.textContent="Enviando…";
-    fetch("https://hook.us2.make.com/xx8sf9jz6ctn5kctnlt9ueav61qkt7ic",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em,nombre:nm,origen:"Expediente Migratorio 2026 - actualizaciones - anteroslegal.cl",consentimiento:"Acepta recibir actualizaciones del Expediente y novedades de Anteros Legal",fecha:new Date().toISOString()})})
+    fetch("https://hook.us2.make.com/xx8sf9jz6ctn5kctnlt9ueav61qkt7ic",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em,nombre:nm,website:hpv(),origen:"Expediente Migratorio 2026 - actualizaciones - anteroslegal.cl",consentimiento:"Acepta recibir actualizaciones del Expediente y novedades de Anteros Legal",fecha:new Date().toISOString()})})
     .then(function(){document.getElementById("optin").classList.add("sent");}).catch(function(){bt.disabled=false;bt.textContent="Quiero recibirlas";er.textContent="No pudimos registrar tu correo. Inténtalo de nuevo o escríbenos por WhatsApp.";});});
   if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",boot);}else{boot();}
   var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(onResize,150);});

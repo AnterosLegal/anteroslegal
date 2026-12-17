@@ -1757,7 +1757,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
         <li>Matriz de costos oficiales 2026</li>
         <li>Cambios por la Ley 21.325</li>
       </ul>
-      <form class="recurso-form" onsubmit="sendGuia(event)" id="guia-form">
+      <form class="recurso-form" onsubmit="sendGuia(event)" id="guia-form"><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;opacity:0">
         <input type="text" placeholder="Tu nombre (opcional)" id="guia-nombre" style="padding:0.9rem 1.2rem;border:1px solid var(--gris-claro);font-family:'DM Sans',sans-serif;font-size:0.88rem;background:var(--blanco);color:var(--negro);border-radius:2px;outline:none;transition:border-color 0.2s;">
         <input type="email" placeholder="tu@correo.com" required id="guia-email">
         <button type="submit" id="guia-btn">Enviar Guía PDF</button>
@@ -1863,7 +1863,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
     </div>
     <div class="contacto-form-wrap">
       <h3>Cuéntanos tu caso</h3>
-      <form onsubmit="sendContact(event)" id="contact-form">
+      <form onsubmit="sendContact(event)" id="contact-form"><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;opacity:0">
         <div class="form-row">
           <div class="form-group">
             <label>Nombre</label>
@@ -1966,6 +1966,8 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
 </a>
 
 <script>
+function hpv(){var v='';document.querySelectorAll('input[name=website]').forEach(function(i){v+=i.value;});return v||undefined;}
+
   // Nav scroll
   window.addEventListener('scroll', () => {
     document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
@@ -2009,7 +2011,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
       await fetch('https://hook.us2.make.com/4xmbveszx5y7mkbsyll8qqjydqenddek', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({ email, nombre, origen: 'Guía Migración 2026 - anteroslegal.cl' })
+        body: JSON.stringify({ email, nombre, website: hpv(), origen: 'Guía Migración 2026 - anteroslegal.cl' })
       });
     } catch(err) { console.error(err); }
     // Mostrar confirmación independientemente del resultado de red
@@ -2032,7 +2034,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
       await fetch('https://hook.us2.make.com/16sf82b6ra6mz5aqevd9mzs7rn8ff1vi', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({ nombre, telefono, email, tipo_consulta, descripcion, origen: 'Formulario de Contacto - anteroslegal.cl' })
+        body: JSON.stringify({ nombre, telefono, email, tipo_consulta, descripcion, website: hpv(), origen: 'Formulario de Contacto - anteroslegal.cl' })
       });
     } catch(err) { console.error(err); }
     const form = document.getElementById('contact-form');
