@@ -15,6 +15,7 @@ SITE = 'https://anteroslegal.cl/'
 
 # Fecha de publicación de cada columna (la de su primer commit).
 DATES = {
+    'trabajador-extranjero-despido-renuncia': '2026-12-18',
     'protecciones-migratorias-en-cifras': '2026-12-11',
     'regularizacion-derecho-o-privilegio': '2026-11-26',
     'paradoja-del-migrante': '2026-11-26',
