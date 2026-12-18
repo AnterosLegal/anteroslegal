@@ -6,8 +6,13 @@
 - Sitio: https://anteroslegal.cl/
 - WhatsApp: +56 9 4892 0125
 - Correo: el que figura en la sección Contacto del sitio
-- Atención presencial: Punta Arenas, Chile. Atención remota: Chile y Latinoamérica.
+- Atención presencial con hora: Punta Arenas (sede) y Santiago. Atención remota: todo Chile, Venezuela y Latinoamérica. El lugar y la hora se confirman al agendar.
 - Fundador: José Manuel Simons Domínguez. Promovió y ganó la sentencia 1187/2016 de la Sala Constitucional del Tribunal Supremo de Justicia de Venezuela, que reconoció a un niño como hijo de sus dos madres. Magíster en Gobierno y Dirección Pública (Universidad Autónoma de Chile).
+
+## Atención por ciudad
+- [Punta Arenas](https://anteroslegal.cl/punta-arenas/): sede de la firma. Atención en persona y por videollamada en toda la Región de Magallanes (Puerto Natales, Porvenir, Puerto Williams): residencias, nacionalización, trámites detenidos en el SERMIG, defensa ante expulsión, constitución de empresas, patentes municipales, postulación a fondos SERCOTEC y contratación de trabajadores extranjeros.
+- [Santiago](https://anteroslegal.cl/santiago/): atención en persona con hora y por videollamada en la Región Metropolitana. La mayoría de los clientes de la firma vive en Santiago: residencia temporal y definitiva, nacionalización, cédula vencida con residencia en trámite, trámites detenidos, defensa ante expulsión, visa sujeta a contrato y compliance migratorio para empresas.
+- [Venezuela](https://anteroslegal.cl/venezuela/): trámites de derecho venezolano sin viajar (filiación para familias LGBTI, poderes, divorcios, herencias, documentos y registros), con José Manuel Simons, abogado en Venezuela, y un abogado colaborador en Caracas; y acompañamiento migratorio a venezolanas y venezolanos en todo Chile, incluido el Documento de Viaje para salir de Chile sin pasaporte vigente.
 
 ## Servicios
 - Consulta inicial para definir qué trámite corresponde.
@@ -36,7 +41,7 @@
 - [La firma](https://anteroslegal.cl/la-firma/)
 - [Servicios](https://anteroslegal.cl/servicios/)
 - [Barómetro Emprendedor 2026](https://anteroslegal.cl/barometro/)
-- [Expediente Migratorio 2026](https://anteroslegal.cl/expediente/): informe con 52 respuestas de 42 organismos del Estado vía Ley de Transparencia; datos de migración por región, ciudad y país
+- [Expediente Migratorio 2026](https://anteroslegal.cl/expediente/): informe con 69 respuestas de 50 organismos del Estado vía Ley de Transparencia; datos de migración por región, ciudad y país
 - [Prensa](https://anteroslegal.cl/prensa/)
 - [Responsabilidad social](https://anteroslegal.cl/responsabilidad-social/)
 - [Ebooks y guías](https://anteroslegal.gumroad.com/)
