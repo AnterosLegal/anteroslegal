@@ -25,9 +25,9 @@ CIUDADES = [
  dict(
   slug='punta-arenas',
   ciudad='Punta Arenas',
-  title='Asesoría migratoria y para empresas en Punta Arenas · Anteros Legal',
+  title='Asesoría migratoria, laboral y para empresas en Punta Arenas · Anteros Legal',
   desc=('Anteros Legal tiene su sede en Punta Arenas: residencias, nacionalización, trámites '
-        'detenidos en el SERMIG, constitución de empresas, patentes y fondos SERCOTEC en Magallanes.'),
+        'detenidos en el SERMIG, defensa ante expulsión, asesoría laboral, constitución de empresas y fondos SERCOTEC en Magallanes.'),
   eyebrow='Sede · Región de Magallanes',
   h1='Asesoría migratoria y para empresas <em>en Punta Arenas</em>',
   intro=('Anteros Legal tiene su sede en Punta Arenas. Atendemos en persona, con hora, a migrantes, '
@@ -50,6 +50,13 @@ CIUDADES = [
      ('Trabajadores extranjeros', 'Diagnóstico Express de tu dotación extranjera, contratos y visas de trabajo.'),
      ('Estudios de títulos', 'Revisión de inmuebles antes de comprar o arrendar.'),
    ]),
+   ('Trabajo y derechos laborales', [
+     ('Despido injustificado', 'Tienes 60 días hábiles desde el despido para reclamar. Revisamos la carta y lo que te deben.'),
+     ('¿Te hicieron firmar la renuncia?', 'Sin ratificación ante ministro de fe no vale como renuncia. Vemos si corresponde reclamar.'),
+     ('Finiquito y cotizaciones impagas', 'Reclamo ante la Inspección del Trabajo y cobro de AFP, salud y seguro de cesantía.'),
+     ('Acoso laboral y Ley Karin', 'Denuncia con resguardo de tu situación migratoria.'),
+     ('Demanda laboral', 'Si llega a juicio, la patrocina un abogado laboral habilitado en Chile de nuestra red.'),
+   ]),
   ],
   extra=('Datos de Magallanes',
          'En el <a href="../expediente/#magallanes">Expediente Migratorio 2026</a> publicamos la serie de '
@@ -65,6 +72,16 @@ CIUDADES = [
     'Lo explicamos en <a href="../columnas/tramite-sermig-mas-de-seis-meses/">esta guía</a>.'),
    ('¿Ayudan a postular a los fondos de SERCOTEC en Magallanes?',
     'Sí. Revisamos si cumples los requisitos de cada concurso, ordenamos los documentos y te acompañamos en la postulación.'),
+   ('¿Ofrecen asesoría laboral o abogado laboral en Punta Arenas?',
+    'Sí. Revisamos despidos, renuncias, finiquitos y cotizaciones impagas, y te acompañamos ante la Inspección del Trabajo. '
+    'Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red. Detalle en '
+    '<a href="../servicios/#laboral">servicios laborales</a>.'),
+   ('Mi visa venció. ¿Puedo reclamar contra mi empleador?',
+    'Sí. Tus derechos laborales no dependen de tu situación migratoria: el sueldo, las cotizaciones y la indemnización se deben igual. '
+    'Conviene ordenar la visa al mismo tiempo, y te ayudamos con ambas cosas.'),
+   ('¿Cómo sé si tengo una orden de expulsión?',
+    'Revisamos tu situación migratoria y te decimos si hay un procedimiento o una orden en tu contra, y qué plazos corren. '
+    'Si ya te notificaron, escríbenos el mismo día por WhatsApp.'),
    ('Mi empresa quiere contratar a una persona extranjera. ¿Por dónde parto?',
     'Por el Diagnóstico Express: una sesión de 30 a 45 minutos y un informe escrito en 48 horas hábiles con lo que hay que ordenar.'),
   ],
@@ -72,9 +89,9 @@ CIUDADES = [
  dict(
   slug='santiago',
   ciudad='Santiago',
-  title='Asesoría migratoria en Santiago · Anteros Legal',
+  title='Asesoría migratoria y laboral en Santiago · Anteros Legal',
   desc=('Residencia temporal y definitiva, nacionalización, cédula vencida, trámites detenidos en el SERMIG y '
-        'defensa ante expulsión en Santiago y la Región Metropolitana. Atención presencial con hora y por videollamada.'),
+        'defensa ante expulsión y asesoría laboral en Santiago y la Región Metropolitana. Atención presencial con hora y por videollamada.'),
   eyebrow='Región Metropolitana',
   h1='Asesoría migratoria <em>en Santiago</em>',
   intro=('Atendemos a personas migrantes, familias y empresas de Santiago y la Región Metropolitana en persona, '
@@ -89,6 +106,13 @@ CIUDADES = [
      ('Trámite detenido en el SERMIG', 'Más de seis meses sin respuesta: exigimos que la autoridad resuelva.'),
      ('Cédula vencida con residencia en trámite', 'Qué documento la mantiene vigente y qué hacer si te la rechazan.'),
      ('Defensa ante expulsión', 'Los plazos corren desde la notificación: escríbenos el mismo día.'),
+   ]),
+   ('Trabajo y derechos laborales', [
+     ('Despido injustificado', 'Tienes 60 días hábiles desde el despido para reclamar. Revisamos la carta y lo que te deben.'),
+     ('¿Te hicieron firmar la renuncia?', 'Sin ratificación ante ministro de fe no vale como renuncia. Vemos si corresponde reclamar.'),
+     ('Finiquito y cotizaciones impagas', 'Reclamo ante la Inspección del Trabajo y cobro de AFP, salud y seguro de cesantía.'),
+     ('Acoso laboral y Ley Karin', 'Denuncia con resguardo de tu situación migratoria.'),
+     ('Demanda laboral', 'Si llega a juicio, la patrocina un abogado laboral habilitado en Chile de nuestra red.'),
    ]),
    ('Empresas', [
      ('Visa sujeta a contrato', 'Contratos y visas para tu equipo extranjero.'),
@@ -108,6 +132,16 @@ CIUDADES = [
    ('¿Cuándo puedo pedir la nacionalización chilena?',
     'Por regla general, cinco años después del estampado de la residencia temporal que originó tu definitiva, o dos años '
     'por vínculos con chilenos (artículo 85 de la Ley 21.325). Detalles en <a href="../columnas/nacionalizacion-chile-requisitos/">esta guía</a>.'),
+   ('¿Ofrecen asesoría laboral o abogado laboral en Santiago?',
+    'Sí. Revisamos despidos, renuncias, finiquitos y cotizaciones impagas, y te acompañamos ante la Inspección del Trabajo. '
+    'Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red. Detalle en '
+    '<a href="../servicios/#laboral">servicios laborales</a>.'),
+   ('Mi visa venció. ¿Puedo reclamar contra mi empleador?',
+    'Sí. Tus derechos laborales no dependen de tu situación migratoria: el sueldo, las cotizaciones y la indemnización se deben igual. '
+    'Conviene ordenar la visa al mismo tiempo, y te ayudamos con ambas cosas.'),
+   ('¿Cómo sé si tengo una orden de expulsión?',
+    'Revisamos tu situación migratoria y te decimos si hay un procedimiento o una orden en tu contra, y qué plazos corren. '
+    'Si ya te notificaron, escríbenos el mismo día por WhatsApp.'),
    ('Recibí una orden de expulsión. ¿Qué hago?',
     'Escríbenos de inmediato por WhatsApp: los plazos para reclamar corren desde la notificación.'),
   ],
