@@ -16,7 +16,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://anteroslegal.cl'
 WA = 'https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0'
 CAL = 'https://calendly.com/anteroslegal'
-HOY = '2026-12-18'
+HOY = '2026-12-20'
+HOY_TXT = '20 de diciembre de 2026'
+EXP = '../expediente/'
 
 FIRMA_NOTA = ('Lo que requiere firma de abogado habilitado en Chile lo patrocina un '
               'abogado de nuestra red de colaboradores.')
@@ -58,9 +60,28 @@ CIUDADES = [
      ('Demanda laboral', 'Si llega a juicio, la patrocina un abogado laboral habilitado en Chile de nuestra red.'),
    ]),
   ],
-  extra=('Datos de Magallanes',
-         'En el <a href="../expediente/#magallanes">Expediente Migratorio 2026</a> publicamos la serie de '
-         'residencias, nacionalizaciones y expulsiones de la región, obtenida por Ley de Transparencia.'),
+  extra=None,
+  datos=dict(
+   label='Datos de Magallanes · Expediente Migratorio 2026',
+   h2='Lo que muestran los datos oficiales de Magallanes',
+   dek=('Cifras que obtuvimos por Ley de Transparencia y con bases públicas del INE y del Poder Judicial. '
+        'Sirven para saber qué esperar de tu trámite en la región.'),
+   cards=[
+    ('+132%', 'creció la población nacida en el extranjero en Punta Arenas entre los censos 2017 y 2024. '
+              'Hoy son 7.991 personas: el 72,7% de los inmigrantes de la región.', 'INE, Censo 2017–2024'),
+    ('51 de 295', 'expulsiones administrativas cumplidas en Magallanes entre 2022 y noviembre de 2026, '
+                  'frente a 295 decretadas entre 2022 y junio de 2026.', 'SERMIG y PDI'),
+    ('18,2%', 'de las residencias definitivas resueltas en Magallanes en 2026 fueron rechazadas: '
+              'cuarta alza seguida desde 2,4%.', 'SERMIG'),
+    ('28 → 4', 'cartas de nacionalización otorgadas en Magallanes: 28 en 2021 y 4 en 2025.', 'SERMIG'),
+    ('0 de 158', 'recursos de protección migratorios acogidos por la Corte de Apelaciones de Punta Arenas '
+                 'desde 2024, en 158 fallos de fondo.', 'Poder Judicial en Números, cálculo propio'),
+    ('20%', 'de las actuaciones de la Dirección del Trabajo con trabajadores extranjeros en Magallanes son '
+            'por licencias médicas que el empleador no recibió. En el país, 9%.', 'Dirección del Trabajo, 2025'),
+   ],
+   pie=('Fuente: <a href="../expediente/#magallanes">Expediente Migratorio 2026</a>, con respuestas oficiales '
+        'de organismos del Estado. Ahí están las series completas y los documentos de cada cifra.'),
+  ),
   faq=[
    ('¿Dónde atienden en Punta Arenas?',
     'En persona y con hora. El lugar se confirma al agendar por WhatsApp (+56 9 4892 0125) o por Calendly.'),
@@ -84,6 +105,14 @@ CIUDADES = [
     'Si ya te notificaron, escríbenos el mismo día por WhatsApp.'),
    ('Mi empresa quiere contratar a una persona extranjera. ¿Por dónde parto?',
     'Por el Diagnóstico Express: una sesión de 30 a 45 minutos y un informe escrito en 48 horas hábiles con lo que hay que ordenar.'),
+   ('¿Cuántas expulsiones se cumplen en Magallanes?',
+    'Pocas. Entre 2022 y junio de 2026 se decretaron 295 expulsiones administrativas en la región, y entre 2022 y '
+    'noviembre de 2026 se cumplieron 51, según el SERMIG y la PDI. Que no se cumplan no anula el decreto: si tienes '
+    'uno, sigue vigente y conviene revisarlo. Los datos están en el <a href="../expediente/#magallanes">Expediente Migratorio 2026</a>.'),
+   ('Mi cédula venció y mi residencia está en trámite. ¿La Municipalidad de Punta Arenas me da beneficios?',
+    'Según su respuesta al Expediente Migratorio 2026, la Municipalidad de Punta Arenas exige cédula vigente para sus '
+    'beneficios sociales y no acepta el comprobante de residencia en trámite. Aun así, la cédula mantiene su vigencia '
+    'mientras tengas el certificado de residencia en trámite vigente (artículo 43 de la Ley 21.325): te ayudamos a acreditarlo.'),
   ],
  ),
  dict(
@@ -121,6 +150,29 @@ CIUDADES = [
    ]),
   ],
   extra=None,
+  datos=dict(
+   label='Datos de la Región Metropolitana · Expediente Migratorio 2026',
+   h2='Lo que muestran los datos oficiales de Santiago',
+   dek=('Cifras que obtuvimos por Ley de Transparencia y con bases públicas del INE. '
+        'Sirven para saber qué esperar de tu trámite en la región.'),
+   cards=[
+    ('964.835', 'personas nacidas en el extranjero viven en la Región Metropolitana: el 60% de la población '
+                'inmigrante del país, y casi el doble que en 2017 (+98%).', 'INE, Censo 2024'),
+    ('+57%', 'creció la población inmigrante de la comuna de Santiago entre 2017 y 2024, hasta 176.956 personas. '
+             'San Miguel creció 401% y Lampa, 359%.', 'INE, Censo 2017–2024'),
+    ('58%', 'de las expulsiones cumplidas en Chile entre enero y noviembre de 2026 fueron en la Región '
+            'Metropolitana: 1.365 de 2.343. En todo 2025 fueron 623.', 'PDI'),
+    ('66%', 'de las personas que atendió la Municipalidad de Santiago en 2024 estaba en situación migratoria '
+            'irregular. El 75% eran mujeres.', 'Municipalidad de Santiago'),
+    ('2.253', 'atenciones del Programa Migrantes de San Miguel en 2025 (724 en 2022), a cargo de una sola '
+              'persona. Ese municipio acepta el certificado de residencia en trámite cuando la cédula venció.',
+     'Municipalidad de San Miguel'),
+    ('263.158', 'solicitudes de residencia pendientes en todo Chile al cierre de 2025. El 26,7% de las '
+                'definitivas en trámite son de menores de edad.', 'SERMIG, Reporte 5'),
+   ],
+   pie=('Fuente: <a href="../expediente/#regiones">Expediente Migratorio 2026</a>, con respuestas oficiales '
+        'de organismos del Estado. Ahí está la ficha de la Región Metropolitana y la de cada comuna consultada.'),
+  ),
   faq=[
    ('¿Atienden en persona en Santiago?',
     'Sí, con hora. El día, la hora y el lugar se confirman al agendar por WhatsApp (+56 9 4892 0125) o por Calendly.'),
@@ -144,14 +196,23 @@ CIUDADES = [
     'Si ya te notificaron, escríbenos el mismo día por WhatsApp.'),
    ('Recibí una orden de expulsión. ¿Qué hago?',
     'Escríbenos de inmediato por WhatsApp: los plazos para reclamar corren desde la notificación.'),
+   ('¿Cuántas personas migrantes viven en Santiago y la Región Metropolitana?',
+    'Según el Censo 2024, 964.835 personas nacidas en el extranjero viven en la Región Metropolitana, el 60% del total '
+    'del país. En la comuna de Santiago son 176.956. Más datos por comuna en el '
+    '<a href="../expediente/#ciudades">Expediente Migratorio 2026</a>.'),
+   ('Mi cédula venció. ¿Los municipios de Santiago me atienden igual?',
+    'Depende del municipio. San Miguel informó que acepta el certificado de residencia en trámite cuando la cédula '
+    'venció; Estación Central informó que solo orienta y no entrega beneficios. La cédula mantiene su vigencia mientras '
+    'tengas el certificado de residencia en trámite vigente (artículo 43 de la Ley 21.325).'),
   ],
  ),
  dict(
   slug='venezuela',
   ciudad='Venezuela',
+  autor_rol='abogado en Venezuela y fundador de Anteros Legal',
   title='Trámites en Venezuela desde Chile y asesoría para venezolanos en Chile · Anteros Legal',
-  desc=('Poderes, divorcios, herencias, documentos y filiación para familias LGBTI en Venezuela sin viajar, y '
-        'residencias, nacionalización y salvoconducto para venezolanos en Chile.'),
+  desc=('Poderes, divorcios, herencias, documentos y filiación para familias LGBTIQ+ en Venezuela sin viajar; '
+        'el estado de los derechos LGBTIQ+ en Venezuela en 2026, y residencias y nacionalización para venezolanos en Chile.'),
   eyebrow='Venezuela y venezolanos en Chile',
   h1='Tus trámites en Venezuela, <em>sin viajar</em>',
   intro=('José Manuel Simons, abogado en Venezuela, lleva desde Chile trámites de derecho venezolano, con un abogado '
@@ -173,9 +234,74 @@ CIUDADES = [
      ('Trámite detenido en el SERMIG', 'Más de seis meses sin respuesta: exigimos que la autoridad resuelva.'),
    ]),
   ],
-  extra=('Experiencia',
-         'José Manuel Simons promovió y ganó la sentencia 1187/2016 de la Sala Constitucional del Tribunal Supremo '
-         'de Justicia, que reconoció a un niño como hijo de sus dos madres.'),
+  extra=None,
+  secciones=[dict(
+   id='lgbtiq',
+   label='Derechos LGBTIQ+ en Venezuela · diciembre de 2026',
+   h2='Dónde están hoy los derechos LGBTIQ+ en Venezuela',
+   html=(
+    '<p class="lead"><strong>En Venezuela no hay matrimonio igualitario, ni unión civil, ni una ley o un procedimiento '
+    'para reconocer la identidad de género de las personas trans.</strong> Sí está reconocida la protección '
+    'constitucional contra la discriminación por orientación sexual (2008) y la filiación de hijas e hijos de dos '
+    'madres o dos padres (2016), y desde 2023 ya no es delito la homosexualidad en la Fuerza Armada. Las demás '
+    'demandas siguen sin sentencia en la Sala Constitucional del Tribunal Supremo de Justicia, varias desde hace '
+    'más de diez años.</p>'
+    '<div class="tabla"><table><thead><tr><th>Tema</th><th>Situación</th><th>Qué se hizo y en qué va</th></tr></thead><tbody>'
+    '<tr><td>No discriminación por orientación sexual</td><td><span class="st si">Reconocida · 2008</span></td>'
+    '<td>Sentencia 190 de la Sala Constitucional, que interpretó el artículo 21 de la Constitución a pedido de la '
+    'asociación Unión Afirmativa. No hay un procedimiento para denunciar la discriminación.</td></tr>'
+    '<tr><td>Hijas e hijos de dos madres o dos padres</td><td><span class="st si">Reconocidos · 2016</span></td>'
+    '<td>Sentencia 1187 de la Sala Constitucional, del 15 de diciembre de 2016, en el amparo que patrocinó José Manuel '
+    'Simons. La aclaratoria solicitada sobre otras configuraciones familiares sigue sin respuesta.</td></tr>'
+    '<tr><td>Homosexualidad en la Fuerza Armada</td><td><span class="st si">Despenalizada · 2023</span></td>'
+    '<td>José Manuel Simons redactó con Venezuela Igualitaria la acción de nulidad del artículo 565 del Código Orgánico '
+    'de Justicia Militar (2016). La Sala Constitucional anuló esa norma en marzo de 2023 (sentencia 128), a solicitud de '
+    'la Defensoría del Pueblo.</td></tr>'
+    '<tr><td>Matrimonio igualitario</td><td><span class="st no">No existe</span></td>'
+    '<td>El Proyecto de Ley de Matrimonio Civil Igualitario, co-redactado por José Manuel Simons, se presentó por '
+    'iniciativa popular el 31 de enero de 2014, con 47 organizaciones y más de 21.000 firmas. La Asamblea Nacional '
+    'nunca lo discutió. La acción por omisión legislativa (2016) está en etapa de sentencia desde 2017.</td></tr>'
+    '<tr><td>Artículo 44 del Código Civil (matrimonio solo entre un hombre y una mujer)</td><td><span class="st no">Vigente</span></td>'
+    '<td>La acción de nulidad presentada en enero de 2015 está sin sentencia desde 2016.</td></tr>'
+    '<tr><td>Identidad de género de las personas trans</td><td><span class="st no">Sin ley ni procedimiento</span></td>'
+    '<td>Acción constitucional presentada el 6 de abril de 2017 por Divas de Venezuela y Venezuela Igualitaria, con '
+    'José Manuel Simons en la dirección jurídica. Está en etapa de sentencia desde 2017.</td></tr>'
+    '<tr><td>Ley contra la discriminación</td><td><span class="st no">Sin ley integral</span></td>'
+    '<td>El 13 de mayo de 2026 se presentó ante la Asamblea Nacional un anteproyecto de Ley Orgánica contra toda Forma '
+    'de Discriminación.</td></tr>'
+    '</tbody></table></div>'
+    '<p>En 2019 José Manuel Simons llevó a la Comisión Interamericana de Derechos Humanos una petición contra Venezuela '
+    'por el retardo procesal en cinco de estas causas. El 29 de octubre de 2026, organizaciones LGBTIQ+ se reunieron en '
+    'el Tribunal Supremo con la magistrada ponente para pedir sentencia; según Venezuela Igualitaria, no hubo '
+    'compromisos concretos.</p>'
+    '<p><strong>Si tu hija o hijo nació en Chile o en otro país con dos madres o dos padres</strong>, puede inscribirse '
+    'como venezolano con la sentencia 1187/2016 como base. Lo explicamos en '
+    '<a href="../columnas/doble-maternidad-paternidad-venezuela/">esta guía</a> y en '
+    '<a href="../columnas/derechos-lgbtiq-venezuela-2026/">el balance completo de 2026</a>.</p>'
+    '<p class="fuentes">Fuentes: sentencias 190/2008, 1187/2016 y 128/2023 de la Sala Constitucional del TSJ '
+    '(<a href="https://accesoalajusticia.org/nulidad-unico-aparte-articulo-565-cojm-tipificaba-delito-relaciones-sexuales-adultos-del-mismo-sexo-alguno-participantes-sea-miembro-de-la-fuerza-armada/" target="_blank" rel="noopener">ficha de la sentencia 128/2023</a>); '
+    '<a href="https://www.venezuelaigualitaria.org/2026/10/organizaciones-lgbtiq-exigen-al-tsj.html" target="_blank" rel="noopener">Venezuela Igualitaria, 30 de octubre de 2026</a> y '
+    '<a href="https://www.venezuelaigualitaria.org/2026/05/que-esta-en-juego-claves-de-la-reunion.html" target="_blank" rel="noopener">29 de mayo de 2026</a>; '
+    'informes de José Manuel Simons a la CIDH sobre los derechos LGBTI en Venezuela (2017, 2018 y 2020).</p>'
+   ),
+  )],
+  datos=dict(
+   label='Venezolanos en Chile · Expediente Migratorio 2026',
+   h2='Lo que muestran los datos oficiales sobre venezolanos en Chile',
+   dek='Respuestas de transparencia y fallos que explican por qué tantos trámites de venezolanos terminan en tribunales.',
+   cards=[
+    ('2,4%', 'de las 111.899 visas de Responsabilidad Democrática pedidas entre 2020 y 2021 fueron otorgadas: 2.711. '
+             'Se denegaron 105.270.', 'Cancillería, Sistema de Atención Consular'),
+    ('7.012', 'expulsiones administrativas decretadas a personas venezolanas en 2020 y 2021. La PDI ejecutó 97 en 2020 '
+              'y 260 entre enero y noviembre de 2021, sumando administrativas y judiciales.', 'SERMIG y PDI'),
+    ('53', 'personas venezolanas expulsadas el 6 de junio de 2021, 34 de ellas en un fin de semana, con las Cortes '
+           'cerradas. Los tribunales anularon después muchas de esas órdenes, casi siempre cuando la persona ya había sido deportada.',
+     'Human Rights Watch, julio de 2021'),
+   ],
+   pie=('Fuente: <a href="../expediente/#antes">Expediente Migratorio 2026, «Antes de 2026»</a>, y '
+        '<a href="https://www.hrw.org/es/news/2021/07/28/chile-sentencias-protegen-los-derechos-de-venezolanos-deportados" '
+        'target="_blank" rel="noopener">Human Rights Watch</a>.'),
+  ),
   faq=[
    ('¿Puedo hacer un trámite en Venezuela sin viajar?',
     'En muchos casos sí: con un poder apostillado desde Chile, documentos apostillados y un abogado colaborador en '
@@ -185,8 +311,19 @@ CIUDADES = [
     'Exenta N° 559 de 2026. Antes de viajar conviene revisar si tienes una expulsión o un trámite pendiente. Detalles en '
     '<a href="../columnas/salvoconducto-salir-de-chile/">esta guía</a>.'),
    ('Mi hija o hijo tiene dos madres o dos padres. ¿Puede ser venezolano?',
-    'Sí. La sentencia 1187/2016 abrió ese camino. Lo explicamos en '
+    'Sí. La sentencia 1187/2016 de la Sala Constitucional, que patrocinó José Manuel Simons, reconoció a un niño como '
+    'hijo de sus dos madres. Con ese precedente se pide la inscripción en el Registro Civil venezolano. Lo explicamos en '
     '<a href="../columnas/doble-maternidad-paternidad-venezuela/">esta guía</a>.'),
+   ('¿Hay matrimonio igualitario en Venezuela?',
+    'No. El artículo 44 del Código Civil limita el matrimonio a un hombre y una mujer, y no existe unión civil. El proyecto '
+    'de ley presentado por iniciativa popular en 2014 nunca se discutió, y las demandas ante la Sala Constitucional '
+    '(2015 y 2016) siguen sin sentencia. En Chile, en cambio, el matrimonio igualitario rige desde 2022 (Ley 21.400).'),
+   ('¿Una persona trans puede cambiar su sexo en la cédula venezolana?',
+    'No. Venezuela no tiene una ley ni un procedimiento de reconocimiento de la identidad de género. La acción presentada '
+    'en 2017 por Divas de Venezuela y Venezuela Igualitaria ante la Sala Constitucional sigue en etapa de sentencia.'),
+   ('¿Es delito la homosexualidad en Venezuela?',
+    'No. La última norma que la castigaba, el artículo 565 del Código Orgánico de Justicia Militar, aplicable a militares, '
+    'fue anulada por la Sala Constitucional en marzo de 2023.'),
    ('¿Atienden a venezolanos en todo Chile?',
     'Sí. En persona en Punta Arenas y en Santiago, con hora, y por videollamada en todo Chile.'),
   ],
@@ -201,7 +338,13 @@ def ld(c):
     graph = [
         {'@type': 'WebPage', '@id': url + '#pagina', 'url': url, 'name': strip(c['title']),
          'description': c['desc'], 'inLanguage': 'es-CL', 'dateModified': HOY,
-         'about': {'@id': f'{SITE}/#firma'}},
+         'about': {'@id': f'{SITE}/#firma'},
+         'author': {'@id': f'{SITE}/#fundador'},
+         'isBasedOn': {'@type': 'Report', 'name': 'Expediente Migratorio 2026', 'url': f'{SITE}/expediente/',
+                       'author': {'@id': f'{SITE}/#fundador'}}},
+        {'@type': 'Person', '@id': f'{SITE}/#fundador', 'name': 'José Manuel Simons Domínguez',
+         'jobTitle': 'Fundador de Anteros Legal', 'url': f'{SITE}/la-firma/',
+         'sameAs': ['https://www.linkedin.com/in/josemanuelsimons/']},
         {'@type': ['LegalService', 'ProfessionalService'], '@id': f'{SITE}/#firma', 'name': 'Anteros Legal',
          'url': f'{SITE}/', 'telephone': '+56948920125', 'image': f'{SITE}/images/logo.jpg',
          'areaServed': c['area'],
@@ -263,6 +406,28 @@ CSS = """
   .cta-section .btn-line{color:var(--marfil);}
   footer{background:#060606;color:#777;padding:2rem 7%;font-size:0.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
   footer a{color:#999;text-decoration:none;}
+  .byline{margin-top:1.6rem;font-size:0.82rem;color:var(--gris);}
+  .byline a{color:var(--negro);text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:3px;}
+  .dek{max-width:720px;color:var(--gris);margin:-1.2rem 0 2rem;}
+  .datos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2rem 3rem;}
+  .dato{border-top:2px solid var(--dorado);padding-top:0.9rem;}
+  .dato b{display:block;font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:500;line-height:1.05;margin-bottom:0.4rem;}
+  .dato p{font-size:0.92rem;color:var(--negro);}
+  .dato small{display:block;margin-top:0.5rem;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gris);}
+  .pie{margin-top:2rem;font-size:0.85rem;color:var(--gris);max-width:760px;}
+  .pie a,.sec a{color:var(--negro);text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:3px;}
+  .sec{max-width:980px;}
+  .sec p{margin-bottom:1rem;}
+  .sec .lead{font-size:1.08rem;max-width:820px;}
+  .tabla{overflow-x:auto;margin:1.8rem 0;}
+  .tabla table{width:100%;border-collapse:collapse;font-size:0.9rem;min-width:640px;}
+  .tabla th{text-align:left;font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gris);font-weight:500;padding:0.6rem 0.8rem;border-bottom:1px solid var(--negro);}
+  .tabla td{vertical-align:top;padding:0.8rem;border-bottom:1px solid var(--gris-claro);}
+  .tabla td:first-child{font-weight:500;width:26%;}
+  .st{display:inline-block;font-size:0.72rem;letter-spacing:0.06em;padding:0.2rem 0.5rem;border-radius:2px;white-space:nowrap;}
+  .st.si{background:#e7efe3;color:#2f5a22;}
+  .st.no{background:#f3e3df;color:#7a2a1d;}
+  .fuentes{font-size:0.8rem;color:var(--gris);}
   @media(max-width:900px){.nav-links{display:none;}section{padding:3.5rem 5%;}header.hero{padding:7.5rem 5% 3rem;}}
 """
 
@@ -275,6 +440,18 @@ def page(c):
         bloques += (f'<section{" class=\"alt\"" if i % 2 else ""}>\n  <p class="label">Servicios</p>\n'
                     f'  <h2>{e(tit)}</h2>\n  <div class="grid">{cards}</div>\n'
                     + (f'  <p class="nota">{FIRMA_NOTA}</p>\n' if i == len(c['bloques']) - 1 else '') + '</section>\n')
+    datos = ''
+    if c.get('datos'):
+        dd = c['datos']
+        cards = ''.join(f'<div class="dato"><b>{e(n)}</b><p>{e(t)}</p><small>{e(f)}</small></div>'
+                        for n, t, f in dd['cards'])
+        datos = (f'<section class="alt" id="datos">\n  <p class="label">{e(dd["label"])}</p>\n'
+                 f'  <h2>{e(dd["h2"])}</h2>\n  <p class="dek">{e(dd["dek"])}</p>\n'
+                 f'  <div class="datos">{cards}</div>\n  <p class="pie">{dd["pie"]}</p>\n</section>\n')
+    secciones = ''
+    for sc in c.get('secciones', []):
+        secciones += (f'<section id="{sc["id"]}">\n  <p class="label">{e(sc["label"])}</p>\n'
+                      f'  <h2>{e(sc["h2"])}</h2>\n  <div class="sec">{sc["html"]}</div>\n</section>\n')
     extra = ''
     if c['extra']:
         extra = (f'<section class="extra">\n  <p class="label">{e(c["extra"][0])}</p>\n'
@@ -323,8 +500,9 @@ def page(c):
   <h1>{c['h1']}</h1>
   <p class="intro">{e(c['intro'])}</p>
   <div class="ctas"><a class="btn btn-dark" href="{WA}" target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-line" href="{CAL}" target="_blank" rel="noopener">Agendar consulta</a></div>
+  <p class="byline">Actualizado el {HOY_TXT} · Por <a href="../la-firma/">José Manuel Simons Domínguez</a>, {e(c.get('autor_rol', 'fundador de Anteros Legal y autor del Expediente Migratorio 2026'))}</p>
 </header>
-{bloques}{extra}<section class="alt">
+{bloques}{secciones}{datos}{extra}<section>
   <p class="label">Preguntas frecuentes</p>
   <h2>Lo que más nos preguntan en {e(c['ciudad'])}</h2>
   <div class="faq">{faq}</div>
