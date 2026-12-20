@@ -27,10 +27,31 @@
    "name": "Asesoría migratoria, laboral y para empresas en Punta Arenas · Anteros Legal",
    "description": "Anteros Legal tiene su sede en Punta Arenas: residencias, nacionalización, trámites detenidos en el SERMIG, defensa ante expulsión, asesoría laboral, constitución de empresas y fondos SERCOTEC en Magallanes.",
    "inLanguage": "es-CL",
-   "dateModified": "2026-12-18",
+   "dateModified": "2026-12-20",
    "about": {
     "@id": "https://anteroslegal.cl/#firma"
+   },
+   "author": {
+    "@id": "https://anteroslegal.cl/#fundador"
+   },
+   "isBasedOn": {
+    "@type": "Report",
+    "name": "Expediente Migratorio 2026",
+    "url": "https://anteroslegal.cl/expediente/",
+    "author": {
+     "@id": "https://anteroslegal.cl/#fundador"
+    }
    }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://anteroslegal.cl/#fundador",
+   "name": "José Manuel Simons Domínguez",
+   "jobTitle": "Fundador de Anteros Legal",
+   "url": "https://anteroslegal.cl/la-firma/",
+   "sameAs": [
+    "https://www.linkedin.com/in/josemanuelsimons/"
+   ]
   },
   {
    "@type": [
@@ -305,6 +326,22 @@
       "@type": "Answer",
       "text": "Por el Diagnóstico Express: una sesión de 30 a 45 minutos y un informe escrito en 48 horas hábiles con lo que hay que ordenar."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuántas expulsiones se cumplen en Magallanes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pocas. Entre 2022 y junio de 2026 se decretaron 295 expulsiones administrativas en la región, y entre 2022 y noviembre de 2026 se cumplieron 51, según el SERMIG y la PDI. Que no se cumplan no anula el decreto: si tienes uno, sigue vigente y conviene revisarlo. Los datos están en el Expediente Migratorio 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mi cédula venció y mi residencia está en trámite. ¿La Municipalidad de Punta Arenas me da beneficios?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Según su respuesta al Expediente Migratorio 2026, la Municipalidad de Punta Arenas exige cédula vigente para sus beneficios sociales y no acepta el comprobante de residencia en trámite. Aun así, la cédula mantiene su vigencia mientras tengas el certificado de residencia en trámite vigente (artículo 43 de la Ley 21.325): te ayudamos a acreditarlo."
+     }
     }
    ]
   },
@@ -376,6 +413,28 @@
   .cta-section .btn-line{color:var(--marfil);}
   footer{background:#060606;color:#777;padding:2rem 7%;font-size:0.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
   footer a{color:#999;text-decoration:none;}
+  .byline{margin-top:1.6rem;font-size:0.82rem;color:var(--gris);}
+  .byline a{color:var(--negro);text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:3px;}
+  .dek{max-width:720px;color:var(--gris);margin:-1.2rem 0 2rem;}
+  .datos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2rem 3rem;}
+  .dato{border-top:2px solid var(--dorado);padding-top:0.9rem;}
+  .dato b{display:block;font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:500;line-height:1.05;margin-bottom:0.4rem;}
+  .dato p{font-size:0.92rem;color:var(--negro);}
+  .dato small{display:block;margin-top:0.5rem;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gris);}
+  .pie{margin-top:2rem;font-size:0.85rem;color:var(--gris);max-width:760px;}
+  .pie a,.sec a{color:var(--negro);text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:3px;}
+  .sec{max-width:980px;}
+  .sec p{margin-bottom:1rem;}
+  .sec .lead{font-size:1.08rem;max-width:820px;}
+  .tabla{overflow-x:auto;margin:1.8rem 0;}
+  .tabla table{width:100%;border-collapse:collapse;font-size:0.9rem;min-width:640px;}
+  .tabla th{text-align:left;font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gris);font-weight:500;padding:0.6rem 0.8rem;border-bottom:1px solid var(--negro);}
+  .tabla td{vertical-align:top;padding:0.8rem;border-bottom:1px solid var(--gris-claro);}
+  .tabla td:first-child{font-weight:500;width:26%;}
+  .st{display:inline-block;font-size:0.72rem;letter-spacing:0.06em;padding:0.2rem 0.5rem;border-radius:2px;white-space:nowrap;}
+  .st.si{background:#e7efe3;color:#2f5a22;}
+  .st.no{background:#f3e3df;color:#7a2a1d;}
+  .fuentes{font-size:0.8rem;color:var(--gris);}
   @media(max-width:900px){.nav-links{display:none;}section{padding:3.5rem 5%;}header.hero{padding:7.5rem 5% 3rem;}}
 </style>
 </head>
@@ -395,6 +454,7 @@
   <h1>Asesoría migratoria y para empresas <em>en Punta Arenas</em></h1>
   <p class="intro">Anteros Legal tiene su sede en Punta Arenas. Atendemos en persona, con hora, a migrantes, familias, emprendedores y empresas de Magallanes, y por videollamada al resto de la región: Puerto Natales, Porvenir y Puerto Williams.</p>
   <div class="ctas"><a class="btn btn-dark" href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-line" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Agendar consulta</a></div>
+  <p class="byline">Actualizado el 20 de diciembre de 2026 · Por <a href="../la-firma/">José Manuel Simons Domínguez</a>, fundador de Anteros Legal y autor del Expediente Migratorio 2026</p>
 </header>
 <section>
   <p class="label">Servicios</p>
@@ -412,14 +472,17 @@
   <div class="grid"><div class="item"><h3>Despido injustificado</h3><p>Tienes 60 días hábiles desde el despido para reclamar. Revisamos la carta y lo que te deben.</p></div><div class="item"><h3>¿Te hicieron firmar la renuncia?</h3><p>Sin ratificación ante ministro de fe no vale como renuncia. Vemos si corresponde reclamar.</p></div><div class="item"><h3>Finiquito y cotizaciones impagas</h3><p>Reclamo ante la Inspección del Trabajo y cobro de AFP, salud y seguro de cesantía.</p></div><div class="item"><h3>Acoso laboral y Ley Karin</h3><p>Denuncia con resguardo de tu situación migratoria.</p></div><div class="item"><h3>Demanda laboral</h3><p>Si llega a juicio, la patrocina un abogado laboral habilitado en Chile de nuestra red.</p></div></div>
   <p class="nota">Lo que requiere firma de abogado habilitado en Chile lo patrocina un abogado de nuestra red de colaboradores.</p>
 </section>
-<section class="extra">
-  <p class="label">Datos de Magallanes</p>
-  <p style="max-width:760px;font-size:1.05rem">En el <a href="../expediente/#magallanes">Expediente Migratorio 2026</a> publicamos la serie de residencias, nacionalizaciones y expulsiones de la región, obtenida por Ley de Transparencia.</p>
+<section class="alt" id="datos">
+  <p class="label">Datos de Magallanes · Expediente Migratorio 2026</p>
+  <h2>Lo que muestran los datos oficiales de Magallanes</h2>
+  <p class="dek">Cifras que obtuvimos por Ley de Transparencia y con bases públicas del INE y del Poder Judicial. Sirven para saber qué esperar de tu trámite en la región.</p>
+  <div class="datos"><div class="dato"><b>+132%</b><p>creció la población nacida en el extranjero en Punta Arenas entre los censos 2017 y 2024. Hoy son 7.991 personas: el 72,7% de los inmigrantes de la región.</p><small>INE, Censo 2017–2024</small></div><div class="dato"><b>51 de 295</b><p>expulsiones administrativas cumplidas en Magallanes entre 2022 y noviembre de 2026, frente a 295 decretadas entre 2022 y junio de 2026.</p><small>SERMIG y PDI</small></div><div class="dato"><b>18,2%</b><p>de las residencias definitivas resueltas en Magallanes en 2026 fueron rechazadas: cuarta alza seguida desde 2,4%.</p><small>SERMIG</small></div><div class="dato"><b>28 → 4</b><p>cartas de nacionalización otorgadas en Magallanes: 28 en 2021 y 4 en 2025.</p><small>SERMIG</small></div><div class="dato"><b>0 de 158</b><p>recursos de protección migratorios acogidos por la Corte de Apelaciones de Punta Arenas desde 2024, en 158 fallos de fondo.</p><small>Poder Judicial en Números, cálculo propio</small></div><div class="dato"><b>20%</b><p>de las actuaciones de la Dirección del Trabajo con trabajadores extranjeros en Magallanes son por licencias médicas que el empleador no recibió. En el país, 9%.</p><small>Dirección del Trabajo, 2025</small></div></div>
+  <p class="pie">Fuente: <a href="../expediente/#magallanes">Expediente Migratorio 2026</a>, con respuestas oficiales de organismos del Estado. Ahí están las series completas y los documentos de cada cifra.</p>
 </section>
-<section class="alt">
+<section>
   <p class="label">Preguntas frecuentes</p>
   <h2>Lo que más nos preguntan en Punta Arenas</h2>
-  <div class="faq"><h3>¿Dónde atienden en Punta Arenas?</h3><p>En persona y con hora. El lugar se confirma al agendar por WhatsApp (+56 9 4892 0125) o por Calendly.</p><h3>¿Atienden a personas de Puerto Natales, Porvenir o Puerto Williams?</h3><p>Sí. Atendemos por videollamada y WhatsApp a toda la Región de Magallanes, y en persona cuando viajas a Punta Arenas.</p><h3>Mi trámite en el SERMIG lleva más de seis meses. ¿Qué hago?</h3><p>La ley fija seis meses para resolver. Desde noviembre de 2026 la Corte Suprema ya no acoge recursos de protección por la sola demora, así que el primer paso es la denuncia ante la autoridad del artículo 64 de la Ley 19.880. Lo explicamos en <a href="../columnas/tramite-sermig-mas-de-seis-meses/">esta guía</a>.</p><h3>¿Ayudan a postular a los fondos de SERCOTEC en Magallanes?</h3><p>Sí. Revisamos si cumples los requisitos de cada concurso, ordenamos los documentos y te acompañamos en la postulación.</p><h3>¿Ofrecen asesoría laboral o abogado laboral en Punta Arenas?</h3><p>Sí. Revisamos despidos, renuncias, finiquitos y cotizaciones impagas, y te acompañamos ante la Inspección del Trabajo. Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red. Detalle en <a href="../servicios/#laboral">servicios laborales</a>.</p><h3>Mi visa venció. ¿Puedo reclamar contra mi empleador?</h3><p>Sí. Tus derechos laborales no dependen de tu situación migratoria: el sueldo, las cotizaciones y la indemnización se deben igual. Conviene ordenar la visa al mismo tiempo, y te ayudamos con ambas cosas.</p><h3>¿Cómo sé si tengo una orden de expulsión?</h3><p>Revisamos tu situación migratoria y te decimos si hay un procedimiento o una orden en tu contra, y qué plazos corren. Si ya te notificaron, escríbenos el mismo día por WhatsApp.</p><h3>Mi empresa quiere contratar a una persona extranjera. ¿Por dónde parto?</h3><p>Por el Diagnóstico Express: una sesión de 30 a 45 minutos y un informe escrito en 48 horas hábiles con lo que hay que ordenar.</p></div>
+  <div class="faq"><h3>¿Dónde atienden en Punta Arenas?</h3><p>En persona y con hora. El lugar se confirma al agendar por WhatsApp (+56 9 4892 0125) o por Calendly.</p><h3>¿Atienden a personas de Puerto Natales, Porvenir o Puerto Williams?</h3><p>Sí. Atendemos por videollamada y WhatsApp a toda la Región de Magallanes, y en persona cuando viajas a Punta Arenas.</p><h3>Mi trámite en el SERMIG lleva más de seis meses. ¿Qué hago?</h3><p>La ley fija seis meses para resolver. Desde noviembre de 2026 la Corte Suprema ya no acoge recursos de protección por la sola demora, así que el primer paso es la denuncia ante la autoridad del artículo 64 de la Ley 19.880. Lo explicamos en <a href="../columnas/tramite-sermig-mas-de-seis-meses/">esta guía</a>.</p><h3>¿Ayudan a postular a los fondos de SERCOTEC en Magallanes?</h3><p>Sí. Revisamos si cumples los requisitos de cada concurso, ordenamos los documentos y te acompañamos en la postulación.</p><h3>¿Ofrecen asesoría laboral o abogado laboral en Punta Arenas?</h3><p>Sí. Revisamos despidos, renuncias, finiquitos y cotizaciones impagas, y te acompañamos ante la Inspección del Trabajo. Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red. Detalle en <a href="../servicios/#laboral">servicios laborales</a>.</p><h3>Mi visa venció. ¿Puedo reclamar contra mi empleador?</h3><p>Sí. Tus derechos laborales no dependen de tu situación migratoria: el sueldo, las cotizaciones y la indemnización se deben igual. Conviene ordenar la visa al mismo tiempo, y te ayudamos con ambas cosas.</p><h3>¿Cómo sé si tengo una orden de expulsión?</h3><p>Revisamos tu situación migratoria y te decimos si hay un procedimiento o una orden en tu contra, y qué plazos corren. Si ya te notificaron, escríbenos el mismo día por WhatsApp.</p><h3>Mi empresa quiere contratar a una persona extranjera. ¿Por dónde parto?</h3><p>Por el Diagnóstico Express: una sesión de 30 a 45 minutos y un informe escrito en 48 horas hábiles con lo que hay que ordenar.</p><h3>¿Cuántas expulsiones se cumplen en Magallanes?</h3><p>Pocas. Entre 2022 y junio de 2026 se decretaron 295 expulsiones administrativas en la región, y entre 2022 y noviembre de 2026 se cumplieron 51, según el SERMIG y la PDI. Que no se cumplan no anula el decreto: si tienes uno, sigue vigente y conviene revisarlo. Los datos están en el <a href="../expediente/#magallanes">Expediente Migratorio 2026</a>.</p><h3>Mi cédula venció y mi residencia está en trámite. ¿La Municipalidad de Punta Arenas me da beneficios?</h3><p>Según su respuesta al Expediente Migratorio 2026, la Municipalidad de Punta Arenas exige cédula vigente para sus beneficios sociales y no acepta el comprobante de residencia en trámite. Aun así, la cédula mantiene su vigencia mientras tengas el certificado de residencia en trámite vigente (artículo 43 de la Ley 21.325): te ayudamos a acreditarlo.</p></div>
 </section>
 <section class="cta-section">
   <h2>Cuéntanos tu caso</h2>

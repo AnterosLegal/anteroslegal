@@ -27,10 +27,31 @@
    "name": "Asesoría migratoria y laboral en Santiago · Anteros Legal",
    "description": "Residencia temporal y definitiva, nacionalización, cédula vencida, trámites detenidos en el SERMIG y defensa ante expulsión y asesoría laboral en Santiago y la Región Metropolitana. Atención presencial con hora y por videollamada.",
    "inLanguage": "es-CL",
-   "dateModified": "2026-12-18",
+   "dateModified": "2026-12-20",
    "about": {
     "@id": "https://anteroslegal.cl/#firma"
+   },
+   "author": {
+    "@id": "https://anteroslegal.cl/#fundador"
+   },
+   "isBasedOn": {
+    "@type": "Report",
+    "name": "Expediente Migratorio 2026",
+    "url": "https://anteroslegal.cl/expediente/",
+    "author": {
+     "@id": "https://anteroslegal.cl/#fundador"
+    }
    }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://anteroslegal.cl/#fundador",
+   "name": "José Manuel Simons Domínguez",
+   "jobTitle": "Fundador de Anteros Legal",
+   "url": "https://anteroslegal.cl/la-firma/",
+   "sameAs": [
+    "https://www.linkedin.com/in/josemanuelsimons/"
+   ]
   },
   {
    "@type": [
@@ -293,6 +314,22 @@
       "@type": "Answer",
       "text": "Escríbenos de inmediato por WhatsApp: los plazos para reclamar corren desde la notificación."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuántas personas migrantes viven en Santiago y la Región Metropolitana?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Según el Censo 2024, 964.835 personas nacidas en el extranjero viven en la Región Metropolitana, el 60% del total del país. En la comuna de Santiago son 176.956. Más datos por comuna en el Expediente Migratorio 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mi cédula venció. ¿Los municipios de Santiago me atienden igual?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del municipio. San Miguel informó que acepta el certificado de residencia en trámite cuando la cédula venció; Estación Central informó que solo orienta y no entrega beneficios. La cédula mantiene su vigencia mientras tengas el certificado de residencia en trámite vigente (artículo 43 de la Ley 21.325)."
+     }
     }
    ]
   },
@@ -364,6 +401,28 @@
   .cta-section .btn-line{color:var(--marfil);}
   footer{background:#060606;color:#777;padding:2rem 7%;font-size:0.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
   footer a{color:#999;text-decoration:none;}
+  .byline{margin-top:1.6rem;font-size:0.82rem;color:var(--gris);}
+  .byline a{color:var(--negro);text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:3px;}
+  .dek{max-width:720px;color:var(--gris);margin:-1.2rem 0 2rem;}
+  .datos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2rem 3rem;}
+  .dato{border-top:2px solid var(--dorado);padding-top:0.9rem;}
+  .dato b{display:block;font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:500;line-height:1.05;margin-bottom:0.4rem;}
+  .dato p{font-size:0.92rem;color:var(--negro);}
+  .dato small{display:block;margin-top:0.5rem;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gris);}
+  .pie{margin-top:2rem;font-size:0.85rem;color:var(--gris);max-width:760px;}
+  .pie a,.sec a{color:var(--negro);text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:3px;}
+  .sec{max-width:980px;}
+  .sec p{margin-bottom:1rem;}
+  .sec .lead{font-size:1.08rem;max-width:820px;}
+  .tabla{overflow-x:auto;margin:1.8rem 0;}
+  .tabla table{width:100%;border-collapse:collapse;font-size:0.9rem;min-width:640px;}
+  .tabla th{text-align:left;font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gris);font-weight:500;padding:0.6rem 0.8rem;border-bottom:1px solid var(--negro);}
+  .tabla td{vertical-align:top;padding:0.8rem;border-bottom:1px solid var(--gris-claro);}
+  .tabla td:first-child{font-weight:500;width:26%;}
+  .st{display:inline-block;font-size:0.72rem;letter-spacing:0.06em;padding:0.2rem 0.5rem;border-radius:2px;white-space:nowrap;}
+  .st.si{background:#e7efe3;color:#2f5a22;}
+  .st.no{background:#f3e3df;color:#7a2a1d;}
+  .fuentes{font-size:0.8rem;color:var(--gris);}
   @media(max-width:900px){.nav-links{display:none;}section{padding:3.5rem 5%;}header.hero{padding:7.5rem 5% 3rem;}}
 </style>
 </head>
@@ -383,6 +442,7 @@
   <h1>Asesoría migratoria <em>en Santiago</em></h1>
   <p class="intro">Atendemos a personas migrantes, familias y empresas de Santiago y la Región Metropolitana en persona, con hora, y por videollamada. La mayoría de las personas que acompañamos vive en Santiago.</p>
   <div class="ctas"><a class="btn btn-dark" href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-line" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Agendar consulta</a></div>
+  <p class="byline">Actualizado el 20 de diciembre de 2026 · Por <a href="../la-firma/">José Manuel Simons Domínguez</a>, fundador de Anteros Legal y autor del Expediente Migratorio 2026</p>
 </header>
 <section>
   <p class="label">Servicios</p>
@@ -400,10 +460,17 @@
   <div class="grid"><div class="item"><h3>Visa sujeta a contrato</h3><p>Contratos y visas para tu equipo extranjero.</p></div><div class="item"><h3>Compliance migratorio</h3><p>Diagnóstico Express de tu dotación extranjera, con informe en 48 horas hábiles.</p></div><div class="item"><h3>Constitución de empresas</h3><p>Tu SpA o EIRL bien constituida desde el primer día.</p></div></div>
   <p class="nota">Lo que requiere firma de abogado habilitado en Chile lo patrocina un abogado de nuestra red de colaboradores.</p>
 </section>
-<section class="alt">
+<section class="alt" id="datos">
+  <p class="label">Datos de la Región Metropolitana · Expediente Migratorio 2026</p>
+  <h2>Lo que muestran los datos oficiales de Santiago</h2>
+  <p class="dek">Cifras que obtuvimos por Ley de Transparencia y con bases públicas del INE. Sirven para saber qué esperar de tu trámite en la región.</p>
+  <div class="datos"><div class="dato"><b>964.835</b><p>personas nacidas en el extranjero viven en la Región Metropolitana: el 60% de la población inmigrante del país, y casi el doble que en 2017 (+98%).</p><small>INE, Censo 2024</small></div><div class="dato"><b>+57%</b><p>creció la población inmigrante de la comuna de Santiago entre 2017 y 2024, hasta 176.956 personas. San Miguel creció 401% y Lampa, 359%.</p><small>INE, Censo 2017–2024</small></div><div class="dato"><b>58%</b><p>de las expulsiones cumplidas en Chile entre enero y noviembre de 2026 fueron en la Región Metropolitana: 1.365 de 2.343. En todo 2025 fueron 623.</p><small>PDI</small></div><div class="dato"><b>66%</b><p>de las personas que atendió la Municipalidad de Santiago en 2024 estaba en situación migratoria irregular. El 75% eran mujeres.</p><small>Municipalidad de Santiago</small></div><div class="dato"><b>2.253</b><p>atenciones del Programa Migrantes de San Miguel en 2025 (724 en 2022), a cargo de una sola persona. Ese municipio acepta el certificado de residencia en trámite cuando la cédula venció.</p><small>Municipalidad de San Miguel</small></div><div class="dato"><b>263.158</b><p>solicitudes de residencia pendientes en todo Chile al cierre de 2025. El 26,7% de las definitivas en trámite son de menores de edad.</p><small>SERMIG, Reporte 5</small></div></div>
+  <p class="pie">Fuente: <a href="../expediente/#regiones">Expediente Migratorio 2026</a>, con respuestas oficiales de organismos del Estado. Ahí está la ficha de la Región Metropolitana y la de cada comuna consultada.</p>
+</section>
+<section>
   <p class="label">Preguntas frecuentes</p>
   <h2>Lo que más nos preguntan en Santiago</h2>
-  <div class="faq"><h3>¿Atienden en persona en Santiago?</h3><p>Sí, con hora. El día, la hora y el lugar se confirman al agendar por WhatsApp (+56 9 4892 0125) o por Calendly.</p><h3>¿Puedo hacer todo el trámite sin ir a una oficina?</h3><p>Sí. La mayoría de los trámites ante el SERMIG se hace en línea, y te acompañamos por videollamada y WhatsApp en cada paso.</p><h3>Mi cédula venció y mi residencia está en trámite. ¿Sigue vigente?</h3><p>Según el artículo 43 de la Ley 21.325, la cédula mantiene su vigencia mientras tengas el certificado de residencia en trámite vigente. Lo explicamos en <a href="../columnas/cedula-vencida-residencia-en-tramite/">esta guía</a>.</p><h3>¿Cuándo puedo pedir la nacionalización chilena?</h3><p>Por regla general, cinco años después del estampado de la residencia temporal que originó tu definitiva, o dos años por vínculos con chilenos (artículo 85 de la Ley 21.325). Detalles en <a href="../columnas/nacionalizacion-chile-requisitos/">esta guía</a>.</p><h3>¿Ofrecen asesoría laboral o abogado laboral en Santiago?</h3><p>Sí. Revisamos despidos, renuncias, finiquitos y cotizaciones impagas, y te acompañamos ante la Inspección del Trabajo. Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red. Detalle en <a href="../servicios/#laboral">servicios laborales</a>.</p><h3>Mi visa venció. ¿Puedo reclamar contra mi empleador?</h3><p>Sí. Tus derechos laborales no dependen de tu situación migratoria: el sueldo, las cotizaciones y la indemnización se deben igual. Conviene ordenar la visa al mismo tiempo, y te ayudamos con ambas cosas.</p><h3>¿Cómo sé si tengo una orden de expulsión?</h3><p>Revisamos tu situación migratoria y te decimos si hay un procedimiento o una orden en tu contra, y qué plazos corren. Si ya te notificaron, escríbenos el mismo día por WhatsApp.</p><h3>Recibí una orden de expulsión. ¿Qué hago?</h3><p>Escríbenos de inmediato por WhatsApp: los plazos para reclamar corren desde la notificación.</p></div>
+  <div class="faq"><h3>¿Atienden en persona en Santiago?</h3><p>Sí, con hora. El día, la hora y el lugar se confirman al agendar por WhatsApp (+56 9 4892 0125) o por Calendly.</p><h3>¿Puedo hacer todo el trámite sin ir a una oficina?</h3><p>Sí. La mayoría de los trámites ante el SERMIG se hace en línea, y te acompañamos por videollamada y WhatsApp en cada paso.</p><h3>Mi cédula venció y mi residencia está en trámite. ¿Sigue vigente?</h3><p>Según el artículo 43 de la Ley 21.325, la cédula mantiene su vigencia mientras tengas el certificado de residencia en trámite vigente. Lo explicamos en <a href="../columnas/cedula-vencida-residencia-en-tramite/">esta guía</a>.</p><h3>¿Cuándo puedo pedir la nacionalización chilena?</h3><p>Por regla general, cinco años después del estampado de la residencia temporal que originó tu definitiva, o dos años por vínculos con chilenos (artículo 85 de la Ley 21.325). Detalles en <a href="../columnas/nacionalizacion-chile-requisitos/">esta guía</a>.</p><h3>¿Ofrecen asesoría laboral o abogado laboral en Santiago?</h3><p>Sí. Revisamos despidos, renuncias, finiquitos y cotizaciones impagas, y te acompañamos ante la Inspección del Trabajo. Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red. Detalle en <a href="../servicios/#laboral">servicios laborales</a>.</p><h3>Mi visa venció. ¿Puedo reclamar contra mi empleador?</h3><p>Sí. Tus derechos laborales no dependen de tu situación migratoria: el sueldo, las cotizaciones y la indemnización se deben igual. Conviene ordenar la visa al mismo tiempo, y te ayudamos con ambas cosas.</p><h3>¿Cómo sé si tengo una orden de expulsión?</h3><p>Revisamos tu situación migratoria y te decimos si hay un procedimiento o una orden en tu contra, y qué plazos corren. Si ya te notificaron, escríbenos el mismo día por WhatsApp.</p><h3>Recibí una orden de expulsión. ¿Qué hago?</h3><p>Escríbenos de inmediato por WhatsApp: los plazos para reclamar corren desde la notificación.</p><h3>¿Cuántas personas migrantes viven en Santiago y la Región Metropolitana?</h3><p>Según el Censo 2024, 964.835 personas nacidas en el extranjero viven en la Región Metropolitana, el 60% del total del país. En la comuna de Santiago son 176.956. Más datos por comuna en el <a href="../expediente/#ciudades">Expediente Migratorio 2026</a>.</p><h3>Mi cédula venció. ¿Los municipios de Santiago me atienden igual?</h3><p>Depende del municipio. San Miguel informó que acepta el certificado de residencia en trámite cuando la cédula venció; Estación Central informó que solo orienta y no entrega beneficios. La cédula mantiene su vigencia mientras tengas el certificado de residencia en trámite vigente (artículo 43 de la Ley 21.325).</p></div>
 </section>
 <section class="cta-section">
   <h2>Cuéntanos tu caso</h2>
