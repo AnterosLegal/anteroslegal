@@ -50,7 +50,7 @@ LANGS = {
 
 # Última actualización, si difiere de la publicación.
 MODIFIED = {
-    'consulado-movil-venezuela-chile': '2026-12-09',
+    'consulado-movil-venezuela-chile': '2026-12-20',
 }
 
 
