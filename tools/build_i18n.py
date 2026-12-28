@@ -10,6 +10,7 @@ import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from i18n_content import LANGS, NAMES, SHORT, LOCALE, T
 from servicios_portada import block as sv_block, SCRIPT as SV_SCRIPT
+from resenas_portada import block as rev_block
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
@@ -45,16 +46,7 @@ def page(l):
     stats = '\n'.join(f'      <div>\n        <div class="stat-num">{n}</div>\n        <div class="stat-label">{lab}</div>\n      </div>'
                       for n, lab in t['stats'])
     trust = '\n'.join(f'    <span class="trust-item">{x}</span>' for x in t['trust'])
-    testis = '\n'.join(f'''    <div class="testimonio-card">
-      <div class="testimonio-quote">"</div>
-      <p class="testimonio-text">{q}</p>
-      <div class="testimonio-author">
-        <div>
-          <div class="testimonio-name">{n}</div>
-          <div class="testimonio-role">{r}</div>
-        </div>
-      </div>
-    </div>''' for q, n, r in t['t'])
+    revs = rev_block(l)
     press = '\n'.join(f'    <a href="prensa/">{p}</a>' for p in PRESS)
     about = '\n'.join(f'      <p>{p}</p>' for p in t['about_p'])
     cards = '\n'.join(f'''    <a class="servicio-card sv-card-link" href="{SV_LINKS[i]}">
@@ -149,22 +141,7 @@ def page(l):
 <section id="testimonios">
   <div class="section-label">{t["t_label"]}</div>
   <h2>{t["t_h2"]}</h2>
-  <div class="testimonios-grid">
-{testis}
-    <div class="case-study">
-      <div>
-        <div class="case-label">{t["case_label"]}</div>
-        <h3>{t["case_h3"]}</h3>
-        <p>{t["case_p"]}</p>
-      </div>
-      <div class="case-divider"></div>
-      <div class="case-result">
-        <div class="case-result-num">{t["case_num"]}</div>
-        <div class="case-result-label">{t["case_unit"]}</div>
-      </div>
-    </div>
-  </div>
-  <p class="t-note">{t["t_note"]}</p>
+{revs}
 </section>
 
 <section class="press-band" aria-label="{t["press_label"]}">

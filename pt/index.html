@@ -389,6 +389,39 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
   .testimonio-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--gris-claro); object-fit: cover; }
   .testimonio-name { font-size: 0.85rem; font-weight: 500; color: var(--negro); }
   .testimonio-role { font-size: 0.75rem; color: var(--gris); }
+  .rev { margin-top: 3rem; }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
+  .rev-source { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dorado); text-decoration: none; border-bottom: 1px solid rgba(184,150,62,0.45); padding-bottom: 0.25rem; transition: color 0.2s, border-color 0.2s; }
+  .rev-source:hover { color: var(--negro); border-color: var(--negro); }
+  .rev-nav { display: flex; gap: 0.6rem; }
+  .rev-nav button { width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--gris-claro); background: var(--blanco); color: var(--negro); font-size: 1rem; cursor: pointer; transition: background 0.25s, color 0.25s, border-color 0.25s, opacity 0.25s; }
+  .rev-nav button:hover:not(:disabled) { background: var(--negro); color: var(--blanco); border-color: var(--negro); }
+  .rev-nav button:disabled { opacity: 0.3; cursor: default; }
+  .rev-nav button:focus-visible, .rev-track:focus-visible, .rev-dots button:focus-visible { outline: 2px solid var(--dorado); outline-offset: 3px; }
+  .rev-track { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(300px, calc((100% - 3rem) / 3)); gap: 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding: 0.5rem 0.25rem 1.5rem; overscroll-behavior-x: contain; }
+  .rev-track::-webkit-scrollbar { display: none; }
+  .rev-card { scroll-snap-align: start; background: var(--blanco); border: 1px solid var(--gris-claro); padding: 2.25rem; display: flex; flex-direction: column; justify-content: space-between; min-height: 300px; transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease; }
+  .rev-card:hover { transform: translateY(-4px); box-shadow: 0 22px 44px -26px rgba(0,0,0,0.28); border-color: rgba(184,150,62,0.5); }
+  .rev-stars { color: var(--dorado); letter-spacing: 0.22em; font-size: 0.9rem; margin-bottom: 1.25rem; }
+  .rev-text { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-style: italic; line-height: 1.55; color: var(--negro); margin-bottom: 1.75rem; }
+  .rev-card .rev-text { flex: 1; }
+  .rev-clamp:not(.rev-open) { display: -webkit-box; -webkit-line-clamp: 7; -webkit-box-orient: vertical; overflow: hidden; flex: 0 1 auto; }
+  .rev-more { align-self: flex-start; background: none; border: 0; padding: 0; margin: -1rem 0 1.5rem; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dorado); cursor: pointer; border-bottom: 1px solid rgba(184,150,62,0.45); }
+  .rev-more:hover { color: var(--negro); border-color: var(--negro); }
+  .rev-track { align-items: start; }
+  .rev-note { text-align: center; font-size: 0.72rem; color: var(--gris); margin-top: 0.75rem; }
+  .rev-meta { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; border-top: 1px solid var(--gris-claro); padding-top: 1rem; }
+  .rev-name { font-size: 0.88rem; font-weight: 500; color: var(--negro); }
+  .rev-tag { font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gris); border: 1px solid var(--gris-claro); padding: 0.22rem 0.5rem; }
+  .rev-dots { display: flex; justify-content: center; gap: 0.5rem; margin-top: 1.25rem; }
+  .rev-dots button { width: 8px; height: 8px; border-radius: 4px; border: 0; padding: 0; background: var(--gris-claro); cursor: pointer; transition: width 0.3s ease, background 0.3s ease; }
+  .rev-dots button[aria-current="true"] { width: 26px; background: var(--dorado); }
+  @media (max-width: 900px) {
+    .rev-track { grid-auto-columns: 84%; }
+    .rev-nav { display: none; }
+    .rev-card { min-height: 0; padding: 2rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .rev-track, .rev-card, .rev-dots button { transition: none; scroll-behavior: auto; } }
 
   .case-study {
     grid-column: 1 / -1; background: var(--negro); padding: 2.5rem;
@@ -993,51 +1026,91 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
 <section id="testimonios">
   <div class="section-label">Depoimentos</div>
   <h2>Histórias de quem <em>seguiu em frente</em></h2>
-  <div class="testimonios-grid">
-    <div class="testimonio-card">
-      <div class="testimonio-quote">"</div>
-      <p class="testimonio-text">O que outros advogados complicavam, a Anteros Legal simplificou. Os relatórios de andamento constantes me deram uma tranquilidade que não tem preço.</p>
-      <div class="testimonio-author">
-        <div>
-          <div class="testimonio-name">Carlos Mendoza</div>
-          <div class="testimonio-role">Engenheiro · Venezuela → Chile</div>
-        </div>
-      </div>
-    </div>
-    <div class="testimonio-card">
-      <div class="testimonio-quote">"</div>
-      <p class="testimonio-text">Abrir minha empresa levou poucos dias. Eles entendem perfeitamente as necessidades de um empreendedor estrangeiro no Chile.</p>
-      <div class="testimonio-author">
-        <div>
-          <div class="testimonio-name">Ana María Silva</div>
-          <div class="testimonio-role">Fundadora · Colômbia → Chile</div>
-        </div>
-      </div>
-    </div>
-    <div class="testimonio-card">
-      <div class="testimonio-quote">"</div>
-      <p class="testimonio-text">Tinham decretado minha expulsão e eu não sabia o que fazer. Agiram em poucas horas e conseguimos revertê-la. Não é exagero dizer que mudaram minha vida.</p>
-      <div class="testimonio-author">
-        <div>
-          <div class="testimonio-name">Miguel Ángel R.</div>
-          <div class="testimonio-role">Trabalhador · Peru → Chile</div>
-        </div>
-      </div>
-    </div>
-    <div class="case-study">
-      <div>
-        <div class="case-label">Caso de sucesso</div>
-        <h3>Família Rodríguez — da residência temporária à definitiva</h3>
-        <p>Família venezuelana de quatro pessoas. Processo completo, da residência temporária à definitiva.</p>
-      </div>
-      <div class="case-divider"></div>
-      <div class="case-result">
-        <div class="case-result-num">8</div>
-        <div class="case-result-label">Meses até a residência definitiva</div>
-      </div>
+<div class="rev" data-dot="Avaliação" role="region" aria-roledescription="carrusel" aria-label="Avaliações de clientes no Google">
+  <div class="rev-head">
+    <a class="rev-source" href="https://maps.app.goo.gl/CZPvUKYAx7fHDb2T6" target="_blank" rel="noopener">Ver todas as avaliações no Google ↗</a>
+    <div class="rev-nav">
+      <button type="button" class="rev-prev" aria-label="Avaliação anterior">←</button>
+      <button type="button" class="rev-next" aria-label="Próxima avaliação">→</button>
     </div>
   </div>
-  <p class="t-note">Depoimentos de clientes, traduzidos do espanhol.</p>
+  <div class="rev-track" tabindex="0">
+      <article class="rev-card">
+        <div class="rev-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p class="rev-text">“Resolutivo, e tudo foi muito rápido.”</p>
+        <div class="rev-meta"><span class="rev-name">Arnaldo D. Santiago</span><span class="rev-tag">Cliente</span></div>
+      </article>
+      <article class="rev-card">
+        <div class="rev-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p class="rev-text">“Excelente gestão, atenção e ética.”</p>
+        <div class="rev-meta"><span class="rev-name">Yoannys Diab</span><span class="rev-tag">Cliente</span></div>
+      </article>
+      <article class="rev-card">
+        <div class="rev-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p class="rev-text">“Sou muito grato pelos serviços jurídicos do escritório. Apesar das demoras próprias do sistema de imigração, o Jose sempre esteve presente. Recomendado 100%.”</p>
+        <div class="rev-meta"><span class="rev-name">Jesús Silva</span><span class="rev-tag">Caso migratório</span></div>
+      </article>
+      <article class="rev-card">
+        <div class="rev-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p class="rev-text rev-clamp">“Excelente advogado, totalmente recomendado. José Manuel Simons conduziu o meu caso migratório com profissionalismo, compromisso e humanidade excepcionais. Desde o primeiro momento explicou-me cada etapa com muita clareza e transparência, mantendo-me sempre a par dos avanços e respondendo com rapidez e estratégia a cada desafio burocrático. Percebe-se que realmente se preocupa com os seus clientes e busca as melhores soluções jurídicas sem rodeios. Estou muito grata pelo seu apoio constante e dedicação. Recomendado 100%!”</p><button type="button" class="rev-more" data-less="Ver menos">Ler completa</button>
+        <div class="rev-meta"><span class="rev-name">Zaideé Sequera</span><span class="rev-tag">Caso migratório</span></div>
+      </article>
+      <article class="rev-card">
+        <div class="rev-stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p class="rev-text">“A Anteros foi parte principal na confirmação da nossa empresa e fundação. Um apoio fundamental, muito gratos.”</p>
+        <div class="rev-meta"><span class="rev-name">La Ofelia Restobar</span><span class="rev-tag">Empresa cliente</span></div>
+      </article>
+  </div>
+  <div class="rev-dots"></div>
+<p class="rev-note">Avaliações escritas em espanhol no Google; traduzidas.</p>
+</div>
+<script>
+(function () {
+  document.querySelectorAll('.rev').forEach(function (root) {
+    var track = root.querySelector('.rev-track');
+    var cards = Array.prototype.slice.call(track.children);
+    var dots = root.querySelector('.rev-dots');
+    var prev = root.querySelector('.rev-prev');
+    var next = root.querySelector('.rev-next');
+    var label = root.getAttribute('data-dot') || '';
+    function step() {
+      return cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : track.clientWidth;
+    }
+    cards.forEach(function (card, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', label + ' ' + (i + 1) + ' / ' + cards.length);
+      b.addEventListener('click', function () {
+        track.scrollTo({ left: i * step(), behavior: 'smooth' });
+      });
+      dots.appendChild(b);
+    });
+    function update() {
+      var max = track.scrollWidth - track.clientWidth;
+      var idx = Math.min(Math.max(Math.round(track.scrollLeft / step()), 0), cards.length - 1);
+      Array.prototype.forEach.call(dots.children, function (d, j) {
+        d.setAttribute('aria-current', j === idx ? 'true' : 'false');
+      });
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= max - 2;
+    }
+    prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+    next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+  document.querySelectorAll('.rev-more').forEach(function (b) {
+    var more = b.textContent, less = b.getAttribute('data-less');
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () {
+      var open = b.previousElementSibling.classList.toggle('rev-open');
+      b.textContent = open ? less : more;
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
+</script>
 </section>
 
 <section class="press-band" aria-label="Destaque em">
