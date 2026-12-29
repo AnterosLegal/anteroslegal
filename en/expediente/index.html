@@ -21,13 +21,14 @@
 <style>
 /* Layout: informe visual de lectura rápida; el territorio de norte a sur como columna de 16 regiones; citas en formato de oficio (ANT./MAT.); filetes finos como los e-books de Anteros. */
 :root{
-  --paper:#e2ded8; --paper-2:#eae7e2; --paper-3:#d5d0c8;
-  --ink:#23221f; --ink-2:#47453f; --muted:#5f5c56;
-  --rule:#b0aaa1; --rule-soft:#c9c4bc;
-  --accent:#7a5410; --alert:#8a2f24; --alert-bg:#ecdcd5;
+  --paper:#f6f4ef; --paper-2:#ffffff; --paper-3:#ece8df;
+  --ink:#1f1e1b; --ink-2:#46443e; --muted:#6a665e;
+  --rule:#cdc6b6; --rule-soft:#e5e0d5;
+  --accent:#76642f; --brand:#b5ab82; --alert:#9b3526; --alert-bg:#fbeeea;
   --s1:#007c59; --s2:#915c08; --s3:#3a6aa7;
-  --h0:#d5d0c8; --h1:#e6d3aa; --h2:#d4b06a; --h3:#b98a35; --h4:#8f6416; --h5:#5c3f07;
-  --btn:#23221f; --btn-text:#f4f1ec;
+  --h0:#e5e0d5; --h1:#efdfb8; --h2:#d8b773; --h3:#be923e; --h4:#93681a; --h5:#5c3f07;
+  --btn:#1f1e1b; --btn-text:#ffffff;
+  --radius:12px; --shadow:0 1px 2px rgba(31,30,27,.04), 0 10px 24px -18px rgba(31,30,27,.28);
   --display:"Cormorant Garamond", Georgia, "Times New Roman", serif;
   --body:"DM Sans", "Helvetica Neue", Arial, sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -35,10 +36,11 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --paper:#1c1b19; --paper-2:#24231f; --paper-3:#2f2d29;
+    --paper:#1c1b19; --paper-2:#262521; --paper-3:#2f2d29;
     --ink:#ece7df; --ink-2:#cfc8bd; --muted:#a8a196;
     --rule:#4c4841; --rule-soft:#3a3732;
-    --accent:#d2aa5c; --alert:#e8968a; --alert-bg:#3a2622;
+    --accent:#d2bd84; --brand:#b5ab82; --alert:#e8968a; --alert-bg:#3a2622;
+    --shadow:none;
     --s1:#3ca17b; --s2:#b77f39; --s3:#5d8ece;
     --h0:#2f2d29; --h1:#3e3424; --h2:#624d24; --h3:#8d6c2c; --h4:#bb9145; --h5:#e7c47c;
     --btn:#ece7df; --btn-text:#1c1b19;
@@ -46,10 +48,11 @@
   }
 }
 :root[data-theme="dark"]{
-  --paper:#1c1b19; --paper-2:#24231f; --paper-3:#2f2d29;
+  --paper:#1c1b19; --paper-2:#262521; --paper-3:#2f2d29;
   --ink:#ece7df; --ink-2:#cfc8bd; --muted:#a8a196;
   --rule:#4c4841; --rule-soft:#3a3732;
-  --accent:#d2aa5c; --alert:#e8968a; --alert-bg:#3a2622;
+  --accent:#d2bd84; --brand:#b5ab82; --alert:#e8968a; --alert-bg:#3a2622;
+  --shadow:none;
   --s1:#3ca17b; --s2:#b77f39; --s3:#5d8ece;
   --h0:#2f2d29; --h1:#3e3424; --h2:#624d24; --h3:#8d6c2c; --h4:#bb9145; --h5:#e7c47c;
   --btn:#ece7df; --btn-text:#1c1b19;
@@ -152,21 +155,6 @@ section{padding-block:52px 4px}
 .facts{margin:0;padding-left:18px;font-size:14.5px;color:var(--ink-2);display:flex;flex-direction:column;gap:4px}
 .encurso{margin:6px 0 18px;padding-left:20px;display:flex;flex-direction:column;gap:4px;font-size:15px}
 
-.rankbox{margin-top:18px;border-top:1px solid var(--rule);padding-top:12px}
-.rank{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.rank button{font:inherit;font-size:13.5px;border:1px solid var(--rule);background:var(--paper-2);color:var(--ink);padding:5px 10px;border-radius:2px;cursor:pointer;min-height:32px}
-.rank button b{font-family:var(--mono);font-size:11px;color:var(--accent);margin-right:6px}
-.rank button:hover{border-color:var(--ink)}
-.lect{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;display:flex;flex-direction:column;gap:8px}
-.lpos{font-family:var(--display);font-size:1.5rem;line-height:1.1}
-.lwhy{font-size:14.5px;color:var(--ink-2)}
-.ldims{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}
-.ldim{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13.5px;border-bottom:1px solid var(--rule-soft);padding:3px 0}
-.lbar{display:inline-flex;gap:3px}
-.lbar i{width:14px;height:8px;background:var(--rule-soft);display:inline-block}
-.lbar i.on{background:var(--s1)}
-.lbar em{font-family:var(--mono);font-size:10.5px;color:var(--muted);font-style:normal;text-transform:uppercase}
-@media (max-width:640px){.ldims{grid-template-columns:1fr}}
 .pend{background:var(--alert-bg);border-left:4px solid var(--alert);padding:10px 12px}
 .pend .ptitle{color:var(--alert)}
 .pend ul{margin:6px 0 0;padding-left:18px;font-size:14.5px;display:flex;flex-direction:column;gap:3px}
@@ -327,6 +315,91 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
   figure{padding:14px 12px 10px}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+
+/* ── Pulido dic-2026: más aire, tarjetas suaves, capítulos numerados e índice fijo ── */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{line-height:1.6;counter-reset:chap}
+section{padding-block:64px 8px;scroll-margin-top:52px}
+.chap,.chap-x{border-top:1px solid var(--rule-soft);margin-top:28px}
+.chap{counter-increment:chap}
+.chap > .sec-head .eyebrow::before{content:counter(chap,decimal-leading-zero);display:inline-block;min-width:2.4em;text-align:center;margin-right:10px;padding:3px 8px;border-radius:999px;background:var(--ink);color:var(--paper);letter-spacing:.04em}
+.sec-head{gap:10px;margin-bottom:28px}
+.sec-head h2{font-weight:500;text-transform:none;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.1;letter-spacing:-.005em}
+.sec-head .dek{font-size:1.05rem;line-height:1.6}
+.hero h1{font-weight:500}
+.btn{border-radius:8px}
+
+/* Índice del informe: queda fijo arriba y marca la sección que se está leyendo */
+.toc{position:sticky;top:0;z-index:40;display:flex;flex-wrap:nowrap;gap:2px;overflow-x:auto;scrollbar-width:none;margin-top:8px;padding:10px 0;background:var(--paper);border-bottom:1px solid var(--rule-soft);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax)}
+.toc + .chap{border-top:0;margin-top:0}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;font-size:13.5px;line-height:1;padding:8px 11px;border:0;border-radius:999px;text-decoration:none;color:var(--ink-2);white-space:nowrap;transition:background .15s,color .15s}
+.toc a:hover{background:var(--paper-3);color:var(--ink)}
+.toc a[aria-current="true"]{background:var(--ink);color:var(--paper)}
+
+/* Superficies */
+.tile,.ficha,.panel,figure,.oficio,.wait,.optin,.contact,.car-view{border-radius:var(--radius)}
+.tile,.ficha,.panel,figure,.oficio{background:var(--paper-2);border:1px solid var(--rule-soft);box-shadow:var(--shadow)}
+figure.pull{background:none;border:0;border-radius:0;box-shadow:none}
+.tile{padding:20px 20px 18px;gap:10px}
+.tile b,.kpi b,.wait b{font-weight:500}
+.tile .src,.finds .find .src,.wait .src,.side .src{font-size:12px;letter-spacing:.01em}
+.meter{height:6px;border-radius:999px}
+.meter span{border-radius:999px}
+figure{padding:22px 22px 16px}
+.fig-title{font-size:16px}
+
+/* Lo esencial: ocho datos */
+.finds{gap:14px;border-top:0}
+.finds .find{padding:20px 20px 18px;background:var(--paper-2);border:1px solid var(--rule-soft);border-top:3px solid var(--brand);border-radius:var(--radius);box-shadow:var(--shadow);gap:8px}
+.finds .find b{font-weight:500;font-size:2.5rem;color:var(--accent)}
+.finds .find p{font-size:14.5px;line-height:1.5}
+
+/* Explorador regional */
+.rbtn{border-radius:8px}
+.panel{padding:26px 26px 22px;gap:18px}
+.panel h3{text-transform:none;font-weight:500;font-size:clamp(1.8rem,3vw,2.4rem)}
+.panel .lead{font-size:1.02rem;line-height:1.55;color:var(--ink-2);margin-top:-8px;max-width:62ch}
+.pstats{border-top:1px solid var(--rule)}
+.dtgrid div{border-radius:8px}
+.pend{border-radius:10px;border-left-width:3px}
+
+/* Oficios: agrupados y con filtro */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.fbtn{font:inherit;font-size:14px;line-height:1;padding:9px 14px;border-radius:999px;border:1px solid var(--rule);background:var(--paper-2);color:var(--ink-2);cursor:pointer}
+.fbtn::after{content:attr(data-n);font-family:var(--mono);font-size:12px;margin-left:8px;color:var(--muted)}
+.fbtn:hover{border-color:var(--ink-2);color:var(--ink)}
+.fbtn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.fbtn[aria-pressed="true"]::after{color:inherit;opacity:.7}
+.fine{gap:14px}
+.ficha{padding:18px 18px 16px;gap:8px}
+.ficha .hd{font-family:var(--body);font-size:11.5px;font-weight:700;letter-spacing:.06em;line-height:1.45;text-transform:uppercase;color:var(--accent);border-bottom:0;padding-bottom:0}
+.ficha p{font-size:14.5px;line-height:1.55}
+.ficha[hidden]{display:none}
+
+/* Lo que falta */
+.waits{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.wait{padding:18px;border:1px solid color-mix(in srgb,var(--alert) 30%,transparent);box-shadow:var(--shadow)}
+.chips{gap:6px}
+.cchip{border-radius:999px;font-size:13px;padding:5px 12px;border:1px solid var(--rule-soft);background:var(--paper-2);color:var(--ink-2)}
+
+/* Cita, suscripción, servicios y contacto */
+.pull{margin:64px 0 0;padding:6px 0 6px 24px;border:0;border-left:3px solid var(--brand)}
+.optin,.contact{border:1px solid var(--rule);background:var(--paper-2);box-shadow:var(--shadow)}
+.optin h2,.contact h3{text-transform:none;font-weight:500}
+.optin input[type=text],.optin input[type=email]{border-radius:8px}
+.car-view{border-color:var(--rule-soft);box-shadow:var(--shadow)}
+.car-btn{border-radius:8px}
+.method{font-size:14.5px}
+details.more summary{display:inline-block;padding:8px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper-2)}
+
+@media (max-width:600px){
+  section{padding-block:48px 4px;scroll-margin-top:52px}
+  .panel{padding:18px 16px}
+  figure{padding:16px 14px 12px}
+  .toc{margin-top:4px}
+}
 </style>
 
 <!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/expediente/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/expediente/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/expediente/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
@@ -367,51 +440,40 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
   <div class="kpi"><b>183</b><span>days to answer one question</span></div>
 </div>
 
-<nav class="toc" aria-label="Contents">
-  <a href="#chile">Chile in figures</a><a href="#regiones">Your region</a><a href="#ciudades">Cities</a><a href="#pdi">Deportations 2026</a><a href="#magallanes">Magallanes</a><a href="#hallazgos">Findings</a><a href="#pendientes">Still missing</a><a href="#trabajo">Work</a><a href="#antes">Before 2026</a><a href="#letra-chica">Fine print</a><a href="#actualizaciones">Updates</a><a href="#servicios">Services</a><a href="#contacto">Contact</a><a href="#fuentes">Sources</a>
+<nav class="toc" id="toc" aria-label="Contents">
+  <a href="#hallazgos">Findings</a><a href="#chile">Chile in figures</a><a href="#pdi">Deportations</a><a href="#regiones">Your region</a><a href="#ciudades">Cities</a><a href="#magallanes">Magallanes</a><a href="#trabajo">Work</a><a href="#letra-chica">Fine print</a><a href="#antes">Before 2026</a><a href="#pendientes">Still missing</a><a href="#servicios">Services</a><a href="#fuentes">Sources</a>
 </nav>
 
+<!-- HALLAZGOS -->
+<section id="hallazgos" class="chap">
+  <div class="sec-head"><p class="eyebrow">Findings</p><h2>Eight facts that only appear when you ask</h2></div>
+  <div class="finds">
+    <div class="find"><b>16</b><p>deportations carried out in the region for every 100 ordered in Magallanes since 2022.</p><p class="src"><a href="#f-s04">S04</a> <a href="#f-s07">S07</a></p></div>
+    <div class="find"><b>18,2%</b><p>rejection rate for permanent residence in Magallanes (2026), four rises in a row from 2.4%.</p><p class="src"><a href="#f-s03">S03</a></p></div>
+    <div class="find"><b>183</b><p>days, one appeal and two referrals to find out how many deportations are carried out in one region.</p><p class="src"><a href="#f-s02">S02</a> <a href="#f-s07">S07</a></p></div>
+    <div class="find"><b>−74%</b><p>drop in court-ordered expulsions nationwide between 2022 and 2025: from 1,220 to 316. In Iquique, from 481 to 10. In Magallanes, 15 in five and a half years.</p><p class="src"><a href="#f-s52">S52</a></p></div>
+    <div class="find"><b>10 of 12</b><p>Presidential Delegations passed on the question about immigration coordination. None of the twelve provided figures.</p><p class="src"><a href="#f-s16">S16</a>–<a href="#f-s22">S22</a>, <a href="#f-s44">S44</a>–<a href="#f-s46">S46</a>, <a href="#f-s50">S50</a>, <a href="#f-s53">S53</a></p></div>
+    <div class="find"><b>2,6</b><p>resignations for every ratified severance settlement of a foreign worker. Among Chileans, 0.79.</p><p class="src"><a href="#f-s11">S11</a></p></div>
+    <div class="find"><b>0</b><p>regional initiatives for migrants in Tarapacá and Antofagasta, where 23% and 20% of the population was born abroad, nor in Ñuble and Atacama, where the immigrant population almost tripled since 2017.</p><p class="src"><a href="#f-s24">S24</a> <a href="#f-s25">S25</a> <a href="#f-s42">S42</a> <a href="#f-s51">S51</a> <a href="#f-p5">P5</a></p></div>
+    <div class="find"><b>0</b><p>studies by the Undersecretariat for Human Rights on how immigration delays affect rights.</p><p class="src"><a href="#f-s13">S13</a></p></div>
+  </div>
+</section>
+
 <!-- CHILE EN CIFRAS -->
-<section id="chile">
+<section id="chile" class="chap">
   <div class="sec-head"><p class="eyebrow">Chile in figures</p><h2>A system that orders more than it carries out</h2><p class="dek">Six official figures to understand migration in Chile today.</p></div>
   <div class="tiles">
     <div class="tile"><b>1.608.650</b><p>people born abroad live in Chile. They are 8.8% of the population, more than double the 2017 figure.</p><p class="src">INE, 2024 Census <a href="#f-s10">S10</a> <a href="#f-p5">P5</a></p></div>
     <div class="tile"><b>940</b><p>administrative deportations carried out in 2025, out of 23,778 ordered.</p><div class="meter" aria-hidden="true"><span style="width:4%"></span></div><div class="meter-l"><span>4% carried out</span><span>2025</span></div><p class="src">SERMIG, Report 5 <a href="#f-p1">P1</a></p></div>
     <div class="tile"><b>9.550</b><p>deportation orders served between 2022 and 2025, out of 37,564 issued. Without service there is no enforcement and no appeal.</p><div class="meter" aria-hidden="true"><span style="width:25.4%"></span></div><div class="meter-l"><span>25% served</span><span>2022–2025</span></div><p class="src">SERMIG, Report 5 <a href="#f-p1">P1</a></p></div>
-    <div class="tile"><b>263.158</b><p>residence applications pending at the end of 2025. 26.7% of the permanent residence applications in process belong to minors.</p><p class="src">SERMIG, Report 5 <a href="#f-p1">P1</a></p></div>
+    <div class="tile"><b>263.158</b><p>residence applications pending at the end of 2025.</p><p class="src">SERMIG, Report 5 <a href="#f-p1">P1</a></p></div>
     <div class="tile"><b>815</b><p>naturalization certificates granted in 2025. That year, 39,683 applications were received.</p><p class="src">SERMIG, Report 5 <a href="#f-p1">P1</a></p></div>
     <div class="tile"><b>34,4%</b><p>of labor claims are filed by foreign nationals, who make up about 11% of the employed.</p><div class="meter" aria-hidden="true"><span style="width:34.4%"></span><i style="left:11%"></i></div><div class="meter-l"><span>claims</span><span>| 11% of employment</span></div><p class="src">Labor Directorate <a href="#f-s11">S11</a> <a href="#f-s12">S12</a></p></div>
   </div>
 </section>
 
-<!-- REGIONES -->
-<section id="regiones">
-  <div class="sec-head"><p class="eyebrow">From north to south</p><h2>Sixteen regions, sixteen realities</h2><p class="dek">Choose your region: how much its migrant population grew, what its authorities answered, what the 2025 labor data show and what is still pending.</p></div>
-  <div class="explorer">
-    <div>
-      <div class="strip" id="strip" role="tablist" aria-label="Regions of Chile, from north to south"></div>
-      <div class="legend" id="lg-strip"></div>
-    </div>
-    <div class="panel" id="rpanel" role="tabpanel" aria-live="polite"></div>
-  </div>
-  <div class="rankbox"><p class="ptitle">Anteros Legal's reading · best to worst</p><ol class="rank" id="rank"></ol><p class="note">Score from 0 to 3 on planning, prevention, support, inclusion, benefits, treatment and compliance with the law, based on what each Presidential Delegation, Regional Government and municipality answered to the Dossier. Regions are ordered by the average of the dimensions with data; a region with fewer than three has no position. It is our own analysis, not an official index.</p></div>
-  <p class="note">Color shows how much the foreign-born population grew between the 2017 and 2024 censuses. Sources: INE <a class="ref" href="#f-s10">S10</a>, Labor Directorate <a class="ref" href="#f-s11">S11</a>, Presidential Delegations <a class="ref" href="#f-s16">S16</a>–<a class="ref" href="#f-s22">S22</a>, Regional Governments <a class="ref" href="#f-s23">S23</a>–<a class="ref" href="#f-s27">S27</a>, municipalities <a class="ref" href="#f-s28">S28</a>–<a class="ref" href="#f-s41">S41</a>, Census via Emol <a class="ref" href="#f-p5">P5</a>.</p>
-</section>
-
-<!-- CIUDADES -->
-<section id="ciudades">
-  <div class="sec-head"><p class="eyebrow">The 14 municipalities consulted</p><h2>Talcahuano’s migrant population almost quintupled. Santiago’s grew 57%</h2><p class="dek">Migration is no longer concentrated in the capital: change in the foreign-born population between the 2017 and 2024 censuses.</p></div>
-  <figure>
-    <p class="fig-title">Growth of the foreign-born population, by municipality</p>
-    <p class="fig-sub">Percentage change between censuses. In brackets, immigrant residents in 2024.</p>
-    <div class="chart" id="ch-city" role="img" aria-label="Horizontal bars showing the growth of the immigrant population in 14 municipalities"></div>
-    <div class="legend" id="lg-city"></div>
-    <figcaption>INE, 2017–2024 Census tables <a href="#f-s10">S10</a>.</figcaption>
-  </figure>
-</section>
-
 <!-- PDI · SERIE NACIONAL -->
-<section id="pdi">
+<section id="pdi" class="chap">
   <div class="sec-head"><p class="eyebrow">Update · 3 December 2026</p><h2>Deportations carried out nearly doubled in 2026</h2><p class="dek">The PDI (Investigations Police) delivered the national series of deportations carried out, by region, month and type, from 2022 to November 2026. This time it answered in nine business days.</p></div>
   <div class="tiles">
     <div class="tile"><b>2.343</b><p>deportations carried out between January and November 2026. In the same period of 2025 there were 1,199.</p><p class="src">PDI <a href="#f-s47">S47</a></p></div>
@@ -439,8 +501,33 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
   </div>
 </section>
 
+<!-- REGIONES -->
+<section id="regiones" class="chap">
+  <div class="sec-head"><p class="eyebrow">From north to south</p><h2>Sixteen regions, sixteen realities</h2><p class="dek">Choose your region: how much its migrant population grew, what its authorities answered, what the 2025 labor data show and what is still pending.</p></div>
+  <div class="explorer">
+    <div>
+      <div class="strip" id="strip" role="tablist" aria-label="Regions of Chile, from north to south"></div>
+      <div class="legend" id="lg-strip"></div>
+    </div>
+    <div class="panel" id="rpanel" role="tabpanel" aria-live="polite"></div>
+  </div>
+  <p class="note">Color shows how much the foreign-born population grew between the 2017 and 2024 censuses. Sources: INE <a class="ref" href="#f-s10">S10</a>, Labor Directorate <a class="ref" href="#f-s11">S11</a>, Presidential Delegations <a class="ref" href="#f-s16">S16</a>–<a class="ref" href="#f-s22">S22</a>, Regional Governments <a class="ref" href="#f-s23">S23</a>–<a class="ref" href="#f-s27">S27</a>, municipalities <a class="ref" href="#f-s28">S28</a>–<a class="ref" href="#f-s41">S41</a>, Census via Emol <a class="ref" href="#f-p5">P5</a>.</p>
+</section>
+
+<!-- CIUDADES -->
+<section id="ciudades" class="chap">
+  <div class="sec-head"><p class="eyebrow">The 14 municipalities consulted</p><h2>Talcahuano’s migrant population almost quintupled. Santiago’s grew 57%</h2><p class="dek">Migration is no longer concentrated in the capital: change in the foreign-born population between the 2017 and 2024 censuses.</p></div>
+  <figure>
+    <p class="fig-title">Growth of the foreign-born population, by municipality</p>
+    <p class="fig-sub">Percentage change between censuses. In brackets, immigrant residents in 2024.</p>
+    <div class="chart" id="ch-city" role="img" aria-label="Horizontal bars showing the growth of the immigrant population in 14 municipalities"></div>
+    <div class="legend" id="lg-city"></div>
+    <figcaption>INE, 2017–2024 Census tables <a href="#f-s10">S10</a>.</figcaption>
+  </figure>
+</section>
+
 <!-- MAGALLANES -->
-<section id="magallanes">
+<section id="magallanes" class="chap">
   <div class="sec-head"><p class="eyebrow">Case study</p><h2>Magallanes: ordering is not deporting</h2><p class="dek">The only region with the full series of residence permits and deportations. Getting it took an appeal to the Transparency Council.</p></div>
   <figure>
     <p class="fig-title">Administrative deportations in Magallanes: ordered and carried out</p>
@@ -474,29 +561,76 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
   </figure>
 </section>
 
-<!-- HALLAZGOS -->
-<section id="hallazgos">
-  <div class="sec-head"><p class="eyebrow">Findings</p><h2>Eight facts that only appear when you ask</h2></div>
-  <div class="finds">
-    <div class="find"><b>16</b><p>deportations carried out in the region for every 100 ordered in Magallanes since 2022.</p><p class="src"><a href="#f-s04">S04</a> <a href="#f-s07">S07</a></p></div>
-    <div class="find"><b>18,2%</b><p>rejection rate for permanent residence in Magallanes (2026), four rises in a row from 2.4%.</p><p class="src"><a href="#f-s03">S03</a></p></div>
-    <div class="find"><b>183</b><p>days, one appeal and two referrals to find out how many deportations are carried out in one region.</p><p class="src"><a href="#f-s02">S02</a> <a href="#f-s07">S07</a></p></div>
-    <div class="find"><b>−74%</b><p>drop in court-ordered expulsions nationwide between 2022 and 2025: from 1,220 to 316. In Iquique, from 481 to 10. In Magallanes, 15 in five and a half years.</p><p class="src"><a href="#f-s52">S52</a></p></div>
-    <div class="find"><b>10 of 12</b><p>Presidential Delegations passed on the question about immigration coordination. None of the twelve provided figures.</p><p class="src"><a href="#f-s16">S16</a>–<a href="#f-s22">S22</a>, <a href="#f-s44">S44</a>–<a href="#f-s46">S46</a>, <a href="#f-s50">S50</a>, <a href="#f-s53">S53</a></p></div>
-    <div class="find"><b>2,6</b><p>resignations for every ratified severance settlement of a foreign worker. Among Chileans, 0.79.</p><p class="src"><a href="#f-s11">S11</a></p></div>
-    <div class="find"><b>0</b><p>regional initiatives for migrants in Tarapacá and Antofagasta, where 23% and 20% of the population was born abroad, nor in Ñuble and Atacama, where the immigrant population almost tripled since 2017.</p><p class="src"><a href="#f-s24">S24</a> <a href="#f-s25">S25</a> <a href="#f-s42">S42</a> <a href="#f-s51">S51</a> <a href="#f-p5">P5</a></p></div>
-    <div class="find"><b>0</b><p>studies by the Undersecretariat for Human Rights on how immigration delays affect rights.</p><p class="src"><a href="#f-s13">S13</a></p></div>
-    <div class="find"><b>63% → 49%</b><p>of immigration-related constitutional appeals (recursos de protección) decided on the merits were upheld by the Courts of Appeals, from 2023 to 2025. Before 2023, the Judiciary did not even separate them out.</p><p class="src"><a href="#f-s08">S08</a> <a href="#f-p7">P7</a></p></div>
-  </div>
-</section>
-
+<!-- CITA -->
 <figure class="pull" aria-label="Quote">
   <blockquote>«An order that is not carried out is not immigration policy: it is uncertainty for the person, for whoever employs them and for the State itself.»</blockquote>
   <figcaption>José Manuel Simons Domínguez, founder of Anteros Legal</figcaption>
 </figure>
 
+<!-- TRABAJO -->
+<section id="trabajo" class="chap">
+  <div class="sec-head"><p class="eyebrow">Work, 2025</p><h2>The bill comes at the end</h2><p class="dek">Foreign workers file complaints in proportion to their share of employment. Where they spike is in claims, when the employment relationship ends.</p></div>
+  <div class="cols">
+    <figure>
+      <p class="fig-title">Foreign nationals in each procedure before the Labor Directorate</p>
+      <p class="fig-sub">Percentage of the total for each procedure. The line marks their share of employment.</p>
+      <div class="chart" id="ch-dt" role="img" aria-label="Bars showing the percentage of foreign nationals in each procedure before the Labor Directorate"></div>
+      <figcaption>«Domestic work»: termination of contracts of domestic workers. Labor Directorate, 2025 report <a href="#f-s11">S11</a>; 11% of the employed according to INE, cited by the Labor Directorate <a href="#f-s12">S12</a>.</figcaption>
+    </figure>
+    <div class="side">
+      <div class="stat-line"><b class="num">2.6</b><span>ratified resignations for every ratified severance settlement of a foreign worker. Among Chileans, 0.79.</span></div>
+      <div class="stat-line"><b class="num">22.8%</b><span>of sanctions arising from complaints by foreign workers punish obstructing inspections or failing to show documents.</span></div>
+      <div class="stat-line"><b class="num">20%</b><span>of Labor Directorate actions involving foreign workers in Magallanes concern sick leave certificates the employer did not accept. Nationally, 9%.</span></div>
+      <p class="src">Labor Directorate <a href="#f-s11">S11</a> <a href="#f-s12">S12</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- LETRA CHICA -->
+<section id="letra-chica" class="chap">
+  <div class="sec-head"><p class="eyebrow">Fine print</p><h2>What the official letters say</h2></div>
+  <div class="filters" id="of-filtros" role="group" aria-label="Filter official letters"><button type="button" class="fbtn" data-f="all" aria-pressed="true">All</button><button type="button" class="fbtn" data-f="nac" aria-pressed="false">National agencies</button><button type="button" class="fbtn" data-f="reg" aria-pressed="false">Delegations and regional governments</button><button type="button" class="fbtn" data-f="mun" aria-pressed="false">Municipalities</button></div>
+  <div class="fine" id="oficios">
+    <div class="ficha" data-cat="nac"><p class="hd">UNDERSECRETARIAT OF THE INTERIOR · OFFICIAL LETTER NO. 35,210</p><p>25,865 naturalization files with a favourable SERMIG review are waiting for the decree to be signed. Signed decrees fell from 2,812 in 2024 to 804 in 2025 and 361 in 2026. Since 2023, 11,193 lawsuits have been filed over nationality delays: 3,751 have an unfulfilled ruling and 894 were complied with. On average, 237 days pass between the favourable review and the signature. There is no priority rule: files are decided "case by case". <a class="ref" href="#f-s80">S80</a></p></div>
+    <div class="ficha" data-cat="nac"><p class="hd">JUDICIARY · deadlines that do not run</p><p>Its Transparency Commission holds that the deadlines in Article 14 of Law 20,285 do not apply to it, since it is not part of the State Administration. The Transparency Portal’s acknowledgement of receipt says otherwise: it attributes this to the platform being standardized. <a class="ref" href="#f-s84">S84</a></p></div>
+    <div class="ficha" data-cat="nac"><p class="hd">PDI · Notice No. 34492</p><p>Gave notice of its extension four business days after the deadline had passed, and replied three business days after the extension had expired. <a class="ref" href="#f-s06">S06</a> <a class="ref" href="#f-s07">S07</a></p></div>
+    <div class="ficha" data-cat="nac reg"><p class="hd">6 AGENCIES · the same sentence</p><p>«The law does not require generating, preparing or producing information»: SERMIG and the Delegations of Arica, Valparaíso, Antofagasta, Maule and O’Higgins. <a class="ref" href="#f-s01">S01</a> <a class="ref" href="#f-s19">S19</a> <a class="ref" href="#f-s17">S17</a> <a class="ref" href="#f-s21">S21</a> <a class="ref" href="#f-s50">S50</a> <a class="ref" href="#f-s68">S68</a></p></div>
+    <div class="ficha" data-cat="nac"><p class="hd">UNDERSECRETARIAT OF LABOR · Official letter No. 2365</p><p>Its report on hard-to-fill occupations counts 13,813 unfilled vacancies and sets at 1,500 those that foreigners could fill with a visa: a share chosen, in the report’s own words, “arbitrarily”. It allots 7 to Magallanes. <a class="ref" href="#f-s67">S67</a></p></div>
+    <div class="ficha" data-cat="nac"><p class="hd">LABOR DIRECTORATE · 2025 report</p><p>In 63.8% of claims by foreign workers, nationality is recorded as «other». <a class="ref" href="#f-s11">S11</a></p></div>
+    <div class="ficha" data-cat="nac"><p class="hd">TREASURY · Letter No. 6940-DJ</p><p>The online procedure to refund immigration payments is disabled. Without a RUT, the refund is a cheque sent to an address in Chile. <a class="ref" href="#f-s15">S15</a></p></div>
+    <div class="ficha" data-cat="nac"><p class="hd">CORFO · Letter No. 949</p><p>It provided the list of awarded projects with each beneficiary's tax ID, but not their nationality. It did not report how many foreigners apply or how many are excluded by identity or residence requirements. <a class="ref" href="#f-s60">S60</a></p></div>
+    <div class="ficha" data-cat="nac"><p class="hd">SERCOTEC · G.G. No. 344</p><p>To apply for any fund, the platform checks the ID card against the Civil Registry and will not even let you register if it has expired, even while residence is being processed. That is why it cannot say how many foreigners are left out: they never get to apply. Foreigners make up about 5% of applications (2024–2026). <a class="ref" href="#f-s63">S63</a></p></div>
+    <div class="ficha" data-cat="reg"><p class="hd">METROPOLITAN DELEGATION · Letter No. 106</p><p>Said it had no information on immigration coordination. SERMIG replied with the resolution by which that Delegation created and chairs the Regional Migration Board. <a class="ref" href="#f-s16">S16</a> <a class="ref" href="#f-s01">S01</a></p></div>
+    <div class="ficha" data-cat="reg"><p class="hd">AYSÉN PRESIDENTIAL DELEGATION · OFFICIAL LETTER NO. 555</p><p>Between 2021 and October 2026 it records no migration roundtables or committees. It created the Regional Migration Roundtable on 17 November 2026, with SERMIG as technical secretariat; it had not met by the date of the reply. It referred operations and statistics to SERMIG and the PDI. <a class="ref" href="#f-s78">S78</a></p></div>
+    <div class="ficha" data-cat="reg"><p class="hd">COQUIMBO · a Committee "born" twice</p><p>The 2020 regional study describes a Regional Committee on Migration and Social Inclusion already in operation. The Presidential Delegation reported no acts on migration between 2021 and 2025, and set up its Regional Migration Committee in September 2026. <a class="ref" href="#f-s64">S64</a> <a class="ref" href="#f-s53">S53</a></p></div>
+    <div class="ficha" data-cat="reg"><p class="hd">SANTIAGO REGIONAL GOVERNMENT · OFFICIAL LETTER NO. 6264</p><p>Between 2020 and 2024 it approved CLP 483 million for ten initiatives aimed at the migrant population and spent CLP 272 million: 56%. The largest, for CLP 196 million, was approved in 2023 and never transferred. <a class="ref" href="#f-s74">S74</a></p></div>
+    <div class="ficha" data-cat="reg"><p class="hd">BIOBÍO REGIONAL GOVERNMENT · ORD. No. 279</p><p>Hands over the information on a USB drive that must be collected in person in Concepción, from 8:30 to 13:00, or by post: «because of its size» it cannot be sent through the system. <a class="ref" href="#f-s27">S27</a></p></div>
+    <div class="ficha" data-cat="mun"><p class="hd">4 MUNICIPALITIES · same rule</p><p>Punta Arenas, Antofagasta, Curicó and Hualpén require a valid ID card for their social benefits and do not accept proof of a pending residence application. Antofagasta says so while coordinating with SERMIG; Curicó, while holding the Migrant Seal that SERMIG renewed in 2026. San Miguel, Talca and Quillota, by contrast, accept the pending-residence certificate when the ID card has expired. <a class="ref" href="#f-s48">S48</a> <a class="ref" href="#f-s49">S49</a> <a class="ref" href="#f-s58">S58</a> <a class="ref" href="#f-s62">S62</a> <a class="ref" href="#f-s73">S73</a> <a class="ref" href="#f-s75">S75</a> <a class="ref" href="#f-s77">S77</a></p></div>
+    <div class="ficha" data-cat="mun"><p class="hd">MUNICIPALITY OF LA CISTERNA · OFFICIAL LETTER NO. 1125</p><p>It has an Immigration Office with two contract staff and a budget of CLP 20.1 to 22.2 million a year; there is no record for 2021 and 2022. It keeps no consultation statistics. To serve people it asks for a link to the commune, and on the pending-residence certificate "there is no single normative ruling on record". <a class="ref" href="#f-s85">S85</a></p></div>
+    <div class="ficha" data-cat="mun"><p class="hd">MUNICIPALITY OF ESTACIÓN CENTRAL · INTERCULTURAL OFFICE</p><p>It has had an Intercultural and Migration Affairs Office since 2015, with three staff and CLP 20.5 million in 2026. It gives guidance without requiring a Chilean ID, even if the home-country document has expired. For subsidies it asks "preferably" for a valid ID card and, without a Social Household Registry entry, a social report with a home visit. It provided no consultation figures: it says it has none consolidated. <a class="ref" href="#f-s81">S81</a></p></div>
+    <div class="ficha" data-cat="mun"><p class="hd">MUNICIPALITY OF RANCAGUA · MIGRATION OFFICE</p><p>The budget of its Migration programme rose from CLP 21.7 million in 2020 to CLP 51.6 million in 2025, and consultations from 7,920 to 12,000 a year. It does not track unique individuals. To give guidance it accepts an ID from the country of origin, even if expired; for benefits, there is "no general rule" on the pending-residence certificate. <a class="ref" href="#f-s76">S76</a></p></div>
+    <div class="ficha" data-cat="mun"><p class="hd">MUNICIPALITY OF QUILLOTA · OFFICIAL LETTER NO. 1117</p><p>Its Migration Office has two contract professionals and a budget of CLP 23 million a year. It handled 1,623 consultations in 2025 and 2,358 in 2026: 45% more. It accepts the pending-residence certificate together with the ID card, and has held the Migrant Seal since 2023. Without a valid RUN, it says, people cannot join the Social Household Registry, and interpreters are lacking. <a class="ref" href="#f-s75">S75</a></p></div>
+    <div class="ficha" data-cat="mun"><p class="hd">MUNICIPALITY OF TALCA · ORD. N° 1062</p><p>The commune almost quadrupled its migrant population (+290%) and is served by an office with a single staff member. Its budget fell from CLP 75.9 million in 2022 to CLP 43.3 million in 2025, while procedures rose from 400 to 1,064. Unlike Curicó, it accepts the certificate of residence in process. <a class="ref" href="#f-s73">S73</a></p></div>
+    <div class="ficha" data-cat="mun"><p class="hd">MUNICIPALITY OF HUALPÉN · RESOLUTION NO. 1297</p><p>Since 2024 it has had no staff member or budget for migrants: they are served by the Inclusion Office, with CLP 0 allocated. In 2023 it served about 87 people and it keeps no records. Any social aid requires a Chilean ID card. <a class="ref" href="#f-s77">S77</a></p></div>
+    <div class="ficha" data-cat="mun"><p class="hd">MUNICIPALITY OF NATALES · OFFICIAL LETTER NO. 1536</p><p>It is the second commune in Magallanes by foreign-born population: 2,338 people in 2024, 164% more than in 2017. It opened its Migration Office in August 2023, with the Migrant Seal. It recorded 1,712 consultations in 2024 and about 250 in 2026; it has no record for 2025. According to SERMIG, between 2016 and 2025 its residents applied for 132 naturalization letters and 18 were granted. <a class="ref" href="#f-s82">S82</a></p></div>
+  </div>
+</section>
+
+<!-- ANTES DE 2026 -->
+<section id="antes" class="chap">
+  <div class="sec-head"><p class="eyebrow">Before 2026</p><h2>It did not start now</h2><p class="dek">Transparency responses from 2020 to 2022 and the 2021 expulsion flights show that the delays, the rejections and the gap between ordering and carrying out expulsions predate 2026.</p></div>
+  <div class="fine">
+    <div class="ficha"><p class="hd">PROTECTION APPEALS · from 17 to 5,234</p><p>Protection appeals against the Immigration Department and the National Migration Service rose from 17 in 2010 to 493 in 2019 and 5,234 in 2021. Between 2010 and May 2022 they added up to 13,922 court actions. <a class="ref" href="#f-s69">S69</a></p></div>
+    <div class="ficha"><p class="hd">REVENUE 2021 · four times its budget</p><p>The Service collected CLP 15,394 million in visas, permanent residence, nationality and fines; fines alone came to CLP 9,192 million. Its budget that year was CLP 3,700 million. <a class="ref" href="#f-s69">S69</a></p></div>
+    <div class="ficha"><p class="hd">DEMOCRATIC RESPONSIBILITY · 2.4%</p><p>In 2020 and 2021, Venezuelans applied for 111,899 Democratic Responsibility visas. 2,711 were granted and 105,270 were denied. <a class="ref" href="#f-s70">S70</a></p></div>
+    <div class="ficha"><p class="hd">DEPORTATIONS 2020–2021 · ordering is not deporting</p><p>7,012 administrative deportations of Venezuelans were ordered. The PDI carried out 97 deportations of Venezuelans in 2020 and 260 from January to November 2021, counting administrative and court-ordered ones. <a class="ref" href="#f-s71">S71</a> <a class="ref" href="#f-s72">S72</a></p></div>
+    <div class="ficha"><p class="hd">2021 · EXPULSION FLIGHTS</p><p>On June 6, 2021, 53 Venezuelans were expelled, 34 of them over a weekend, with the courts closed. Human Rights Watch reviewed 21 rulings that protected 80 Venezuelans; in almost all of them, the annulment came after the deportation. <a class="ref" href="#f-p8">P8</a></p></div>
+    <div class="ficha"><p class="hd">LAW 21,325 · before it took effect</p><p>In January 2021, the Constitutional Court upheld the challenge to six of the 14 contested articles of the Migration and Foreigners bill. The law was published in April that year. <a class="ref" href="#f-p9">P9</a></p></div>
+  </div>
+</section>
+
 <!-- PENDIENTES -->
-<section id="pendientes">
+<section id="pendientes" class="chap">
   <div class="sec-head"><p class="eyebrow">As of December 18, 2026</p><h2>What the State has not answered yet</h2><p class="dek">93 requests are still awaiting an answer. These are the longest waits and the municipalities that have not yet answered.</p></div>
   <div class="waits">
     <div class="wait"><b class="num">319</b><p class="who">SERMIG · referral from the CDE</p><p>Immigration-related constitutional appeals and their outcome. Referred on 2 February. No response on file.</p><p class="src"><a href="#f-s09">S09</a></p></div>
@@ -505,8 +639,8 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
   </div>
   <p class="note">Calendar days waiting as of 18 December 2026.</p>
   <p class="subh">Municipalities being consulted · added as they answer</p>
-  <div class="chips"><span class="cchip">Colchane</span><span class="cchip">Iquique</span><span class="cchip">Alto Hospicio</span><span class="cchip">Calama</span><span class="cchip">Copiapó</span><span class="cchip">La Serena</span><span class="cchip">Coquimbo</span><span class="cchip">Ovalle</span><span class="cchip">San Felipe</span><span class="cchip">Los Andes</span><span class="cchip">Villa Alemana</span><span class="cchip">Quilpué</span><span class="cchip">Lampa<small>+359%</small></span><span class="cchip">Las Condes</span><span class="cchip">La Florida</span><span class="cchip">Maipú</span><span class="cchip">Pudahuel</span><span class="cchip">Puente Alto</span><span class="cchip">Vitacura</span><span class="cchip">Lo Barnechea</span><span class="cchip">Providencia</span><span class="cchip">San Fernando</span><span class="cchip">Pichilemu</span><span class="cchip">Linares</span><span class="cchip">Constitución</span><span class="cchip">Chillán</span><span class="cchip">Chillán Viejo</span><span class="cchip">Los Ángeles</span><span class="cchip">Lota</span><span class="cchip">Coronel</span><span class="cchip">Angol</span><span class="cchip">Temuco</span><span class="cchip">Villarrica</span><span class="cchip">Pucón</span><span class="cchip">Valdivia</span><span class="cchip">Osorno</span><span class="cchip">Frutillar</span><span class="cchip">Puerto Varas</span><span class="cchip">Ancud</span><span class="cchip">Castro</span><span class="cchip">Coyhaique</span><span class="cchip">Cisnes</span><span class="cchip">Chile Chico</span><span class="cchip">Cabo de Hornos</span></div>
-  <p class="note">Growth of the immigrant population 2017–2024, INE <a class="ref" href="#f-s10">S10</a>. This dossier is updated with every new response.</p>
+  <div class="chips"><span class="cchip">Colchane</span><span class="cchip">Iquique</span><span class="cchip">Alto Hospicio</span><span class="cchip">Calama</span><span class="cchip">Copiapó</span><span class="cchip">La Serena</span><span class="cchip">Coquimbo</span><span class="cchip">Ovalle</span><span class="cchip">San Felipe</span><span class="cchip">Los Andes</span><span class="cchip">Villa Alemana</span><span class="cchip">Quilpué</span><span class="cchip">Lampa</span><span class="cchip">Las Condes</span><span class="cchip">La Florida</span><span class="cchip">Maipú</span><span class="cchip">Pudahuel</span><span class="cchip">Puente Alto</span><span class="cchip">Vitacura</span><span class="cchip">Lo Barnechea</span><span class="cchip">Providencia</span><span class="cchip">San Fernando</span><span class="cchip">Pichilemu</span><span class="cchip">Linares</span><span class="cchip">Constitución</span><span class="cchip">Chillán</span><span class="cchip">Chillán Viejo</span><span class="cchip">Los Ángeles</span><span class="cchip">Lota</span><span class="cchip">Coronel</span><span class="cchip">Angol</span><span class="cchip">Temuco</span><span class="cchip">Villarrica</span><span class="cchip">Pucón</span><span class="cchip">Valdivia</span><span class="cchip">Osorno</span><span class="cchip">Frutillar</span><span class="cchip">Puerto Varas</span><span class="cchip">Ancud</span><span class="cchip">Castro</span><span class="cchip">Coyhaique</span><span class="cchip">Cisnes</span><span class="cchip">Chile Chico</span><span class="cchip">Cabo de Hornos</span></div>
+  <p class="note">This dossier is updated with every new response.</p>
 </section>
 
 <!-- ACTUALIZACIONES -->
@@ -530,70 +664,8 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
   </div>
 </section>
 
-<!-- TRABAJO -->
-<section id="trabajo">
-  <div class="sec-head"><p class="eyebrow">Work, 2025</p><h2>The bill comes at the end</h2><p class="dek">Foreign workers file complaints in proportion to their share of employment. Where they spike is in claims, when the employment relationship ends.</p></div>
-  <div class="cols">
-    <figure>
-      <p class="fig-title">Foreign nationals in each procedure before the Labor Directorate</p>
-      <p class="fig-sub">Percentage of the total for each procedure. The line marks their share of employment.</p>
-      <div class="chart" id="ch-dt" role="img" aria-label="Bars showing the percentage of foreign nationals in each procedure before the Labor Directorate"></div>
-      <figcaption>«Domestic work»: termination of contracts of domestic workers. Labor Directorate, 2025 report <a href="#f-s11">S11</a>; 11% of the employed according to INE, cited by the Labor Directorate <a href="#f-s12">S12</a>.</figcaption>
-    </figure>
-    <div class="side">
-      <div class="stat-line"><b class="num">2.6</b><span>ratified resignations for every ratified severance settlement of a foreign worker. Among Chileans, 0.79.</span></div>
-      <div class="stat-line"><b class="num">22.8%</b><span>of sanctions arising from complaints by foreign workers punish obstructing inspections or failing to show documents.</span></div>
-      <div class="stat-line"><b class="num">120</b><span>inspections in the only targeted program of 2025: cleaning and security companies, eight weeks, all of Chile.</span></div>
-      <div class="stat-line"><b class="num">20%</b><span>of Labor Directorate actions involving foreign workers in Magallanes concern sick leave certificates the employer did not accept. Nationally, 9%.</span></div>
-      <p class="src">Labor Directorate <a href="#f-s11">S11</a> <a href="#f-s12">S12</a></p>
-    </div>
-  </div>
-</section>
-
-<!-- ANTES DE 2026 -->
-<section id="antes">
-  <div class="sec-head"><p class="eyebrow">Before 2026</p><h2>It did not start now</h2><p class="dek">Transparency responses from 2020 to 2022 and the 2021 expulsion flights show that the delays, the rejections and the gap between ordering and carrying out expulsions predate 2026.</p></div>
-  <div class="fine">
-    <div class="ficha"><p class="hd">PROTECTION APPEALS · from 17 to 5,234</p><p>Protection appeals against the Immigration Department and the National Migration Service rose from 17 in 2010 to 493 in 2019 and 5,234 in 2021. Between 2010 and May 2022 they added up to 13,922 court actions. <a class="ref" href="#f-s69">S69</a></p></div>
-    <div class="ficha"><p class="hd">REVENUE 2021 · four times its budget</p><p>The Service collected CLP 15,394 million in visas, permanent residence, nationality and fines; fines alone came to CLP 9,192 million. Its budget that year was CLP 3,700 million. <a class="ref" href="#f-s69">S69</a></p></div>
-    <div class="ficha"><p class="hd">DEMOCRATIC RESPONSIBILITY · 2.4%</p><p>In 2020 and 2021, Venezuelans applied for 111,899 Democratic Responsibility visas. 2,711 were granted and 105,270 were denied. <a class="ref" href="#f-s70">S70</a></p></div>
-    <div class="ficha"><p class="hd">DEPORTATIONS 2020–2021 · ordering is not deporting</p><p>7,012 administrative deportations of Venezuelans were ordered. The PDI carried out 97 deportations of Venezuelans in 2020 and 260 from January to November 2021, counting administrative and court-ordered ones. <a class="ref" href="#f-s71">S71</a> <a class="ref" href="#f-s72">S72</a></p></div>
-    <div class="ficha"><p class="hd">2021 · EXPULSION FLIGHTS</p><p>On June 6, 2021, 53 Venezuelans were expelled, 34 of them over a weekend, with the courts closed. Human Rights Watch reviewed 21 rulings that protected 80 Venezuelans; in almost all of them, the annulment came after the deportation. <a class="ref" href="#f-p8">P8</a></p></div>
-    <div class="ficha"><p class="hd">LAW 21,325 · before it took effect</p><p>In January 2021, the Constitutional Court upheld the challenge to six of the 14 contested articles of the Migration and Foreigners bill. The law was published in April that year. <a class="ref" href="#f-p9">P9</a></p></div>
-  </div>
-</section>
-
-<!-- LETRA CHICA -->
-<section id="letra-chica">
-  <div class="sec-head"><p class="eyebrow">Fine print</p><h2>What the official letters say</h2></div>
-  <div class="fine">
-    <div class="ficha"><p class="hd">METROPOLITAN DELEGATION · Letter No. 106</p><p>Said it had no information on immigration coordination. SERMIG replied with the resolution by which that Delegation created and chairs the Regional Migration Board. <a class="ref" href="#f-s16">S16</a> <a class="ref" href="#f-s01">S01</a></p></div>
-    <div class="ficha"><p class="hd">PDI · Notice No. 34492</p><p>Gave notice of its extension four business days after the deadline had passed, and replied three business days after the extension had expired. <a class="ref" href="#f-s06">S06</a> <a class="ref" href="#f-s07">S07</a></p></div>
-    <div class="ficha"><p class="hd">6 AGENCIES · the same sentence</p><p>«The law does not require generating, preparing or producing information»: SERMIG and the Delegations of Arica, Valparaíso, Antofagasta, Maule and O’Higgins. <a class="ref" href="#f-s01">S01</a> <a class="ref" href="#f-s19">S19</a> <a class="ref" href="#f-s17">S17</a> <a class="ref" href="#f-s21">S21</a> <a class="ref" href="#f-s50">S50</a> <a class="ref" href="#f-s68">S68</a></p></div>
-    <div class="ficha"><p class="hd">4 MUNICIPALITIES · same rule</p><p>Punta Arenas, Antofagasta, Curicó and Hualpén require a valid ID card for their social benefits and do not accept proof of a pending residence application. Antofagasta says so while coordinating with SERMIG; Curicó, while holding the Migrant Seal that SERMIG renewed in 2026. San Miguel, Talca and Quillota, by contrast, accept the pending-residence certificate when the ID card has expired. <a class="ref" href="#f-s48">S48</a> <a class="ref" href="#f-s49">S49</a> <a class="ref" href="#f-s58">S58</a> <a class="ref" href="#f-s62">S62</a> <a class="ref" href="#f-s73">S73</a> <a class="ref" href="#f-s75">S75</a> <a class="ref" href="#f-s77">S77</a></p></div>
-    <div class="ficha"><p class="hd">CORFO · Letter No. 949</p><p>It provided the list of awarded projects with each beneficiary's tax ID, but not their nationality. It did not report how many foreigners apply or how many are excluded by identity or residence requirements. <a class="ref" href="#f-s60">S60</a></p></div>
-    <div class="ficha"><p class="hd">SERCOTEC · G.G. No. 344</p><p>To apply for any fund, the platform checks the ID card against the Civil Registry and will not even let you register if it has expired, even while residence is being processed. That is why it cannot say how many foreigners are left out: they never get to apply. Foreigners make up about 5% of applications (2024–2026). <a class="ref" href="#f-s63">S63</a></p></div>
-    <div class="ficha"><p class="hd">COQUIMBO · a Committee "born" twice</p><p>The 2020 regional study describes a Regional Committee on Migration and Social Inclusion already in operation. The Presidential Delegation reported no acts on migration between 2021 and 2025, and set up its Regional Migration Committee in September 2026. <a class="ref" href="#f-s64">S64</a> <a class="ref" href="#f-s53">S53</a></p></div>
-    <div class="ficha"><p class="hd">TREASURY · Letter No. 6940-DJ</p><p>The online procedure to refund immigration payments is disabled. Without a RUT, the refund is a cheque sent to an address in Chile. <a class="ref" href="#f-s15">S15</a></p></div>
-    <div class="ficha"><p class="hd">MUNICIPALITY OF LA CISTERNA · OFFICIAL LETTER NO. 1125</p><p>It has an Immigration Office with two contract staff and a budget of CLP 20.1 to 22.2 million a year; there is no record for 2021 and 2022. It keeps no consultation statistics. To serve people it asks for a link to the commune, and on the pending-residence certificate "there is no single normative ruling on record". <a class="ref" href="#f-s85">S85</a></p></div>
-    <div class="ficha"><p class="hd">MUNICIPALITY OF NATALES · OFFICIAL LETTER NO. 1536</p><p>It is the second commune in Magallanes by foreign-born population: 2,338 people in 2024, 164% more than in 2017. It opened its Migration Office in August 2023, with the Migrant Seal. It recorded 1,712 consultations in 2024 and about 250 in 2026; it has no record for 2025. According to SERMIG, between 2016 and 2025 its residents applied for 132 naturalization letters and 18 were granted. <a class="ref" href="#f-s82">S82</a></p></div>
-    <div class="ficha"><p class="hd">JUDICIARY · deadlines that do not run</p><p>Its Transparency Commission holds that the deadlines in Article 14 of Law 20,285 do not apply to it, since it is not part of the State Administration. The Transparency Portal’s acknowledgement of receipt says otherwise: it attributes this to the platform being standardized. <a class="ref" href="#f-s84">S84</a></p></div>
-    <div class="ficha"><p class="hd">UNDERSECRETARIAT OF THE INTERIOR · OFFICIAL LETTER NO. 35,210</p><p>25,865 naturalization files with a favourable SERMIG review are waiting for the decree to be signed. Signed decrees fell from 2,812 in 2024 to 804 in 2025 and 361 in 2026. Since 2023, 11,193 lawsuits have been filed over nationality delays: 3,751 have an unfulfilled ruling and 894 were complied with. On average, 237 days pass between the favourable review and the signature. There is no priority rule: files are decided "case by case". <a class="ref" href="#f-s80">S80</a></p></div>
-    <div class="ficha"><p class="hd">MUNICIPALITY OF ESTACIÓN CENTRAL · INTERCULTURAL OFFICE</p><p>It has had an Intercultural and Migration Affairs Office since 2015, with three staff and CLP 20.5 million in 2026. It gives guidance without requiring a Chilean ID, even if the home-country document has expired. For subsidies it asks "preferably" for a valid ID card and, without a Social Household Registry entry, a social report with a home visit. It provided no consultation figures: it says it has none consolidated. <a class="ref" href="#f-s81">S81</a></p></div>
-    <div class="ficha"><p class="hd">MUNICIPALITY OF RANCAGUA · MIGRATION OFFICE</p><p>The budget of its Migration programme rose from CLP 21.7 million in 2020 to CLP 51.6 million in 2025, and consultations from 7,920 to 12,000 a year. It does not track unique individuals. To give guidance it accepts an ID from the country of origin, even if expired; for benefits, there is "no general rule" on the pending-residence certificate. <a class="ref" href="#f-s76">S76</a></p></div>
-    <div class="ficha"><p class="hd">MUNICIPALITY OF HUALPÉN · RESOLUTION NO. 1297</p><p>Since 2024 it has had no staff member or budget for migrants: they are served by the Inclusion Office, with CLP 0 allocated. In 2023 it served about 87 people, most of them undocumented, and it keeps no records. Any social aid requires a Chilean ID card. <a class="ref" href="#f-s77">S77</a></p></div>
-    <div class="ficha"><p class="hd">AYSÉN PRESIDENTIAL DELEGATION · OFFICIAL LETTER NO. 555</p><p>Between 2021 and October 2026 it records no migration roundtables or committees. It created the Regional Migration Roundtable on 17 November 2026, with SERMIG as technical secretariat; it had not met by the date of the reply. It referred operations and statistics to SERMIG and the PDI. <a class="ref" href="#f-s78">S78</a></p></div>
-    <div class="ficha"><p class="hd">MUNICIPALITY OF QUILLOTA · OFFICIAL LETTER NO. 1117</p><p>Its Migration Office has two contract professionals and a budget of CLP 23 million a year. It handled 1,623 consultations in 2025 and 2,358 in 2026: 45% more. It accepts the pending-residence certificate together with the ID card, and has held the Migrant Seal since 2023. Without a valid RUN, it says, people cannot join the Social Household Registry; and interpreters for the Haitian population are lacking. <a class="ref" href="#f-s75">S75</a></p></div>
-    <div class="ficha"><p class="hd">MUNICIPALITY OF TALCA · ORD. N° 1062</p><p>The commune almost quadrupled its migrant population (+290%) and is served by an office with a single staff member. Its budget fell from CLP 75.9 million in 2022 to CLP 43.3 million in 2025, while procedures rose from 400 to 1,064. Unlike Curicó, it accepts the certificate of residence in process. <a class="ref" href="#f-s73">S73</a></p></div>
-    <div class="ficha"><p class="hd">SANTIAGO REGIONAL GOVERNMENT · OFFICIAL LETTER NO. 6264</p><p>Between 2020 and 2024 it approved CLP 483 million for ten initiatives aimed at the migrant population and spent CLP 272 million: 56%. The largest, for CLP 196 million, was approved in 2023 and never transferred. <a class="ref" href="#f-s74">S74</a></p></div>
-    <div class="ficha"><p class="hd">BIOBÍO REGIONAL GOVERNMENT · ORD. No. 279</p><p>Hands over the information on a USB drive that must be collected in person in Concepción, from 8:30 to 13:00, or by post: «because of its size» it cannot be sent through the system. <a class="ref" href="#f-s27">S27</a></p></div>
-    <div class="ficha"><p class="hd">UNDERSECRETARIAT OF LABOR · Official letter No. 2365</p><p>Its report on hard-to-fill occupations counts 13,813 unfilled vacancies and sets at 1,500 those that foreigners could fill with a visa: a share chosen, in the report’s own words, “arbitrarily”. It allots 7 to Magallanes. <a class="ref" href="#f-s67">S67</a></p></div>
-    <div class="ficha"><p class="hd">LABOR DIRECTORATE · 2025 report</p><p>In 63.8% of claims by foreign workers, nationality is recorded as «other». <a class="ref" href="#f-s11">S11</a></p></div>
-  </div>
-</section>
-
 <!-- SERVICIOS -->
-<section id="servicios">
+<section id="servicios" class="chap-x">
   <div class="sec-head"><p class="eyebrow">Anteros Legal</p><h2>From the data to your case</h2><p class="dek">Each service answers a problem these data show. Write to us on WhatsApp or <a href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">book your consultation on Calendly</a>.</p></div>
   <div class="carousel" id="svc-car" aria-roledescription="carrusel" aria-label="Services">
     <div class="car-view"><div class="car-track" id="svc-track">
@@ -626,19 +698,19 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
 </section>
 
 <!-- MÉTODO Y FUENTES -->
-<section id="fuentes">
+<section id="fuentes" class="chap-x">
   <div class="sec-head"><p class="eyebrow">Methodology</p><h2>How this dossier was built</h2></div>
   <div class="method">
-    <p>An exploratory-descriptive study with a documentary design, using the right of access to public information (Law No. 20.285) as a data-production technique. Between 7 January and 20 May 2026, standardized requests, with the same questionnaire for each type of agency, were submitted to 35 bodies of the State Administration at three levels: national services; internal and regional government; and municipalities in seven regions. A second round was opened on 20 and 22 November 2026 towards the nine regions not yet consulted, new municipalities and other services; by 11 December it had added 10 responses: 7 from new agencies and 3 from agencies already consulted (PDI and the Municipalities of Punta Arenas and Antofagasta).</p>
-    <p>The first-round corpus of 42 documents underwent content analysis and triangulation between administrative records (SERMIG, PDI, Labor Directorate, Judiciary) and census records (INE, 2017 and 2024 Censuses). For immigration-related constitutional appeals, the open intake and disposition datasets of the Courts of Appeals (2023 to June 2026) were also used, counting as decisions on the merits only the appeals upheld or dismissed. Besides the information provided, the institutional behavior toward each request — deadlines, extensions, referrals and grounds invoked — was coded as an indicator of the State’s capacity for record-keeping and coordination.</p>
+    <p>An exploratory-descriptive study with a documentary design, using the right of access to public information (Law No. 20.285) as a data-production technique. Between 7 January and 20 May 2026, standardized requests, with the same questionnaire for each type of agency, were submitted to 35 bodies of the State Administration at three levels: national services; internal and regional government; and municipalities in seven regions. Since November 2026, new rounds have been added towards the regions not yet consulted, new municipalities and other services.</p>
+    <p>The corpus underwent content analysis and triangulation between administrative records (SERMIG, PDI, Labor Directorate, Judiciary) and census records (INE, 2017 and 2024 Censuses). Besides the information provided, the institutional behavior toward each request — deadlines, extensions, referrals and grounds invoked — was coded as an indicator of the State’s capacity for record-keeping and coordination.</p>
     <p>Rates, changes and deadlines are our own calculations. Where the series do not allow case-by-case traceability, figures are presented as orders of magnitude. Limitations: partial territorial coverage, now being expanded, and reliance on the quality of each agency’s records. No personal data or officials’ names are published; each document is identified by agency, official letter number and date.</p>
   </div>
-  <details class="more"><summary>See the 51 sources</summary>
+  <details class="more"><summary>See all sources</summary>
   <ul class="sources">
     <li id="f-s01"><span class="id">S01</span>SERMIG. Letter No. 7299, 20-Feb-2026, with Exempt Res. No. 1082 of the Metropolitan Presidential Delegation (22-Aug-2025).</li>
-    <li id="f-s02"><span class="id">S02</span>SERMIG. ORD. No. 27715, 23-Sep-2026, defense statement in appeal Rol C8916-26.</li>
-    <li id="f-s03"><span class="id">S03</span>SERMIG. Spreadsheet C8916-26: residence permits and nationality, Magallanes 2021–2026.</li>
-    <li id="f-s04"><span class="id">S04</span>SERMIG. Spreadsheet C8916-26 Supplement: administrative deportations ordered in Magallanes, by month.</li>
+    <li id="f-s02"><span class="id">S02</span>SERMIG. ORD. No. 27715, 23-Sep-2026, defense statement in an appeal before the Council for Transparency.</li>
+    <li id="f-s03"><span class="id">S03</span>SERMIG. Spreadsheet of residence permits and nationality, Magallanes 2021–2026.</li>
+    <li id="f-s04"><span class="id">S04</span>SERMIG. Supplementary spreadsheet: administrative deportations ordered in Magallanes, by month.</li>
     <li id="f-s05"><span class="id">S05</span>PDI. Acknowledgment of receipt, 02-Oct-2026.</li>
     <li id="f-s06"><span class="id">S06</span>PDI. Extension notice No. 34492, 06-Nov-2026.</li>
     <li id="f-s07"><span class="id">S07</span>PDI. Response of 19-Nov-2026 with spreadsheet of deportations carried out in Magallanes.</li>
@@ -691,7 +763,7 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
     <li id="f-s54"><span class="id">S54</span>Municipality of Arica. ORD. No. 4133/2026, Dec 11, 2026, with a statistical report on cases handled by the Municipal Human Rights Office (2020–2025).</li>
     <li id="f-s55"><span class="id">S55</span>Maule Regional Government. ORD. No. 3163, Dec 15, 2026.</li>
     <li id="f-s56"><span class="id">S56</span>Antofagasta Presidential Delegation. Official letter No. 854, Dec 15, 2026, and Exempt Resolution No. 881, Nov 6, 2026.</li>
-    <li id="f-s57"><span class="id">S57</span>Municipality of Puerto Montt. ORD. TRP No. 3116, Dec 15, 2026, with spreadsheets on staffing and on cases by nationality and sex (2020–2025).</li>
+    <li id="f-s57"><span class="id">S57</span>Municipality of Puerto Montt. ORD. TRP No. 3116, Dec 15, 2026, with spreadsheets on staffing and cases (2020–2025).</li>
     <li id="f-s58"><span class="id">S58</span>Municipality of Curicó. Official letter ORD. No. 1610, Dec 16, 2026, with a response annex and Migrant Seal records.</li>
     <li id="f-s59"><span class="id">S59</span>La Araucanía Regional Government. ORD. No. 4261, Dec 16, 2026.</li>
     <li id="f-s60"><span class="id">S60</span>Corfo. Letter No. 949, Dec 15, 2026, with a spreadsheet of awarded projects (2024–Jun 2026).</li>
@@ -725,7 +797,6 @@ footer .cite{max-width:60ch;font-size:13px;color:var(--ink-2)}
     <li id="f-p4"><span class="id">P4</span>BioBioChile. <a href="https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/04/17/19-mil-solicitudes-sin-respuesta-y-una-multa-impaga-la-crisis-que-dejo-el-exdirector-de-migraciones.shtml" target="_blank" rel="noopener">19,000 applications without an answer</a>, 17-Apr-2026 (in Spanish).</li>
     <li id="f-p5"><span class="id">P5</span>Emol. <a href="https://www.emol.com/noticias/Nacional/2025/04/30/1165047/migrantes-poblacion-censo-2024-regiones.html" target="_blank" rel="noopener">2024 Census: migrant population by region</a>, 30-Apr-2025, with INE data (in Spanish).</li>
     <li id="f-p6"><span class="id">P6</span>INE. <a href="https://censo2024.ine.gob.cl/resultados/" target="_blank" rel="noopener">2024 Census, results</a> (in Spanish).</li>
-    <li id="f-p7"><span class="id">P7</span>Judiciary. <a href="https://numeros.pjud.cl/Descargas" target="_blank" rel="noopener">Poder Judicial en Números</a>, intake and disposition datasets of the Courts of Appeals, 2023 to June 2026. Own calculation on constitutional appeals classified under the subject «Migraciones».</li>
     <li id="f-p8"><span class="id">P8</span>Human Rights Watch. <a href="https://www.hrw.org/es/news/2021/07/28/chile-sentencias-protegen-los-derechos-de-venezolanos-deportados" target="_blank" rel="noopener">Chile: rulings protect the rights of deported Venezuelans</a> (in Spanish), Jul 28, 2021.</li>
     <li id="f-p9"><span class="id">P9</span>Emol. <a href="https://www.emol.com/noticias/Nacional/2021/01/20/1009860/TC-inconstitucional-ley-Migracion-Extranjeria.html" target="_blank" rel="noopener">The Constitutional Court declares some articles of the Migration and Foreigners law unconstitutional</a> (in Spanish), Jan 20, 2021.</li>
   </ul>
@@ -769,29 +840,26 @@ function hpv(){var v='';document.querySelectorAll('input[name=website]').forEach
 
   /* ---------- Regiones ---------- */
   var REG=[
-    {n:"Arica y Parinacota",ev:[null, 0, 2, 2, null, 0, null],why:"Its municipal office serves people without recording their immigration status; the Delegation's referral has gone 310 days without an answer from SERMIG.",s:"Arica",i24:36188,i17:18015,g:100.9,p:14.9,dt:[122,96,103,406],dpr:["no","Referred to SERMIG after 19 business days"],gore:null,mun:[["Arica","35.592","Human Rights Office. 960 cases with foreign nationals (Jan–Oct 2023) and 335 (Jan–Jul 2024); records of Venezuelans fall from 460 to 50. Does not record immigration status"]],x:[],pend:["SERMIG has not answered the Delegation's referral (310 days)", "Series of residence permits and deportations, requested from SERMIG", "Regional Government, being consulted"]},
-    {n:"Tarapacá",ev:[0, 0, 1, 1, 0, 0, null],why:"It is the region with the highest share of immigrants, but the Regional Government has no initiatives and Iquique limits benefits to permanent residents.",s:"Tarapacá",i24:84935,i17:43646,g:94.6,p:23.2,dt:[597,488,358,1288],dpr:["no","Referred to SERMIG on 31 July"],gore:["no","No initiatives for migrants 2020–2025"],mun:[["Iquique","40.655","Benefits only for permanent residents"],["Alto Hospicio","37.628","No formal local assessment"]],x:["It is the region with the highest share in the country"],pend:["SERMIG has not answered the Delegation's referral (140 days)", "Series of residence permits and deportations, requested from SERMIG", "Iquique and Alto Hospicio: service figures, requested again"]},
-    {n:"Antofagasta",ev:[0, 1, 2, 0, null, 1, 0],why:"The Casa de la Diversidad serves many people but does not accept residence in process; the regional roundtable has only existed since 2026.",s:"Antofagasta",i24:124006,i17:62663,g:97.9,p:19.7,dt:[568,732,309,1311],dpr:["no","No recorded immigration coordination 2021–2025. It set up its Regional Migration Board in November 2026"],gore:["no","No initiatives funded by the FNDR"],mun:[["Antofagasta","76.793","Casa de la Diversidad. 1,138 foreign nationals served (2023–2026), 60% irregular. Does not accept a pending residence application"]],x:["Second region with the most immigrants in absolute numbers"],pend:["Delegation without a substantive answer", "Series of residence permits and deportations, requested from SERMIG", "Calama, being consulted"]},
-    {n:"Atacama",ev:[0, 1, null, null, null, 0, null],why:"No Regional Government initiatives; the Delegation referred everything and does not report the roundtables it takes part in.",s:"Atacama",i24:25167,i17:8798,g:186.1,p:null,dt:[112,136,114,592],dpr:["no","Referred everything to SERMIG; admits it took part in migration boards but does not report on them"],gore:["no","No initiatives, FNDR funds or studies for migrants 2020–2025"],mun:[],x:[],pend:["SERMIG has not yet answered the Delegation’s referral", "Copiapó, being consulted"]},
-    {n:"Coquimbo",ev:[1, 2, null, null, null, 1, null],why:"It created its Regional Migration Roundtable in 2026; the Regional Government does not provide details of its initiatives.",s:"Coquimbo",i24:44578,i17:14741,g:202.4,p:null,dt:[178,141,105,656],dpr:["mid","No acts on immigration 2021–2025; Regional Migration Board created in September 2026; passed the rest to SERMIG and the PDI"],gore:["mid","Says it funded 3 initiatives through competitive funds (2022 and 2025) but sent no details; its only study on migrants dates from 2020, funded by SUBDERE"],mun:[],x:[],pend:["Complaint before the Transparency Council over the Regional Government's studies", "La Serena and Ovalle, being consulted"]},
-    {n:"Valparaíso",ev:[null, 0, 3, 2, null, 0, null],why:"Its municipalities serve many people with irregular status; the Delegation referred the request.",s:"Valparaíso",i24:100655,i17:40166,g:150.6,p:null,dt:[575,473,472,1647],dpr:["no","Referred to SERMIG after 11 business days"],gore:null,mun:[["Valparaíso","13.223","More than 3,000 cases a year; 75% irregular (2020–21)"],["Viña del Mar","21.597","Two staff; 486 cases in 2025"],["Quillota","","Two professionals; 2,358 consultations in 2026 (1,623 in 2025). Accepts the pending-residence certificate"]],x:["Quillota: +330% immigrant population since 2017"],pend:["Series of residence permits and deportations, requested from SERMIG", "Regional Government, being consulted", "San Felipe, Los Andes, Villa Alemana and Quilpué, request pending"]},
-    {n:"Metropolitan",ev:[2, 1, 3, 3, 1, 1, 2],why:"It has the most municipal offices and communes that serve people regardless of status; the Regional Government spent 56% of what it approved for migrant initiatives, and Estación Central gives no benefits.",s:"RM",i24:964835,i17:486568,g:98.3,p:null,dt:[5573,5396,2020,55097],dpr:["no","Referred to SERMIG, even though it chairs the Regional Migration Board"],gore:["mid","10 initiatives 2020–2024: CLP 483 million approved, 56% spent"],mun:[["Santiago","176.956","66% irregular and 75% women among those served (2024)"],["Estación Central","69.328","Intercultural Office since 2015, with three staff and CLP 20.5 million in 2026. Gives guidance without requiring an ID card. For subsidies it prefers an ID card, or a social report"],["Independencia","51.908","Sello Migrante since 2016"],["Recoleta","34.009","35,398 foreigners registered for health care (2021)"],["Quilicura","27.310","Serves people regardless of immigration status; own assessment"],["San Miguel","39.266","Una persona a honorarios en su Programa Migrantes. Atenciones: de 724 (2022) a 2.253 (2025); 56% irregulares. Acepta el certificado de residencia en trámite"],["La Cisterna","","Immigration Office with two staff and CLP 22.2 million in 2025. No consultation records. No rule on the pending-residence certificate"]],x:["60% of the country’s immigrant population","San Miguel: +401%; Lampa: +359%. Las Condes: +0.2%"],pend:["Series of residence permits and deportations, requested from SERMIG", "Estación Central: service figures, requested again", "Lampa, La Cisterna and 8 more municipalities, being consulted"]},
-    {n:"O'Higgins",ev:[0, 0, null, null, null, 0, null],why:"No Regional Government project for migrants; the Delegation referred the request.",s:"O'Higgins",i24:49272,i17:13242,g:272.1,p:null,dt:[214,171,124,770],dpr:["no","Transferred to SERMIG after 18 working days"],gore:["no","No projects or agreements for migrants, 2020–2025"],mun:[["Rancagua","","Migration and Interculturality Office: CLP 51.6 million and 12,000 consultations in 2025"]],x:["Rancagua: +307%"],pend:["SERMIG has not yet answered the Delegation’s referral", "San Fernando and Pichilemu, request pending"]},
-    {n:"Maule",ev:[0, 0, 2, 1, 1, 0, 0],why:"Curicó and Talca have offices, but the Delegation says migration is not within its remit and Curicó requires a valid ID card.",s:"Maule",i24:42349,i17:10780,g:292.8,p:null,dt:[193,187,97,605],dpr:["no","Referred everything to SERMIG’s regional office: it argues that since May 2021 migration is no longer within its remit"],gore:["no","No initiatives for migrants 2020–2025"],mun:[["Curicó","10.601","Migration Affairs Office (2017). About 5,280 cases a year (2023–2025). Requires a valid ID card: does not accept a pending residence application"],["Talca","","Migration Office since 2022, with one staff member. 400 procedures in 2024 and 1,064 in 2025. Budget: from CLP 75.9 million (2022) to CLP 43.3 million (2025). Accepts the certificate of residence in process"]],x:["The fastest-growing region in the country","Curicó: +311%; Talca: +290%"],pend:["SERMIG has not yet answered the Delegation’s referral", "Linares and Constitución, being consulted"]},
-    {n:"Ñuble",ev:[0, 0, null, null, null, 0, null],why:"No Regional Government project for migrants; the Delegation referred the request without answering.",s:"Ñuble",i24:10934,i17:3736,g:192.7,p:2.1,dt:[51,58,26,169],dpr:["no","Transferred the request without answering it"],gore:["no","No initiatives for migrants 2020–2025"],mun:[],x:["Its immigrant population almost tripled between 2017 and 2024"],pend:["SERMIG has not yet answered the Delegation’s referral", "Series of residence permits and deportations, requested from SERMIG", "Chillán and Chillán Viejo, being consulted"]},
-    {n:"Biobío",ev:[2, 3, 2, 2, null, 1, null],why:"It is the only Delegation that coordinates trafficking and victim-assistance roundtables with SERMIG, and the Regional Government funded a study on migrant children.",s:"Biobío",i24:46933,i17:12144,g:286.5,p:null,dt:[240,198,185,888],dpr:["ok","Sits with SERMIG on the human trafficking and victim assistance boards. No figures"],gore:["mid","3 initiatives, including a study on migrant children; documents on a USB drive"],mun:[["Concepción","15.088","6,084 people served; 60% irregular"],["Talcahuano","4.512","One-person program; CLP 14.2 million in 2024"],["Hualpén","","No office or budget for migrants since 2024; requires a Chilean ID card for any social aid"]],x:["Hualpén: +396%; Talcahuano: +395%"],pend:["GORE documents only on a USB drive or by post: digital delivery requested", "Series of residence permits and deportations, requested from SERMIG", "Los Ángeles, Lota and Coronel, request pending"]},
-    {n:"La Araucanía",ev:[0, 0, null, null, null, 0, null],why:"No Regional Government project for migrants; the Delegation referred the request.",s:"Araucanía",i24:21077,i17:10674,g:97.5,p:2.1,dt:[73,62,72,265],dpr:["no","Referred to SERMIG after 7 business days"],gore:["no","No initiatives for migrants 2020–2025"],mun:[],x:[],pend:["SERMIG has not yet answered the Delegation’s referral", "Angol, Temuco, Villarrica and Pucón, being consulted"]},
-    {n:"Los Ríos",ev:[null, 0, null, null, null, 0, null],why:"Valdivia’s reply is still needed to assess it; the Regional Government has no information.",s:"Los Ríos",i24:7508,i17:3768,g:99.3,p:1.9,dt:[36,38,47,118],dpr:["no","Referred to the Regional Migration Directorate after 10 business days: says it does not chair a migration board"],gore:["no","Says it does not hold the information; referred it to the Delegation on the last day of the deadline"],mun:[],x:[],pend:["SERMIG has not yet answered the Delegation’s referral", "Valdivia, being consulted"]},
-    {n:"Los Lagos",ev:[null, null, 2, null, 0, null, null],why:"The answers of the Delegation and the Regional Government are missing to assess it.",s:"Los Lagos",i24:35285,i17:10034,g:251.7,p:null,dt:[178,170,75,525],dpr:null,gore:null,mun:[["Puerto Montt","18.588","Municipal Immigrant Office (since 2018). 3,357 cases in 2025; cases involving Haitians fell from 1,590 (2020) to 378. Does not provide social benefits"]],x:["Puerto Montt: from 3,595 to 18,588 immigrants (+417%)"],pend:["Presidential Delegation, being consulted", "Regional Government, being consulted", "Osorno, Frutillar, Puerto Varas, Ancud and Castro, being consulted"]},
-    {n:"Aysén",ev:[0, null, null, null, null, 2, null],why:"Municipal replies are still needed to assess it. The Delegation only created its Regional Migration Roundtable in November 2026.",s:"Aysén",i24:3931,i17:2083,g:88.7,p:null,dt:[17,13,4,62],dpr:["mid","No formal bodies between 2021 and October 2026; created the Regional Migration Roundtable on 17 Nov 2026, not yet convened. Referred the rest to SERMIG and the PDI"],gore:["no","No initiatives for migrants 2020–2025"],mun:[["Cochrane","","No office for migrants; in 2025 and 2026 its employment office served 4 foreign nationals and its children’s office, 3 families"]],x:[],pend:["Coyhaique, Cisnes and Chile Chico, request pending"]},
-    {n:"Magallanes",ev:[1, 0, 0, 0, 0, 1, 0],why:"Punta Arenas requires a valid ID card and does not record its services; of 295 deportations ordered, 48 were carried out.",s:"Magallanes",i24:10997,i17:4714,g:133.3,p:null,dt:[78,66,66,257],dpr:["no","Referred to SERMIG after 3 business days"],gore:["mid","1 initiative (2021); expense report under review"],mun:[["Punta Arenas","7.991","Benefits only with a valid ID card; no service records or coordination with SERMIG"],["Porvenir","553","No migrant office or case records. 560 foreigners in the Social Household Registry and 31 registered with the employment office since 2020. No coordination with SERMIG"],["Natales","2.338","Migration Office since August 2023, with the Migrant Seal. 1,712 consultations recorded in 2024 and about 250 in 2026; no record for 2025. 2,204 foreign nationals in the Social Household Registry"]],x:["295 deportations ordered and 48 carried out, 2022–2026","Permanent residence rejections: 18.2% in 2026","Naturalizations: from 28 (2021) to 4 (2025)","Sick leave certificates not accepted: 20% of Labor Directorate actions involving foreigners (national: 9%)","Punta Arenas has 72.7% of the region’s immigrants","Punta Arenas Court of Appeals: no immigration-related constitutional appeal upheld since 2024, in 158 decisions on the merits","Court-ordered expulsions: 15 between 2021 and June 2026, all at the Punta Arenas Court of Guarantees"],pend:["Asylum and admissibility times, requested from SERMIG"]}
+    {n:"Arica y Parinacota",why:"Its municipal office serves people without recording their immigration status; the Delegation's referral has gone 310 days without an answer from SERMIG.",s:"Arica",i24:36188,i17:18015,g:100.9,p:14.9,dt:[122,96,103,406],dpr:["no","Referred to SERMIG after 19 business days"],gore:null,mun:[["Arica","35.592","Human Rights Office. 960 cases with foreign nationals (Jan–Oct 2023) and 335 (Jan–Jul 2024). Does not record immigration status"]],x:[],pend:["SERMIG has not answered the Delegation's referral (310 days)", "Series of residence permits and deportations, requested from SERMIG", "Regional Government, being consulted"]},
+    {n:"Tarapacá",why:"It is the region with the highest share of immigrants, but the Regional Government has no initiatives and Iquique limits benefits to permanent residents.",s:"Tarapacá",i24:84935,i17:43646,g:94.6,p:23.2,dt:[597,488,358,1288],dpr:["no","Referred to SERMIG on 31 July"],gore:["no","No initiatives for migrants 2020–2025"],mun:[["Iquique","40.655","Benefits only for permanent residents"],["Alto Hospicio","37.628","No formal local assessment"]],x:["It is the region with the highest share in the country"],pend:["SERMIG has not answered the Delegation's referral (140 days)", "Series of residence permits and deportations, requested from SERMIG", "Iquique and Alto Hospicio: service figures, requested again"]},
+    {n:"Antofagasta",why:"The Casa de la Diversidad serves many people but does not accept residence in process; the regional roundtable has only existed since 2026.",s:"Antofagasta",i24:124006,i17:62663,g:97.9,p:19.7,dt:[568,732,309,1311],dpr:["no","No recorded immigration coordination 2021–2025. It set up its Regional Migration Board in November 2026"],gore:["no","No initiatives funded by the FNDR"],mun:[["Antofagasta","76.793","Casa de la Diversidad. 1,138 foreign nationals served (2023–2026). Does not accept a pending residence application"]],x:["Second region with the most immigrants in absolute numbers"],pend:["Delegation without a substantive answer", "Series of residence permits and deportations, requested from SERMIG", "Calama, being consulted"]},
+    {n:"Atacama",why:"No Regional Government initiatives; the Delegation referred everything and does not report the roundtables it takes part in.",s:"Atacama",i24:25167,i17:8798,g:186.1,p:null,dt:[112,136,114,592],dpr:["no","Referred everything to SERMIG; admits it took part in migration boards but does not report on them"],gore:["no","No initiatives, FNDR funds or studies for migrants 2020–2025"],mun:[],x:[],pend:["SERMIG has not yet answered the Delegation’s referral", "Copiapó, being consulted"]},
+    {n:"Coquimbo",why:"It created its Regional Migration Roundtable in 2026; the Regional Government does not provide details of its initiatives.",s:"Coquimbo",i24:44578,i17:14741,g:202.4,p:null,dt:[178,141,105,656],dpr:["mid","No acts on immigration 2021–2025; Regional Migration Board created in September 2026; passed the rest to SERMIG and the PDI"],gore:["mid","Says it funded 3 initiatives through competitive funds (2022 and 2025) but sent no details; its only study on migrants dates from 2020, funded by SUBDERE"],mun:[],x:[],pend:["Complaint before the Transparency Council over the Regional Government's studies", "La Serena and Ovalle, being consulted"]},
+    {n:"Valparaíso",why:"Valparaíso, Viña del Mar and Quillota have municipal teams for migrants; the Delegation referred the request.",s:"Valparaíso",i24:100655,i17:40166,g:150.6,p:null,dt:[575,473,472,1647],dpr:["no","Referred to SERMIG after 11 business days"],gore:null,mun:[["Valparaíso","13.223","More than 3,000 cases a year (2020–21)"],["Viña del Mar","21.597","Two staff; 486 cases in 2025"],["Quillota","","Two professionals; 2,358 consultations in 2026 (1,623 in 2025). Accepts the pending-residence certificate"]],x:["Quillota: +330% immigrant population since 2017"],pend:["Series of residence permits and deportations, requested from SERMIG", "Regional Government, being consulted", "San Felipe, Los Andes, Villa Alemana and Quilpué, request pending"]},
+    {n:"Metropolitan",why:"It has the most municipal offices and communes that serve people regardless of status; the Regional Government spent 56% of what it approved for migrant initiatives.",s:"RM",i24:964835,i17:486568,g:98.3,p:null,dt:[5573,5396,2020,55097],dpr:["no","Referred to SERMIG, even though it chairs the Regional Migration Board"],gore:["mid","10 initiatives 2020–2024: CLP 483 million approved, 56% spent"],mun:[["Santiago","176.956","Records the immigration status and profile of the people it serves (2024)"],["Estación Central","69.328","Intercultural Office since 2015, with three staff and CLP 20.5 million in 2026. Gives guidance without requiring an ID card. For subsidies it prefers an ID card, or a social report"],["Independencia","51.908","Sello Migrante since 2016"],["Recoleta","34.009","35,398 foreigners registered for health care (2021)"],["Quilicura","27.310","Serves people regardless of immigration status; own assessment"],["San Miguel","39.266","One contract staff member in its Migrants Program. Cases: from 724 (2022) to 2,253 (2025). Accepts the pending-residence certificate"],["La Cisterna","","Immigration Office with two staff and CLP 22.2 million in 2025. No consultation records. No rule on the pending-residence certificate"]],x:["60% of the country’s immigrant population","San Miguel: +401%; Lampa: +359%. Las Condes: +0.2%"],pend:["Series of residence permits and deportations, requested from SERMIG", "Estación Central: service figures, requested again", "Lampa, La Cisterna and 8 more municipalities, being consulted"]},
+    {n:"O'Higgins",why:"No Regional Government project for migrants; the Delegation referred the request.",s:"O'Higgins",i24:49272,i17:13242,g:272.1,p:null,dt:[214,171,124,770],dpr:["no","Transferred to SERMIG after 18 working days"],gore:["no","No projects or agreements for migrants, 2020–2025"],mun:[["Rancagua","","Migration and Interculturality Office: CLP 51.6 million and 12,000 consultations in 2025"]],x:["Rancagua: +307%"],pend:["SERMIG has not yet answered the Delegation’s referral", "San Fernando and Pichilemu, request pending"]},
+    {n:"Maule",why:"Curicó and Talca have offices, but the Delegation says migration is not within its remit and Curicó requires a valid ID card.",s:"Maule",i24:42349,i17:10780,g:292.8,p:null,dt:[193,187,97,605],dpr:["no","Referred everything to SERMIG’s regional office: it argues that since May 2021 migration is no longer within its remit"],gore:["no","No initiatives for migrants 2020–2025"],mun:[["Curicó","10.601","Migration Affairs Office (2017). About 5,280 cases a year (2023–2025). Requires a valid ID card: does not accept a pending residence application"],["Talca","","Migration Office since 2022, with one staff member. 400 procedures in 2024 and 1,064 in 2025. Budget: from CLP 75.9 million (2022) to CLP 43.3 million (2025). Accepts the certificate of residence in process"]],x:["The fastest-growing region in the country","Curicó: +311%; Talca: +290%"],pend:["SERMIG has not yet answered the Delegation’s referral", "Linares and Constitución, being consulted"]},
+    {n:"Ñuble",why:"No Regional Government project for migrants; the Delegation referred the request without answering.",s:"Ñuble",i24:10934,i17:3736,g:192.7,p:2.1,dt:[51,58,26,169],dpr:["no","Transferred the request without answering it"],gore:["no","No initiatives for migrants 2020–2025"],mun:[],x:["Its immigrant population almost tripled between 2017 and 2024"],pend:["SERMIG has not yet answered the Delegation’s referral", "Series of residence permits and deportations, requested from SERMIG", "Chillán and Chillán Viejo, being consulted"]},
+    {n:"Biobío",why:"It is the only Delegation that coordinates trafficking and victim-assistance roundtables with SERMIG, and the Regional Government funded a study on migrant children.",s:"Biobío",i24:46933,i17:12144,g:286.5,p:null,dt:[240,198,185,888],dpr:["ok","Sits with SERMIG on the human trafficking and victim assistance boards. No figures"],gore:["mid","3 initiatives, including a study on migrant children; documents on a USB drive"],mun:[["Concepción","15.088","6,084 people served"],["Talcahuano","4.512","One-person program; CLP 14.2 million in 2024"],["Hualpén","","No office or budget for migrants since 2024; requires a Chilean ID card for any social aid"]],x:["Hualpén: +396%; Talcahuano: +395%"],pend:["GORE documents only on a USB drive or by post: digital delivery requested", "Series of residence permits and deportations, requested from SERMIG", "Los Ángeles, Lota and Coronel, request pending"]},
+    {n:"La Araucanía",why:"No Regional Government project for migrants; the Delegation referred the request.",s:"Araucanía",i24:21077,i17:10674,g:97.5,p:2.1,dt:[73,62,72,265],dpr:["no","Referred to SERMIG after 7 business days"],gore:["no","No initiatives for migrants 2020–2025"],mun:[],x:[],pend:["SERMIG has not yet answered the Delegation’s referral", "Angol, Temuco, Villarrica and Pucón, being consulted"]},
+    {n:"Los Ríos",why:"Valdivia has not answered yet, and the Regional Government says it does not have the information.",s:"Los Ríos",i24:7508,i17:3768,g:99.3,p:1.9,dt:[36,38,47,118],dpr:["no","Referred to the Regional Migration Directorate after 10 business days: says it does not chair a migration board"],gore:["no","Says it does not hold the information; referred it to the Delegation on the last day of the deadline"],mun:[],x:[],pend:["SERMIG has not yet answered the Delegation’s referral", "Valdivia, being consulted"]},
+    {n:"Los Lagos",why:"The Delegation and the Regional Government have not answered yet; Puerto Montt has.",s:"Los Lagos",i24:35285,i17:10034,g:251.7,p:null,dt:[178,170,75,525],dpr:null,gore:null,mun:[["Puerto Montt","18.588","Municipal Immigrant Office (since 2018). 3,357 cases in 2025. Does not provide social benefits"]],x:["Puerto Montt: from 3,595 to 18,588 immigrants (+417%)"],pend:["Presidential Delegation, being consulted", "Regional Government, being consulted", "Osorno, Frutillar, Puerto Varas, Ancud and Castro, being consulted"]},
+    {n:"Aysén",why:"Cochrane has no office for migrants, and the Delegation only created its Regional Migration Roundtable in November 2026.",s:"Aysén",i24:3931,i17:2083,g:88.7,p:null,dt:[17,13,4,62],dpr:["mid","No formal bodies between 2021 and October 2026; created the Regional Migration Roundtable on 17 Nov 2026, not yet convened. Referred the rest to SERMIG and the PDI"],gore:["no","No initiatives for migrants 2020–2025"],mun:[["Cochrane","","No office for migrants; in 2025 and 2026 its employment office served 4 foreign nationals and its children’s office, 3 families"]],x:[],pend:["Coyhaique, Cisnes and Chile Chico, request pending"]},
+    {n:"Magallanes",why:"Punta Arenas requires a valid ID card and does not record its services; of 295 deportations ordered, 48 were carried out.",s:"Magallanes",i24:10997,i17:4714,g:133.3,p:null,dt:[78,66,66,257],dpr:["no","Referred to SERMIG after 3 business days"],gore:["mid","1 initiative (2021); expense report under review"],mun:[["Punta Arenas","7.991","Benefits only with a valid ID card; no service records or coordination with SERMIG"],["Porvenir","553","No migrant office or case records. 560 foreigners in the Social Household Registry and 31 registered with the employment office since 2020. No coordination with SERMIG"],["Natales","2.338","Migration Office since August 2023, with the Migrant Seal. 1,712 consultations recorded in 2024 and about 250 in 2026; no record for 2025. 2,204 foreign nationals in the Social Household Registry"]],x:["295 deportations ordered and 48 carried out, 2022–2026","Permanent residence rejections: 18.2% in 2026","Naturalizations: from 28 (2021) to 4 (2025)","Sick leave certificates not accepted: 20% of Labor Directorate actions involving foreigners (national: 9%)","Punta Arenas has 72.7% of the region’s immigrants","Court-ordered expulsions: 15 between 2021 and June 2026, all at the Punta Arenas Court of Guarantees"],pend:["Asylum and admissibility times, requested from SERMIG"]}
   ];
   function bin(g){return g<100?1:g<150?2:g<200?3:g<250?4:5;}
   function rankOf(r){var s=REG.slice().sort(function(a,b){return b.g-a.g;});return s.indexOf(r)+1;}
   var sel=15;
-  var DIMS="Planning|Prevention|Support|Inclusion|Benefits|Treatment|Compliance with the law".split("|");
-  function score(r){var v=r.ev.filter(function(x){return x!==null;});return v.length>=3?v.reduce(function(a,b){return a+b;},0)/v.length:null;}
-  function posOf(r){var s=score(r);if(s===null)return null;var ranked=REG.filter(function(x){return score(x)!==null;});return {pos:1+ranked.filter(function(x){return score(x)>s+1e-9;}).length,of:ranked.length};}
   function chipFor(st,label){var c=el("span","chip "+st,label);return c;}
   function enc(r,re){return r.pend.some(function(t){return /en consulta|being consulted/i.test(t)&&(!re||re.test(t));});}
   function renderStrip(){var s=document.getElementById("strip");if(!s)return;s.textContent="";
@@ -801,25 +869,21 @@ function hpv(){var v='';document.querySelectorAll('input[name=website]').forEach
       b.addEventListener("keydown",function(ev){if(ev.key==="ArrowDown"||ev.key==="ArrowRight"){sel=Math.min(REG.length-1,sel+1);renderStrip();renderPanel();s.children[sel].focus();ev.preventDefault();}if(ev.key==="ArrowUp"||ev.key==="ArrowLeft"){sel=Math.max(0,sel-1);renderStrip();renderPanel();s.children[sel].focus();ev.preventDefault();}});});
     var lg=document.getElementById("lg-strip");if(lg&&!lg.childNodes.length){[["less than +100%",1],["+100 to +149%",2],["+150 to +199%",3],["+200 to +249%",4],["+250% or more",5]].forEach(function(p){var sp=el("span",null,null,lg);var ii=el("i",null,null,sp);ii.style.background="var(--h"+p[1]+")";sp.appendChild(document.createTextNode(p[0]));});}
   }
-  function renderRank(){var o=document.getElementById("rank");if(!o)return;o.textContent="";REG.map(function(r,i){return {r:r,i:i,p:posOf(r)};}).filter(function(x){return x.p;}).sort(function(a,b){return a.p.pos-b.p.pos;}).forEach(function(x){var li=el("li",null,null,o);var bt=el("button",null,null,li);bt.type="button";el("b",null,x.p.pos+".",bt);bt.appendChild(document.createTextNode(x.r.n));bt.addEventListener("click",function(){sel=x.i;renderStrip();renderPanel();var pn=document.getElementById("rpanel");if(pn&&pn.scrollIntoView)pn.scrollIntoView({block:"nearest"});});});}
   function renderPanel(){var p=document.getElementById("rpanel");if(!p)return;var r=REG[sel];p.textContent="";
-    el("p","eyebrow","Region "+(sel+1)+" of 16, from north to south",p);el("h3",null,r.n,p);
+    el("p","eyebrow","Region "+(sel+1)+" of 16, from north to south",p);el("h3",null,r.n,p);el("p","lead",r.why,p);
     var st=el("div","pstats",null,p);
     var a=el("div",null,null,st);el("b",null,fmt(r.i24),a);el("span",null,"immigrants in 2024",a);
     var b=el("div",null,null,st);el("b",null,"+"+fmt(r.g,1)+"%",b);el("span",null,"growth since 2017 ("+fmt(r.i17)+")",b);
     var c=el("div",null,null,st);el("b",null,rankOf(r)+" of 16",c);el("span",null,"in growth among the regions",c);
-    el("p","ptitle","Work 2025 · procedures of foreign nationals before the Labor Directorate",p);
-    var g=el("div","dtgrid",null,p);[["Complaints",0],["Inspections",1],["Sanctioned matters",2],["Claims",3]].forEach(function(k){var d=el("div",null,null,g);el("b",null,fmt(r.dt[k[1]]),d);el("span",null,k[0],d);});
-    var lec=el("div","lect",null,p);var ps=posOf(r);el("p","ptitle","Anteros Legal's reading",lec);
-    el("p","lpos",ps?"Position {p} of {n} regions assessed".replace("{p}",ps.pos).replace("{n}",ps.of):"No position: answers missing",lec);el("p","lwhy",r.why,lec);
-    var dg=el("div","ldims",null,lec);DIMS.forEach(function(d,i){var row=el("div","ldim",null,dg);el("span","k",d,row);var v=r.ev[i];var bar=el("span","lbar",null,row);if(v===null){el("em",null,"no data",bar);}else{for(var j=0;j<3;j++){el("i",j<v?"on":null,null,bar);}}});
     el("p","ptitle","What the State answered here",p);
     var rows=el("div","rows",null,p);
     var r1=el("div","row",null,rows);el("span","k","Presidential Delegation",r1);var v1=el("span",null,null,r1);if(r.dpr){v1.appendChild(chipFor(r.dpr[0],r.dpr[0]==="ok"?"Answered":"No data"));v1.appendChild(document.createTextNode(r.dpr[1]));}else{v1.appendChild(chipFor("na",enc(r,/Delegaci|Delegati/)?"Under consultation":"Not consulted"));}
     var r2=el("div","row",null,rows);el("span","k","Regional Government",r2);var v2=el("span",null,null,r2);if(r.gore){v2.appendChild(chipFor(r.gore[0],r.gore[0]==="no"?"None":"Partial"));v2.appendChild(document.createTextNode(r.gore[1]));}else{v2.appendChild(chipFor("na",enc(r,/Gobierno Regional|Regional Government/)?"Under consultation":"Not consulted"));}
-    var r3=el("div","row",null,rows);el("span","k","Municipalities",r3);var v3=el("span",null,null,r3);if(r.mun.length){var ul=el("ul","facts",null,v3);ul.style.paddingLeft="16px";r.mun.forEach(function(m){var li=el("li",null,null,ul);var bb=el("b",null,m[0],li);bb.style.color="var(--ink)";li.appendChild(document.createTextNode((m[1]?" ("+m[1]+" inmigrantes)":"")+": "+m[2]));});}else{v3.appendChild(chipFor("na",enc(r,/^(?!(Gobierno Regional|Regional Government|Delegaci|Delegati|Presidential)).*,/)?"Under consultation":"Not consulted"));}
+    var r3=el("div","row",null,rows);el("span","k","Municipalities",r3);var v3=el("span",null,null,r3);if(r.mun.length){var ul=el("ul","facts",null,v3);ul.style.paddingLeft="16px";r.mun.forEach(function(m){var li=el("li",null,null,ul);var bb=el("b",null,m[0],li);bb.style.color="var(--ink)";li.appendChild(document.createTextNode((m[1]?" ("+m[1]+" immigrants)":"")+": "+m[2]));});}else{v3.appendChild(chipFor("na",enc(r,/^(?!(Gobierno Regional|Regional Government|Delegaci|Delegati|Presidential)).*,/)?"Under consultation":"Not consulted"));}
     var xs=(r.p?[fmt(r.p,1)+"% of the regional population was born abroad"]:[]).concat(r.x);
     if(xs.length){el("p","ptitle","Highlights",p);var ux=el("ul","facts",null,p);xs.forEach(function(t){el("li",null,t,ux);});}
+    el("p","ptitle","Work 2025 · procedures of foreign nationals before the Labor Directorate",p);
+    var g=el("div","dtgrid",null,p);[["Complaints",0],["Inspections",1],["Sanctioned matters",2],["Claims",3]].forEach(function(k){var d=el("div",null,null,g);el("b",null,fmt(r.dt[k[1]]),d);el("span",null,k[0],d);});
     if(r.pend.length){var pe=el("div","pend",null,p);el("p","ptitle","Pending",pe);var up=el("ul",null,null,pe);r.pend.forEach(function(t){el("li",null,t,up);});}
     var cta=el("div","pcta",null,p);el("span",null,"Is your case in "+r.n+"? Tell us about it.",cta);var a2=el("a","btn primary","Message us on WhatsApp",cta);a2.href=WA("Region: "+r.n+". I’d like my case reviewed.");a2.target="_blank";a2.rel="noopener";
   }
@@ -883,7 +947,7 @@ function hpv(){var v='';document.querySelectorAll('input[name=website]').forEach
     years.forEach(function(yr,i){var yy=m.t+i*(ch+2);var t=svgEl("text",{x:m.l-8,y:yy+ch/2+4,"text-anchor":"end"},svg);t.textContent=yr;data[yr].forEach(function(v,j){var xx=m.l+cw*j+1;if(v===null){svgEl("rect",{x:xx,y:yy,width:cw-2,height:ch,fill:"none",stroke:cssVar("--rule-soft"),"stroke-dasharray":"2 2"},svg);return;}var rc=svgEl("rect",{x:xx,y:yy,width:cw-2,height:ch,rx:2,fill:cols[b(v)]},svg);bindMark(rc,tip,c,function(){return [{value:fmt(v),label:"deportations ordered"}];},months[j]+" "+yr);});});
     legend("lg-heat",[{label:"0",color:cols[0]},{label:"1–4",color:cols[1]},{label:"5–9",color:cols[2]},{label:"10–19",color:cols[3]},{label:"20–29",color:cols[4]},{label:"30 or more",color:cols[5]},{label:"no data",color:"transparent",border:"1px dashed var(--rule)"}]);}
 
-  function drawAll(){try{renderStrip();renderPanel();renderRank();drawCity();drawPDI();drawExp();drawRej();drawNac();drawHeat();drawDT();}catch(e){if(window.console)console.error(e);}}
+  function drawAll(){try{renderStrip();renderPanel();drawCity();drawPDI();drawExp();drawRej();drawNac();drawHeat();drawDT();}catch(e){if(window.console)console.error(e);}}
   var lastW=0;function onResize(){var w=document.querySelector(".wrap").clientWidth;if(Math.abs(w-lastW)>2){lastW=w;drawAll();}}
   function carousel(){var tr=document.getElementById("svc-track");if(!tr)return;var n=tr.children.length,i=0,timer=null,cnt=document.getElementById("svc-count"),box=document.getElementById("svc-car");
     var still=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -896,7 +960,17 @@ function hpv(){var v='';document.querySelectorAll('input[name=website]').forEach
     var x0=null;tr.addEventListener("touchstart",function(e){x0=e.touches[0].clientX;stop();},{passive:true});tr.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null;start();});
     if(still&&still.addEventListener)still.addEventListener("change",function(){if(still.matches)stop();else start();});
     go(0);start();}
-  function boot(){lastW=document.querySelector(".wrap").clientWidth;drawAll();carousel();
+  function spy(){var nav=document.getElementById("toc");if(!nav||!("IntersectionObserver" in window))return;var links=[].slice.call(nav.querySelectorAll("a"));var map={};
+    links.forEach(function(a){var id=a.getAttribute("href").slice(1),sec=document.getElementById(id);if(sec)map[id]=a;});var cur=null;
+    function set(id){if(cur===id)return;cur=id;links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[id];if(!a)return;a.setAttribute("aria-current","true");
+      if(nav.scrollWidth>nav.clientWidth){var l=a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2;nav.scrollTo({left:Math.max(0,l),behavior:"smooth"});}}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)set(e.target.id);});},{rootMargin:["-40%","0px","-55%","0px"].join(" ")});
+    Object.keys(map).forEach(function(id){io.observe(document.getElementById(id));});}
+  function filters(){var bar=document.getElementById("of-filtros");if(!bar)return;var cards=[].slice.call(document.querySelectorAll("#oficios .ficha")),btns=[].slice.call(bar.querySelectorAll("button"));
+    function has(c,f){return f==="all"||(" "+c.getAttribute("data-cat")+" ").indexOf(" "+f+" ")>-1;}
+    btns.forEach(function(b){var f=b.getAttribute("data-f");b.setAttribute("data-n",cards.filter(function(c){return has(c,f);}).length);
+      b.addEventListener("click",function(){btns.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});cards.forEach(function(c){c.hidden=!has(c,f);});});});}
+  function boot(){lastW=document.querySelector(".wrap").clientWidth;drawAll();carousel();spy();filters();
     var cb=document.getElementById("copy-mail");if(cb)cb.addEventListener("click",function(){var t=document.getElementById("mail").textContent;function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById("mail"));var s=window.getSelection();s.removeAllRanges();s.addRange(r);cb.textContent="Select and copy";}
       try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){cb.textContent="Copied";},sel);}else{sel();}}catch(e){sel();}});}
   var of=document.getElementById("optin-form");if(of)of.addEventListener("submit",function(ev){ev.preventDefault();var em=document.getElementById("op-email").value.trim(),nm=document.getElementById("op-nombre").value.trim(),er=document.getElementById("op-err");

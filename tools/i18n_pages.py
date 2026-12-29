@@ -229,6 +229,7 @@ POST = {
         ('"Respondió"', '"Answered"'), ('"Cero"', '"None"'), ('"Parcial"', '"Partial"'),
         ('"Pendiente"', '"Pending"'), ('"Municipios"', '"Municipalities"'),
         ('" inmigrantes): "', '" immigrants): "'), ('" inmigrantes"', '" immigrants"'),
+        ('" inmigrantes)"', '" immigrants)"'),
         ('"Finiquitos"', '"Severance"'), ('"Renuncias"', '"Resignations"'), ('"Constancias"', '"Records"'),
         ('"Copiado"', '"Copied"'), ('"Enviando…"', '"Sending…"'),
         ('["+100 a +149%",2],["+150 a +199%",3],["+200 a +249%",4]', '["+100 to +149%",2],["+150 to +199%",3],["+200 to +249%",4]'),
