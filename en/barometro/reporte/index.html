@@ -456,5 +456,6 @@ new Chart(document.getElementById('c-rad'),{type:'radar',data:{labels:['Gastrono
 
 new Chart(document.getElementById('c-rtc'),{type:'bar',data:{labels:['2024','2025'],datasets:[{label:'% temporary residence permits decided in under 1 year',data:[61.1,79.6],backgroundColor:[GRIS,ROJO],borderRadius:4}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y+'%'}}},scales:{y:{beginAtZero:false,min:50,max:85,ticks:{callback:v=>v+'%'},grid:{color:'rgba(0,0,0,0.05)'}},x:{grid:{display:false}}}}});
 </script>
+<script src="../../../menu-movil.js" defer></script>
 </body>
 </html>
