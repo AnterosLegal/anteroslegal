@@ -55,6 +55,25 @@
   .diag-precio-bullets div::before{content:'·';color:var(--dorado);font-weight:bold;}
 
   /* TABS */
+  /* PRECIOS DE ENTRADA */
+  .precios{padding:4rem 7% 3.5rem;background:var(--marfil);border-bottom:1px solid var(--gris-claro);scroll-margin-top:80px;}
+  .precios-head{max-width:760px;margin-bottom:2rem;}
+  .precios-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.5rem;}
+  .precios-head h2 em{font-style:italic;color:var(--dorado);}
+  .precios-head p{color:var(--gris);font-size:0.92rem;line-height:1.7;}
+  .precios-lista{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem;border-top:1px solid var(--gris-claro);}
+  .precio-item{display:flex;justify-content:space-between;gap:1.5rem;align-items:flex-start;padding:1.15rem 0;border-bottom:1px solid var(--gris-claro);}
+  .precio-item h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;line-height:1.25;margin-bottom:0.25rem;}
+  .precio-item p{color:var(--gris);font-size:0.84rem;line-height:1.55;}
+  .precio-item.destacado h3{color:var(--dorado-oscuro);}
+  .precio-valor{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:0.45rem;}
+  .precio-valor b{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:500;white-space:nowrap;}
+  .precio-valor small{font-family:'DM Sans',sans-serif;font-size:0.75rem;color:var(--gris);margin-left:2px;}
+  .precio-valor a{font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--negro);text-decoration:none;border-bottom:1px solid var(--dorado);padding-bottom:1px;}
+  .precio-valor a:hover{color:var(--dorado-oscuro);}
+  .precios-nota{margin-top:1.6rem;font-size:0.88rem;color:var(--gris);}
+  .precios-nota a{color:var(--negro);}
+  @media(max-width:820px){.precios{padding:3rem 5%;}.precios-lista{grid-template-columns:1fr;}}
   .tabs-section{background:var(--blanco);}
   .tabs-intro{padding:3rem 7% 1rem;}
   .tabs-intro h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.4rem;}
@@ -266,6 +285,27 @@
   </div>
 </div>
 
+
+<!-- PRECIOS DE ENTRADA -->
+<section class="precios" id="precios">
+  <div class="precios-head">
+    <h2>Precios <em>de entrada</em></h2>
+    <p>Los servicios que más nos piden, con sus honorarios. Los aranceles que cobra el Estado se pagan aparte. Si son dos personas o más de la misma familia, 20% de descuento.</p>
+  </div>
+  <ul class="precios-lista">
+      <li class="precio-item destacado"><div><h3>Diagnóstico de demora</h3><p>Tu trámite lleva más de seis meses: revisamos en qué etapa está y qué vía conviene.</p></div><div class="precio-valor"><b>$30.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20el%20diagn%C3%B3stico%20de%20demora%20de%20mi%20tr%C3%A1mite%20%28%2430.000%29." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Consulta inicial</h3><p>30 minutos para revisar tu caso. Presencial, 60 minutos: $60.000.</p></div><div class="precio-valor"><b>$40.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20una%20consulta%20inicial." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Denuncia por demora administrativa</h3><p>O 3 cuotas de $40.000. Si después vas a recurso de protección, se descuenta completa.</p></div><div class="precio-valor"><b>$120.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa%20%28%24120.000%29." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Recurso de protección</h3><p>Partes con el 50% o en 3 cuotas sin interés.</p></div><div class="precio-valor"><b>$594.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20recurso%20de%20protecci%C3%B3n." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Defensa ante una expulsión</h3><p>Reclamación ante la Corte de Apelaciones. Los plazos corren desde la notificación.</p></div><div class="precio-valor"><b>$350.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20me%20notificaron%20una%20expulsi%C3%B3n%20y%20quiero%20revisar%20mi%20caso." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Regularización migratoria</h3><p>O 3 cuotas de $168.000. Acompañamiento hasta la resolución.</p></div><div class="precio-valor"><b>$504.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20regularizaci%C3%B3n%20migratoria." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Residencia temporal</h3><p>O 3 cuotas de $140.000. Dentro o fuera de Chile.</p></div><div class="precio-valor"><b>$420.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20residencia%20temporal." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Carta de nacionalización</h3><p>O 3 cuotas de $100.000. Con seguimiento hasta el decreto.</p></div><div class="precio-valor"><b>$300.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20carta%20de%20nacionalizaci%C3%B3n." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Diagnóstico Express para empresas</h3><p>Informe de tu personal extranjero en 48 horas.</p></div><div class="precio-valor"><b>$80.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Anteros Asesor para empresas</h3><p>Asesoría legal mensual: consultas, contratos y WhatsApp prioritario.</p></div><div class="precio-valor"><b>desde $80.000<small>/mes</small></b><a href="#tab-planes" onclick="switchTab('planes',document.querySelectorAll('.tab-btn')[4])">Ver planes</a></div></li>
+  </ul>
+  <p class="precios-nota">¿Tu caso no está aquí? <a href="https://wa.me/56948920125" target="_blank" rel="noopener">Escríbenos por WhatsApp al +56 9 4892 0125</a> y te decimos cuánto cuesta antes de empezar.</p>
+</section>
 
 <!-- TABS -->
 <div class="tabs-section">

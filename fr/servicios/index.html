@@ -55,6 +55,25 @@
   .diag-precio-bullets div::before{content:'·';color:var(--dorado);font-weight:bold;}
 
   /* TABS */
+  /* PRECIOS DE ENTRADA */
+  .precios{padding:4rem 7% 3.5rem;background:var(--marfil);border-bottom:1px solid var(--gris-claro);scroll-margin-top:80px;}
+  .precios-head{max-width:760px;margin-bottom:2rem;}
+  .precios-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.5rem;}
+  .precios-head h2 em{font-style:italic;color:var(--dorado);}
+  .precios-head p{color:var(--gris);font-size:0.92rem;line-height:1.7;}
+  .precios-lista{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem;border-top:1px solid var(--gris-claro);}
+  .precio-item{display:flex;justify-content:space-between;gap:1.5rem;align-items:flex-start;padding:1.15rem 0;border-bottom:1px solid var(--gris-claro);}
+  .precio-item h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;line-height:1.25;margin-bottom:0.25rem;}
+  .precio-item p{color:var(--gris);font-size:0.84rem;line-height:1.55;}
+  .precio-item.destacado h3{color:var(--dorado-oscuro);}
+  .precio-valor{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:0.45rem;}
+  .precio-valor b{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:500;white-space:nowrap;}
+  .precio-valor small{font-family:'DM Sans',sans-serif;font-size:0.75rem;color:var(--gris);margin-left:2px;}
+  .precio-valor a{font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--negro);text-decoration:none;border-bottom:1px solid var(--dorado);padding-bottom:1px;}
+  .precio-valor a:hover{color:var(--dorado-oscuro);}
+  .precios-nota{margin-top:1.6rem;font-size:0.88rem;color:var(--gris);}
+  .precios-nota a{color:var(--negro);}
+  @media(max-width:820px){.precios{padding:3rem 5%;}.precios-lista{grid-template-columns:1fr;}}
   .tabs-section{background:var(--blanco);}
   .tabs-intro{padding:3rem 7% 1rem;}
   .tabs-intro h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.4rem;}
@@ -266,6 +285,27 @@
   </div>
 </div>
 
+
+<!-- PRECIOS DE ENTRADA -->
+<section class="precios" id="precios">
+  <div class="precios-head">
+    <h2>Prix <em>d’entrée</em></h2>
+    <p>Les services les plus demandés, avec nos honoraires. Les frais perçus par l’État se paient à part. Deux personnes ou plus de la même famille : 20 % de réduction.</p>
+  </div>
+  <ul class="precios-lista">
+      <li class="precio-item destacado"><div><h3>Diagnostic du retard</h3><p>Votre démarche attend depuis plus de six mois : nous vérifions où elle en est et quelle voie convient.</p></div><div class="precio-valor"><b>30 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20le%20diagnostic%20du%20retard%20de%20ma%20d%C3%A9marche%20migratoire%20%2830%20000%20CLP%29." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Consultation initiale</h3><p>30 minutes pour examiner votre cas. En présentiel, 60 minutes : 60 000 CLP.</p></div><div class="precio-valor"><b>40 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20prendre%20une%20consultation%20initiale." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Plainte pour retard administratif</h3><p>Ou 3 versements de 40 000 CLP. Si vous allez ensuite au recours de protection, le montant est entièrement déduit.</p></div><div class="precio-valor"><b>120 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20plainte%20pour%20retard%20administratif%20%28120%20000%20CLP%29." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Recours de protection</h3><p>Commencez avec 50 % ou payez en 3 versements sans intérêts.</p></div><div class="precio-valor"><b>594 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20le%20recours%20de%20protection." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Défense contre une expulsion</h3><p>Réclamation devant la Cour d’appel. Les délais courent à partir de la notification.</p></div><div class="precio-valor"><b>350 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20on%20m%E2%80%99a%20notifi%C3%A9%20une%20expulsion%20et%20je%20voudrais%20faire%20examiner%20mon%20cas." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Régularisation migratoire</h3><p>Ou 3 versements de 168 000 CLP. Accompagnement jusqu’à la décision.</p></div><div class="precio-valor"><b>504 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20r%C3%A9gularisation%20migratoire." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Résidence temporaire</h3><p>Ou 3 versements de 140 000 CLP. Depuis le Chili ou l’étranger.</p></div><div class="precio-valor"><b>420 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20r%C3%A9sidence%20temporaire." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Lettre de naturalisation</h3><p>Ou 3 versements de 100 000 CLP. Avec suivi jusqu’au décret.</p></div><div class="precio-valor"><b>300 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20lettre%20de%20naturalisation." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Diagnostic Express pour entreprises</h3><p>Un rapport sur votre personnel étranger en 48 heures.</p></div><div class="precio-valor"><b>80 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20le%20Diagnostic%20Express%20de%20conformit%C3%A9%20migratoire%20pour%20mon%20entreprise." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Anteros Asesor pour entreprises</h3><p>Conseil juridique mensuel : consultations, contrats et WhatsApp prioritaire.</p></div><div class="precio-valor"><b>dès 80 000 CLP<small>/mois</small></b><a href="#tab-planes" onclick="switchTab('planes',document.querySelectorAll('.tab-btn')[4])">Voir les formules</a></div></li>
+  </ul>
+  <p class="precios-nota">Votre cas n’est pas ici ? <a href="https://wa.me/56948920125" target="_blank" rel="noopener">Écrivez-nous sur WhatsApp au +56 9 4892 0125</a> et nous vous dirons le prix avant de commencer.</p>
+</section>
 
 <!-- TABS -->
 <div class="tabs-section">
