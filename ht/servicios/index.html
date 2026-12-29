@@ -3,10 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sèvis jiridik | Anteros Legal</title>
+<title>Konsèy imigrasyon nan Chili ak demach nan Venezyela: sèvis ak pri · Anteros Legal</title>
 <link rel="canonical" href="https://anteroslegal.cl/ht/servicios/">
-<meta name="description" content="Sèvis jiridik Anteros Legal: regilarizasyon, defans kont ekspilsyon, konsèy sou travay pou travayè, konfòmite pou antrepriz ak Anteros Asesor — konsèy legal chak mwa.">
+<meta name="description" content="Rezidans, natiralizasyon, defans kont ekspilsyon ak demach ki bloke nan SERMIG; demach nan Venezyela san vwayaje ak konfòmite pou antrepriz. Randevou sou entènèt: 30 000 CLP.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Konsèy imigrasyon nan Chili ak demach nan Venezyela: sèvis ak pri · Anteros Legal">
+<meta property="og:description" content="Rezidans, natiralizasyon, defans kont ekspilsyon ak demach ki bloke nan SERMIG; demach nan Venezyela san vwayaje ak konfòmite pou antrepriz. Randevou sou entènèt: 30 000 CLP.">
+<meta property="og:url" content="https://anteroslegal.cl/ht/servicios/">
+<meta property="og:image" content="https://anteroslegal.cl/images/logo.jpg">
+<meta property="og:site_name" content="Anteros Legal">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{--negro:#0a0a0a;--marfil:#f5f0e8;--dorado:#b8963e;--dorado-oscuro:#8a6f2d;--gris:#5a5a5a;--gris-claro:#e8e4dc;--blanco:#fafaf7;--verde:#2d5a3d;--verde-claro:#e8f0eb;}
@@ -364,14 +371,352 @@
     :root{--navh:88px;}
     .hero{padding:calc(var(--navh) + 2.5rem) 5% 2.5rem;}
     .precios{padding:3rem 5%;}
-    .citas,.precios-grupos{grid-template-columns:1fr;}
+    .citas,.precios-grupos{grid-template-columns:minmax(0,1fr);}
+    .precio-item>div:first-child{min-width:0;overflow-wrap:anywhere;}
+    .footer-links{flex-wrap:wrap;gap:0.6rem 1.2rem;}
     .tabs-intro{padding:3rem 5% 1rem;}
     .tabs-nav{padding:0.5rem 5%;}
     .tab-panel,#tab-planes.active{padding:2rem 5% 3.5rem;}
     #denuncia-demora{padding:1.6rem 1.2rem;}
     .pasos{grid-template-columns:1fr;}
   }
+
+  /* ===== Buscadores y celular (dic-2026) ===== */
+  .nav-logo-text{white-space:nowrap;}
+  .nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:0.4rem;background:none;border:1px solid var(--linea);border-radius:8px;cursor:pointer;padding:0 11px;}
+  .nav-toggle span{display:block;height:1.5px;background:var(--negro);transition:transform .2s,opacity .2s;}
+  nav.nav-abierto .nav-toggle span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+  nav.nav-abierto .nav-toggle span:nth-child(2){opacity:0;}
+  nav.nav-abierto .nav-toggle span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+  .faq{padding:4.5rem 7%;background:var(--marfil);}
+  .faq-inner{max-width:860px;}
+  .faq h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:300;margin-bottom:1.4rem;}
+  .faq h2 em{font-style:italic;color:var(--dorado);}
+  .faq details{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);margin-bottom:0.6rem;}
+  .faq summary{cursor:pointer;list-style:none;padding:1.05rem 3rem 1.05rem 1.3rem;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;line-height:1.3;position:relative;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-family:'DM Sans',sans-serif;font-size:1.3rem;color:var(--dorado);}
+  .faq details[open] summary::after{content:"–";}
+  .faq details p{padding:0 1.3rem 1.2rem;color:var(--gris);font-size:0.92rem;line-height:1.7;}
+  .barra-movil{display:none;}
+  @media(max-width:900px){
+    nav{padding:0.7rem 4%;flex-wrap:nowrap;gap:0.5rem;}
+    .nav-logo img{height:30px;}
+    .nav-logo-text{font-size:1.05rem;}
+    .lang-mini{margin-left:auto;}
+    .nav-toggle{display:flex;order:3;flex:0 0 auto;}
+    nav .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--blanco);border-bottom:1px solid var(--linea);box-shadow:0 18px 30px -20px rgba(0,0,0,0.35);padding:0.4rem 5% 1rem;}
+    nav.nav-abierto .nav-links{display:flex;}
+    nav .nav-links li a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--linea);font-size:0.9rem;}
+    nav .nav-links li:last-child a{border-bottom:0;justify-content:center;margin-top:0.8rem;border-radius:999px;}
+    :root{--navh:68px;}
+    .hero h1{font-size:clamp(2rem,8.5vw,2.6rem);}
+    .hero h1 br{display:none;}
+    .hero-atajos{gap:0.45rem;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%;}
+    .hero-content{min-width:0;width:100%;}
+    .hero-atajos::-webkit-scrollbar{display:none;}
+    .hero-atajos a{flex:0 0 auto;}
+    .hero-atajos a{border:1px solid rgba(245,240,232,0.22);border-radius:999px;padding:0.5rem 0.85rem;}
+    .btn-oro,.btn-linea{min-height:48px;justify-content:center;}
+    .tab-btn{min-height:42px;}
+    .precio-valor a{display:inline-block;padding:0.7rem 0 0.35rem;}
+    .hero-atajos a{padding:0.62rem 0.95rem;}
+    .servicio-card .btn-contratar{display:inline-flex;align-items:center;min-height:44px;}
+    .cita-btn{min-height:44px;display:inline-flex;align-items:center;}
+    .faq{padding:3rem 5%;}
+    .faq summary{font-size:1.1rem;}
+    .barra-movil{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:120;gap:0.5rem;padding:0.6rem 4% calc(0.6rem + env(safe-area-inset-bottom));background:rgba(250,250,247,0.97);backdrop-filter:blur(10px);border-top:1px solid var(--linea);}
+    .barra-movil a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;text-decoration:none;font-size:0.86rem;font-weight:500;text-align:center;line-height:1.2;padding:0 0.8rem;}
+    .bm-cita{background:var(--dorado);color:var(--negro);}
+    .bm-wa{background:var(--negro);color:var(--marfil);flex:0 0 38%!important;}
+    body{padding-bottom:70px;}
+  }
 </style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://anteroslegal.cl/servicios/#pagina",
+   "url": "https://anteroslegal.cl/servicios/",
+   "name": "Konsèy imigrasyon nan Chili ak demach nan Venezyela: sèvis ak pri · Anteros Legal",
+   "description": "Rezidans, natiralizasyon, defans kont ekspilsyon ak demach ki bloke nan SERMIG; demach nan Venezyela san vwayaje ak konfòmite pou antrepriz. Randevou sou entènèt: 30 000 CLP.",
+   "about": {
+    "@id": "https://anteroslegal.cl/#firma"
+   },
+   "breadcrumb": {
+    "@id": "https://anteroslegal.cl/servicios/#migas"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://anteroslegal.cl/servicios/#migas",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Anteros Legal",
+     "item": "https://anteroslegal.cl/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Sèvis ak pri",
+     "item": "https://anteroslegal.cl/servicios/"
+    }
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://anteroslegal.cl/#firma",
+   "name": "Anteros Legal",
+   "url": "https://anteroslegal.cl/",
+   "telephone": "+56948920125",
+   "image": "https://anteroslegal.cl/images/logo.jpg",
+   "priceRange": "$$",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Chile"
+    },
+    {
+     "@type": "Country",
+     "name": "Venezuela"
+    },
+    {
+     "@type": "City",
+     "name": "Punta Arenas"
+    },
+    {
+     "@type": "City",
+     "name": "Santiago"
+    }
+   ],
+   "knowsAbout": [
+    "Konsèy imigrasyon nan Chili",
+    "Rezidans tanporè",
+    "Rezidans definitif",
+    "Natiralizasyon chilyen",
+    "Defans kont ekspilsyon",
+    "Rekou pwoteksyon",
+    "Konsèy sou travay",
+    "Konfòmite imigrasyon",
+    "Demach nan Venezyela depi Chili"
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Sèvis ak pri",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "price": "30000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Randevou sou entènèt",
+       "description": "30 minit sou entènèt. Nou gade ka ou e nou di w ki chemen ki pi bon ak konbyen li koute.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "60000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Randevou an prezans",
+       "description": "60 minit, nan Punta Arenas oswa nan Santiago, ak dokiman ou yo nan men w.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "504000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Regilarizasyon imigrasyon",
+       "description": "Oswa 3 vèsman 168 000 CLP. Akonpayman jiska desizyon an.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "420000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Rezidans tanporè",
+       "description": "Oswa 3 vèsman 140 000 CLP. Andedan oswa deyò Chili.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "300000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Lèt natiralizasyon",
+       "description": "Oswa 3 vèsman 100 000 CLP. Ak swivi jiska dekrè a.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "120000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Denonsyasyon pou reta administratif",
+       "description": "Oswa 3 vèsman 40 000 CLP. Si apre sa ou ale nan rekou pwoteksyon, nou retire tout montan an.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "594000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Rekou pwoteksyon",
+       "description": "Kòmanse ak 50% oswa peye an 3 vèsman san enterè.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "350000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Defans kont yon ekspilsyon",
+       "description": "Reklamasyon devan Kou Apèl la. Delè yo kouri depi notifikasyon an.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "80000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Dyagnostik Express pou antrepriz",
+       "description": "Yon rapò sou anplwaye etranje ou yo nan 48 èdtan.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "80000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Anteros Asesor pou antrepriz",
+       "description": "Konsèy legal chak mwa: konsiltasyon, kontra ak WhatsApp priyorite.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://anteroslegal.cl/servicios/#preguntas",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Konbyen yon konsèy imigrasyon koute?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Premye randevou sou entènèt la, 30 minit, koute 30 000 CLP, e randevou an prezans lan, 60 minit nan Punta Arenas oswa Santiago, 60 000 CLP. Nou gade ka ou e nou di w ki chemen ki pi bon ak konbyen li koute anvan nou kòmanse."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Konbyen rezidans tanporè ak natiralizasyon chilyen koute?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rezidans tanporè koute 420 000 CLP e lèt natiralizasyon an 300 000 CLP; ou ka peye toude an 3 vèsman san enterè. Regilarizasyon imigrasyon koute 504 000 CLP. Frè Leta pran yo peye apa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kisa pou m fè si demach mwen nan SERMIG gen plis pase sis mwa l ap tann?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Premye etap la se denonsyasyon pou reta administratif atik 64 Lwa 19.880 la, ki koute 120 000 CLP. Si otorite a pa reponn, apre sa gen rekou pwoteksyon an ak reklamasyon anvan an deja pwouve, jan Lakou Siprèm nan mande depi novanm 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kisa pou m fè si yo notifye m yon ekspilsyon?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ekri nou touswit sou WhatsApp nan +56 9 4892 0125: delè pou reklame devan Kou Apèl la kouri depi notifikasyon an. Defans kont yon ekspilsyon koute 350 000 CLP."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Èske nou ka fè demach mwen nan Venezyela san mwen pa vwayaje?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wi. Prokirasyon, divòs, eritaj, ak ak dosye ki apostiye, paspò ak filyasyon pou fanmi LGBTI, avèk José Manuel Simons, avoka nan Venezyela, ak yon avoka kolaboratè nan Caracas. Nou bay pri chak demach nan premye randevou a."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Èske nou travay andeyò Punta Arenas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wi. Nou resevwa moun ak randevou nan Punta Arenas ak Santiago, e sou entènèt nan tout Chili, Venezyela ak Amerik Latin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kijan pou m konnen si antrepriz mwen respekte lalwa lè l anplwaye etranje?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Avèk Dyagnostik Express la, ki koute 80 000 CLP: nou gade sitiyasyon imigrasyon anplwaye etranje ou yo e nan 48 èdtan travay nou ba w yon rapò sou sa pou korije anvan yon enspeksyon."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 
 <!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/servicios/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/servicios/"><link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/servicios/"><link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/servicios/"><link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/servicios/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/servicios/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
 </head>
@@ -381,7 +726,8 @@
     <img src="../../images/logo.jpg" alt="Anteros Legal" onerror="this.style.display='none'">
     <span class="nav-logo-text">Anteros Legal</span>
   </a>
-  <ul class="nav-links">
+  <button class="nav-toggle" type="button" aria-label="Louvri meni an" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="menu-principal">
     <li><a href="../">Akèy</a></li>
     <li><a href="../../la-firma/">Kabinè a (ES)</a></li>
     <li><a href="./">Sèvis</a></li>
@@ -396,9 +742,9 @@
 <!-- HERO -->
 <div class="hero">
   <div class="hero-content">
-    <div class="hero-label">Domèn travay nou</div>
-    <h1>Solisyon jiridik<br>pou chak <em>etap</em></h1>
-    <p>Pou moun, fanmi ak antrepriz. Nan Punta Arenas, nan Santiago ak a distans.</p>
+    <div class="hero-label">Sèvis ak pri</div>
+    <h1>Konsèy imigrasyon nan Chili<br>ak demach nan <em>Venezyela</em></h1>
+    <p>Rezidans, natiralizasyon, defans kont ekspilsyon, konsèy sou travay ak antrepriz. Nan Punta Arenas, nan Santiago ak sou entènèt nan tout Chili.</p>
     <div class="hero-acciones">
       <a class="btn-oro" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Pran randevou sou entènèt</a> <a class="btn-linea" href="https://wa.me/56948920125" target="_blank" rel="noopener">Ekri nou sou WhatsApp</a>
     </div>
@@ -411,7 +757,7 @@
 <!-- PRECIOS DE ENTRADA -->
 <section class="precios" id="precios">
   <div class="precios-head">
-    <h2>Pri <em>pou kòmanse</em></h2>
+    <h2>Konbyen li koute: <em>pri pou kòmanse</em></h2>
     <p>Sèvis moun mande nou plis yo, ak onorè nou. Frè Leta pran yo peye apa. De moun oswa plis nan menm fanmi an jwenn 20% rabè.</p>
   </div>
   <div class="citas">
@@ -458,7 +804,7 @@
 <!-- TABS -->
 <div class="tabs-section">
   <div class="tabs-intro">
-    <h2>Domèn <em>travay nou</em></h2>
+    <h2>Sèvis legal <em>pa domèn</em></h2>
     <p>Chwazi ka ou. Si w pa konnen ki kote pou kòmanse, ekri nou.</p>
   </div>
   <div class="tabs-nav">
@@ -474,7 +820,7 @@
   <div class="tab-panel active" id="tab-personas">
     <p class="cita-franja">Premye randevou: sou entènèt 30 000 CLP · an prezans 60 000 CLP. <a href="#precios">Gade pri yo</a></p>
     <div class="panel-intro">
-      <h2>Pou <em>moun ak fanmi</em></h2>
+      <h2>Demach imigrasyon <em>pou moun ak fanmi</em></h2>
       <p>Rezidans, reyinifikasyon fanmi ak natiralizasyon nan Chili, jiskaske desizyon an soti.</p>
     </div>
     <div class="servicios-grid">
@@ -487,7 +833,7 @@
     </div>
     <div class="grupo-sep"></div>
     <div class="panel-intro">
-      <h2>Defans &amp; <em>Ijans</em></h2>
+      <h2>Defans kont ekspilsyon <em>ak ijans</em></h2>
       <p>Lè tan an ap kouri kont ou.</p>
     </div>
     <div class="servicios-grid">
@@ -501,7 +847,7 @@
 
     <div class="grupo-sep"></div>
     <div class="panel-intro" id="laboral">
-      <h2>Travay &amp; <em>Dwa Travayè</em></h2>
+      <h2>Konsèy sou travay <em>pou travayè yo</em></h2>
       <p>Konsèy sou travay pou travayèz ak travayè, avèk oswa san viza ki valab: revokasyon, demisyon, peman final ak kotizasyon.</p>
     </div>
     <div class="servicios-grid">
@@ -549,7 +895,7 @@
   <div class="tab-panel" id="tab-empresas">
     <p class="cita-franja">Premye randevou: sou entènèt 30 000 CLP · an prezans 60 000 CLP. <a href="#precios">Gade pri yo</a></p>
     <div class="panel-intro">
-      <h2>Pou <em>antrepriz ak ti antrepriz</em></h2>
+      <h2>Antrepriz: <em>konfòmite imigrasyon ak sosyete</em></h2>
       <p>Sosyete, patant, etid tit pwopriyete, konfòmite imigrasyon ak viza. Sa ki bezwen siyati, se yon avoka ki gen lisans nan Chili nan rezo nou ki siyen l.</p>
     </div>
     <div class="servicios-grid">
@@ -569,7 +915,7 @@
   <div class="tab-panel" id="tab-venezuela">
     <p class="cita-franja">Premye randevou: sou entènèt 30 000 CLP · an prezans 60 000 CLP. <a href="#precios">Gade pri yo</a></p>
     <div class="panel-intro" id="venezuela">
-      <h2>Venezyela <em>soti Chili</em></h2>
+      <h2>Demach nan Venezyela <em>depi Chili</em></h2>
       <p>Demach ou nan Venezyela, san vwayaje. Dwa venezyelyen ak José Manuel Simons, avoka nan Venezyela, ak yon avoka kolaboratè nan Karakas.</p>
     </div>
     <div class="servicios-grid">
@@ -590,7 +936,7 @@
   <div class="tab-panel" id="tab-latam">
     <p class="cita-franja">Premye randevou: sou entènèt 30 000 CLP · an prezans 60 000 CLP. <a href="#precios">Gade pri yo</a></p>
     <div class="panel-intro">
-      <h2>Amerik Latin <em>a distans</em></h2>
+      <h2>Vin viv Chili <em>depi Amerik Latin</em></h2>
       <p>Pou moun Amerik Latin ki vle vin Chili: nou kòmanse anvan ou vwayaje.</p>
     </div>
     <div class="servicios-grid">
@@ -611,7 +957,7 @@
       <!-- Expediente Migratorio 2026 (GRATIS, acceso libre) -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/expediente-2026.jpg" alt="Expediente Migratorio 2026: 295 lòd ekspilsyon nan Magallanes, sèlman 48 egzekite" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/expediente-2026.jpg" alt="Expediente Migratorio 2026: 295 lòd ekspilsyon nan Magallanes, sèlman 48 egzekite" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Nouvo</span>
         </div>
         <div class="producto-body">
@@ -627,7 +973,7 @@
       <!-- Barómetro Emprendedor 2026 (GRATIS) -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Gratis</span>
         </div>
         <div class="producto-body">
@@ -659,7 +1005,7 @@
       <!-- Producto 1 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/recursos.jpg" alt="Gid resous pou migran nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/recursos.jpg" alt="Gid resous pou migran nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Ebook</span>
         </div>
         <div class="producto-body">
@@ -675,7 +1021,7 @@
       <!-- Producto 2 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/salud.jpg" alt="Gid sistèm sante nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/salud.jpg" alt="Gid sistèm sante nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Ebook</span>
         </div>
         <div class="producto-body">
@@ -691,7 +1037,7 @@
       <!-- Producto 3 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/trabajadores.jpg" alt="Manyèl dwa travayè etranje" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/trabajadores.jpg" alt="Manyèl dwa travayè etranje" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Manyèl</span>
         </div>
         <div class="producto-body">
@@ -707,7 +1053,7 @@
       <!-- Producto 4 -->
       <div class="producto-card producto-card--destacado">
         <div class="producto-img-wrap">
-          <img src="../../images/invertir.jpg" alt="Gid pou envesti nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/invertir.jpg" alt="Gid pou envesti nan Chili" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Premium</span>
         </div>
         <div class="producto-body">
@@ -812,6 +1158,20 @@
   </div>
 </div>
 
+<!-- PREGUNTAS FRECUENTES -->
+<section class="faq" id="preguntas">
+  <div class="faq-inner">
+    <h2>Kesyon <em>moun poze souvan</em></h2>
+    <details><summary>Konbyen yon konsèy imigrasyon koute?</summary><p>Premye randevou sou entènèt la, 30 minit, koute 30 000 CLP, e randevou an prezans lan, 60 minit nan Punta Arenas oswa Santiago, 60 000 CLP. Nou gade ka ou e nou di w ki chemen ki pi bon ak konbyen li koute anvan nou kòmanse.</p></details>
+    <details><summary>Konbyen rezidans tanporè ak natiralizasyon chilyen koute?</summary><p>Rezidans tanporè koute 420 000 CLP e lèt natiralizasyon an 300 000 CLP; ou ka peye toude an 3 vèsman san enterè. Regilarizasyon imigrasyon koute 504 000 CLP. Frè Leta pran yo peye apa.</p></details>
+    <details><summary>Kisa pou m fè si demach mwen nan SERMIG gen plis pase sis mwa l ap tann?</summary><p>Premye etap la se denonsyasyon pou reta administratif atik 64 Lwa 19.880 la, ki koute 120 000 CLP. Si otorite a pa reponn, apre sa gen rekou pwoteksyon an ak reklamasyon anvan an deja pwouve, jan Lakou Siprèm nan mande depi novanm 2026.</p></details>
+    <details><summary>Kisa pou m fè si yo notifye m yon ekspilsyon?</summary><p>Ekri nou touswit sou WhatsApp nan +56 9 4892 0125: delè pou reklame devan Kou Apèl la kouri depi notifikasyon an. Defans kont yon ekspilsyon koute 350 000 CLP.</p></details>
+    <details><summary>Èske nou ka fè demach mwen nan Venezyela san mwen pa vwayaje?</summary><p>Wi. Prokirasyon, divòs, eritaj, ak ak dosye ki apostiye, paspò ak filyasyon pou fanmi LGBTI, avèk José Manuel Simons, avoka nan Venezyela, ak yon avoka kolaboratè nan Caracas. Nou bay pri chak demach nan premye randevou a.</p></details>
+    <details><summary>Èske nou travay andeyò Punta Arenas?</summary><p>Wi. Nou resevwa moun ak randevou nan Punta Arenas ak Santiago, e sou entènèt nan tout Chili, Venezyela ak Amerik Latin.</p></details>
+    <details><summary>Kijan pou m konnen si antrepriz mwen respekte lalwa lè l anplwaye etranje?</summary><p>Avèk Dyagnostik Express la, ki koute 80 000 CLP: nou gade sitiyasyon imigrasyon anplwaye etranje ou yo e nan 48 èdtan travay nou ba w yon rapò sou sa pou korije anvan yon enspeksyon.</p></details>
+  </div>
+</section>
+
 <!-- CTA -->
 <div class="cta">
   <div class="cta-inner">
@@ -822,6 +1182,8 @@
     <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-dark" target="_blank">Ann pale →</a>
   </div>
 </div>
+
+<div class="barra-movil" role="navigation" aria-label="Kontak rapid"><a class="bm-cita" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Randevou · 30 000 CLP</a><a class="bm-wa" href="https://wa.me/56948920125" target="_blank" rel="noopener">WhatsApp</a></div>
 
 <footer>
   <span>© 2026 Anteros Legal SpA</span>
@@ -852,6 +1214,16 @@ function irA() {
 }
 irA();
 window.addEventListener('hashchange', irA);
+(function () {
+  var nav = document.querySelector('nav'), b = document.querySelector('.nav-toggle');
+  if (!nav || !b) return;
+  function cerrar() { nav.classList.remove('nav-abierto'); b.setAttribute('aria-expanded', 'false'); }
+  b.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('nav-abierto');
+    b.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+  });
+  nav.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', cerrar); });
+})();
 </script>
 </body>
 </html>

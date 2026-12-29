@@ -3,10 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Servicios Legales | Anteros Legal</title>
+<title>Asesoría migratoria en Chile y trámites en Venezuela: servicios y precios · Anteros Legal</title>
 <link rel="canonical" href="https://anteroslegal.cl/servicios/">
-<meta name="description" content="Servicios jurídicos de Anteros Legal: regularización, defensa ante expulsión, asesoría laboral para trabajadores, compliance empresarial y Anteros Asesor — asesoría legal continua mensual.">
+<meta name="description" content="Residencias, nacionalización, defensa ante expulsión y trámites detenidos en el SERMIG; trámites en Venezuela sin viajar y compliance para empresas. Cita online: $30.000.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Asesoría migratoria en Chile y trámites en Venezuela: servicios y precios · Anteros Legal">
+<meta property="og:description" content="Residencias, nacionalización, defensa ante expulsión y trámites detenidos en el SERMIG; trámites en Venezuela sin viajar y compliance para empresas. Cita online: $30.000.">
+<meta property="og:url" content="https://anteroslegal.cl/servicios/">
+<meta property="og:image" content="https://anteroslegal.cl/images/logo.jpg">
+<meta property="og:site_name" content="Anteros Legal">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{--negro:#0a0a0a;--marfil:#f5f0e8;--dorado:#b8963e;--dorado-oscuro:#8a6f2d;--gris:#5a5a5a;--gris-claro:#e8e4dc;--blanco:#fafaf7;--verde:#2d5a3d;--verde-claro:#e8f0eb;}
@@ -364,14 +371,352 @@
     :root{--navh:88px;}
     .hero{padding:calc(var(--navh) + 2.5rem) 5% 2.5rem;}
     .precios{padding:3rem 5%;}
-    .citas,.precios-grupos{grid-template-columns:1fr;}
+    .citas,.precios-grupos{grid-template-columns:minmax(0,1fr);}
+    .precio-item>div:first-child{min-width:0;overflow-wrap:anywhere;}
+    .footer-links{flex-wrap:wrap;gap:0.6rem 1.2rem;}
     .tabs-intro{padding:3rem 5% 1rem;}
     .tabs-nav{padding:0.5rem 5%;}
     .tab-panel,#tab-planes.active{padding:2rem 5% 3.5rem;}
     #denuncia-demora{padding:1.6rem 1.2rem;}
     .pasos{grid-template-columns:1fr;}
   }
+
+  /* ===== Buscadores y celular (dic-2026) ===== */
+  .nav-logo-text{white-space:nowrap;}
+  .nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:0.4rem;background:none;border:1px solid var(--linea);border-radius:8px;cursor:pointer;padding:0 11px;}
+  .nav-toggle span{display:block;height:1.5px;background:var(--negro);transition:transform .2s,opacity .2s;}
+  nav.nav-abierto .nav-toggle span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+  nav.nav-abierto .nav-toggle span:nth-child(2){opacity:0;}
+  nav.nav-abierto .nav-toggle span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+  .faq{padding:4.5rem 7%;background:var(--marfil);}
+  .faq-inner{max-width:860px;}
+  .faq h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:300;margin-bottom:1.4rem;}
+  .faq h2 em{font-style:italic;color:var(--dorado);}
+  .faq details{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);margin-bottom:0.6rem;}
+  .faq summary{cursor:pointer;list-style:none;padding:1.05rem 3rem 1.05rem 1.3rem;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;line-height:1.3;position:relative;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-family:'DM Sans',sans-serif;font-size:1.3rem;color:var(--dorado);}
+  .faq details[open] summary::after{content:"–";}
+  .faq details p{padding:0 1.3rem 1.2rem;color:var(--gris);font-size:0.92rem;line-height:1.7;}
+  .barra-movil{display:none;}
+  @media(max-width:900px){
+    nav{padding:0.7rem 4%;flex-wrap:nowrap;gap:0.5rem;}
+    .nav-logo img{height:30px;}
+    .nav-logo-text{font-size:1.05rem;}
+    .lang-mini{margin-left:auto;}
+    .nav-toggle{display:flex;order:3;flex:0 0 auto;}
+    nav .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--blanco);border-bottom:1px solid var(--linea);box-shadow:0 18px 30px -20px rgba(0,0,0,0.35);padding:0.4rem 5% 1rem;}
+    nav.nav-abierto .nav-links{display:flex;}
+    nav .nav-links li a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--linea);font-size:0.9rem;}
+    nav .nav-links li:last-child a{border-bottom:0;justify-content:center;margin-top:0.8rem;border-radius:999px;}
+    :root{--navh:68px;}
+    .hero h1{font-size:clamp(2rem,8.5vw,2.6rem);}
+    .hero h1 br{display:none;}
+    .hero-atajos{gap:0.45rem;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%;}
+    .hero-content{min-width:0;width:100%;}
+    .hero-atajos::-webkit-scrollbar{display:none;}
+    .hero-atajos a{flex:0 0 auto;}
+    .hero-atajos a{border:1px solid rgba(245,240,232,0.22);border-radius:999px;padding:0.5rem 0.85rem;}
+    .btn-oro,.btn-linea{min-height:48px;justify-content:center;}
+    .tab-btn{min-height:42px;}
+    .precio-valor a{display:inline-block;padding:0.7rem 0 0.35rem;}
+    .hero-atajos a{padding:0.62rem 0.95rem;}
+    .servicio-card .btn-contratar{display:inline-flex;align-items:center;min-height:44px;}
+    .cita-btn{min-height:44px;display:inline-flex;align-items:center;}
+    .faq{padding:3rem 5%;}
+    .faq summary{font-size:1.1rem;}
+    .barra-movil{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:120;gap:0.5rem;padding:0.6rem 4% calc(0.6rem + env(safe-area-inset-bottom));background:rgba(250,250,247,0.97);backdrop-filter:blur(10px);border-top:1px solid var(--linea);}
+    .barra-movil a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;text-decoration:none;font-size:0.86rem;font-weight:500;text-align:center;line-height:1.2;padding:0 0.8rem;}
+    .bm-cita{background:var(--dorado);color:var(--negro);}
+    .bm-wa{background:var(--negro);color:var(--marfil);flex:0 0 38%!important;}
+    body{padding-bottom:70px;}
+  }
 </style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://anteroslegal.cl/servicios/#pagina",
+   "url": "https://anteroslegal.cl/servicios/",
+   "name": "Asesoría migratoria en Chile y trámites en Venezuela: servicios y precios · Anteros Legal",
+   "description": "Residencias, nacionalización, defensa ante expulsión y trámites detenidos en el SERMIG; trámites en Venezuela sin viajar y compliance para empresas. Cita online: $30.000.",
+   "about": {
+    "@id": "https://anteroslegal.cl/#firma"
+   },
+   "breadcrumb": {
+    "@id": "https://anteroslegal.cl/servicios/#migas"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://anteroslegal.cl/servicios/#migas",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Anteros Legal",
+     "item": "https://anteroslegal.cl/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Servicios y precios",
+     "item": "https://anteroslegal.cl/servicios/"
+    }
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://anteroslegal.cl/#firma",
+   "name": "Anteros Legal",
+   "url": "https://anteroslegal.cl/",
+   "telephone": "+56948920125",
+   "image": "https://anteroslegal.cl/images/logo.jpg",
+   "priceRange": "$$",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Chile"
+    },
+    {
+     "@type": "Country",
+     "name": "Venezuela"
+    },
+    {
+     "@type": "City",
+     "name": "Punta Arenas"
+    },
+    {
+     "@type": "City",
+     "name": "Santiago"
+    }
+   ],
+   "knowsAbout": [
+    "Asesoría migratoria en Chile",
+    "Residencia temporal",
+    "Residencia definitiva",
+    "Nacionalización chilena",
+    "Defensa ante expulsión",
+    "Recurso de protección",
+    "Asesoría laboral",
+    "Compliance migratorio",
+    "Trámites en Venezuela desde Chile"
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios y precios",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "price": "30000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cita online",
+       "description": "30 minutos en línea. Revisamos tu caso y te decimos qué vía conviene y cuánto cuesta.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "60000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cita presencial",
+       "description": "60 minutos, en Punta Arenas o en Santiago, con tus documentos a mano.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "504000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Regularización migratoria",
+       "description": "O 3 cuotas de $168.000. Acompañamiento hasta la resolución.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "420000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Residencia temporal",
+       "description": "O 3 cuotas de $140.000. Dentro o fuera de Chile.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "300000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Carta de nacionalización",
+       "description": "O 3 cuotas de $100.000. Con seguimiento hasta el decreto.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "120000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Denuncia por demora administrativa",
+       "description": "O 3 cuotas de $40.000. Si después vas a recurso de protección, se descuenta completa.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "594000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Recurso de protección",
+       "description": "Partes con el 50% o en 3 cuotas sin interés.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "350000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Defensa ante una expulsión",
+       "description": "Reclamación ante la Corte de Apelaciones. Los plazos corren desde la notificación.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "80000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Diagnóstico Express para empresas",
+       "description": "Informe de tu personal extranjero en 48 horas.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "80000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Anteros Asesor para empresas",
+       "description": "Asesoría legal mensual: consultas, contratos y WhatsApp prioritario.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://anteroslegal.cl/servicios/#preguntas",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta una asesoría migratoria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La primera cita online, de 30 minutos, cuesta $30.000, y la presencial, de 60 minutos en Punta Arenas o Santiago, $60.000. En ella revisamos tu caso y te decimos qué vía conviene y cuánto cuesta antes de empezar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la residencia temporal o la nacionalización chilena?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La residencia temporal cuesta $420.000 y la carta de nacionalización, $300.000; ambas se pueden pagar en 3 cuotas sin interés. La regularización migratoria cuesta $504.000. Los aranceles que cobra el Estado se pagan aparte."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hago si mi trámite en el SERMIG lleva más de seis meses?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El primer paso es la Denuncia por Demora Administrativa del artículo 64 de la Ley 19.880, que cuesta $120.000. Si la autoridad no responde, sigue el recurso de protección con el reclamo previo ya acreditado, como exige la Corte Suprema desde noviembre de 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hago si me notificaron una expulsión?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Escríbenos de inmediato por WhatsApp al +56 9 4892 0125: los plazos para reclamar ante la Corte de Apelaciones corren desde la notificación. La defensa ante una expulsión cuesta $350.000."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Pueden hacer mis trámites en Venezuela sin que yo viaje?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Poderes, divorcios, herencias, partidas y antecedentes con apostilla, pasaporte y filiación para familias LGBTI, con José Manuel Simons, abogado en Venezuela, y un abogado colaborador en Caracas. Cada trámite se cotiza en la primera cita."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Atienden fuera de Punta Arenas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Atendemos en persona con hora en Punta Arenas y Santiago, y online en todo Chile, Venezuela y Latinoamérica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo sé si mi empresa cumple con la ley al contratar extranjeros?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con el Diagnóstico Express, que cuesta $80.000: revisamos la situación migratoria de tu personal extranjero y en 48 horas hábiles te entregamos un informe con lo que debes corregir antes de una fiscalización."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 
 <!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/servicios/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/servicios/"><link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/servicios/"><link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/servicios/"><link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/servicios/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/servicios/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
 </head>
@@ -381,7 +726,8 @@
     <img src="../images/logo.jpg" alt="Anteros Legal" onerror="this.style.display='none'">
     <span class="nav-logo-text">Anteros Legal</span>
   </a>
-  <ul class="nav-links">
+  <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="menu-principal">
     <li><a href="../">Inicio</a></li>
     <li><a href="../la-firma/">La Firma</a></li>
     <li><a href="./">Servicios</a></li>
@@ -396,9 +742,9 @@
 <!-- HERO -->
 <div class="hero">
   <div class="hero-content">
-    <div class="hero-label">Áreas de práctica</div>
-    <h1>Soluciones legales<br>para cada <em>etapa</em></h1>
-    <p>Para personas, familias y empresas. En Punta Arenas, en Santiago y a distancia.</p>
+    <div class="hero-label">Servicios y precios</div>
+    <h1>Asesoría migratoria en Chile<br>y trámites en <em>Venezuela</em></h1>
+    <p>Residencias, nacionalización, defensa ante expulsión, asesoría laboral y empresas. En Punta Arenas, en Santiago y online en todo Chile.</p>
     <div class="hero-acciones">
       <a class="btn-oro" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Agenda tu cita online</a>
       <a class="btn-linea" href="https://wa.me/56948920125" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
@@ -412,7 +758,7 @@
 <!-- PRECIOS DE ENTRADA -->
 <section class="precios" id="precios">
   <div class="precios-head">
-    <h2>Precios <em>de entrada</em></h2>
+    <h2>Cuánto cuesta: <em>precios de entrada</em></h2>
     <p>Los servicios que más nos piden, con sus honorarios. Los aranceles que cobra el Estado se pagan aparte. Si son dos personas o más de la misma familia, 20% de descuento.</p>
   </div>
   <div class="citas">
@@ -459,7 +805,7 @@
 <!-- TABS -->
 <div class="tabs-section">
   <div class="tabs-intro">
-    <h2>Áreas <em>de práctica</em></h2>
+    <h2>Servicios legales <em>por área</em></h2>
     <p>Elige tu caso. Si no sabes por dónde empezar, escríbenos.</p>
   </div>
   <div class="tabs-nav">
@@ -475,7 +821,7 @@
   <div class="tab-panel active" id="tab-personas">
     <p class="cita-franja">Primera cita: online $30.000 · presencial $60.000. <a href="#precios">Ver precios</a></p>
     <div class="panel-intro">
-      <h2>Para <em>Personas y Familias</em></h2>
+      <h2>Trámites migratorios <em>para personas y familias</em></h2>
       <p>Residencias, reunificación familiar y nacionalización en Chile, hasta la resolución.</p>
     </div>
     <div class="servicios-grid">
@@ -488,7 +834,7 @@
     </div>
     <div class="grupo-sep"></div>
     <div class="panel-intro">
-      <h2>Defensa &amp; <em>Urgencia</em></h2>
+      <h2>Defensa ante expulsión <em>y urgencias</em></h2>
       <p>Cuando el tiempo corre en tu contra.</p>
     </div>
     <div class="servicios-grid">
@@ -502,7 +848,7 @@
 
     <div class="grupo-sep"></div>
     <div class="panel-intro" id="laboral">
-      <h2>Trabajo &amp; <em>Derechos Laborales</em></h2>
+      <h2>Asesoría laboral <em>para trabajadores</em></h2>
       <p>Asesoría laboral para trabajadoras y trabajadores, con o sin visa vigente: despidos, renuncias, finiquitos y cotizaciones.</p>
     </div>
     <div class="servicios-grid">
@@ -551,7 +897,7 @@
   <div class="tab-panel" id="tab-empresas">
     <p class="cita-franja">Primera cita: online $30.000 · presencial $60.000. <a href="#precios">Ver precios</a></p>
     <div class="panel-intro">
-      <h2>Para <em>Empresas y PYMES</em></h2>
+      <h2>Empresas: <em>compliance migratorio y sociedades</em></h2>
       <p>Sociedades, patentes, estudios de títulos, compliance migratorio y visas. Lo que requiere firma la hace un abogado habilitado en Chile de nuestra red.</p>
     </div>
     <div class="servicios-grid">
@@ -571,7 +917,7 @@
   <div class="tab-panel" id="tab-venezuela">
     <p class="cita-franja">Primera cita: online $30.000 · presencial $60.000. <a href="#precios">Ver precios</a></p>
     <div class="panel-intro" id="venezuela">
-      <h2>Venezuela <em>desde Chile</em></h2>
+      <h2>Trámites en Venezuela <em>desde Chile</em></h2>
       <p>Tus trámites en Venezuela, sin viajar. Derecho venezolano con José Manuel Simons, abogado en Venezuela, y un abogado colaborador en Caracas.</p>
     </div>
     <div class="servicios-grid">
@@ -592,7 +938,7 @@
   <div class="tab-panel" id="tab-latam">
     <p class="cita-franja">Primera cita: online $30.000 · presencial $60.000. <a href="#precios">Ver precios</a></p>
     <div class="panel-intro">
-      <h2>LATAM <em>Remoto</em></h2>
+      <h2>Migrar a Chile <em>desde Latinoamérica</em></h2>
       <p>Para latinoamericanos que quieren venir a Chile: empezamos antes de que viajes.</p>
     </div>
     <div class="servicios-grid">
@@ -613,7 +959,7 @@
       <!-- Expediente Migratorio 2026 (GRATIS, acceso libre) -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../images/expediente-2026.jpg" alt="Expediente Migratorio 2026: 295 expulsiones decretadas en Magallanes, solo 48 cumplidas" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../images/expediente-2026.jpg" alt="Expediente Migratorio 2026: 295 expulsiones decretadas en Magallanes, solo 48 cumplidas" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Nuevo</span>
         </div>
         <div class="producto-body">
@@ -630,7 +976,7 @@
       <!-- Barómetro Emprendedor 2026 (GRATIS) -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Gratis</span>
         </div>
         <div class="producto-body">
@@ -664,7 +1010,7 @@
       <!-- Producto 1 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../images/recursos.jpg" alt="Guía de Recursos para Migrantes en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../images/recursos.jpg" alt="Guía de Recursos para Migrantes en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Ebook</span>
         </div>
         <div class="producto-body">
@@ -681,7 +1027,7 @@
       <!-- Producto 2 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../images/salud.jpg" alt="Guía Sistema de Salud en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../images/salud.jpg" alt="Guía Sistema de Salud en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Ebook</span>
         </div>
         <div class="producto-body">
@@ -698,7 +1044,7 @@
       <!-- Producto 3 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../images/trabajadores.jpg" alt="Manual Derechos Trabajadores Extranjeros" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../images/trabajadores.jpg" alt="Manual Derechos Trabajadores Extranjeros" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Manual</span>
         </div>
         <div class="producto-body">
@@ -715,7 +1061,7 @@
       <!-- Producto 4 -->
       <div class="producto-card producto-card--destacado">
         <div class="producto-img-wrap">
-          <img src="../images/invertir.jpg" alt="Guía para Invertir en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../images/invertir.jpg" alt="Guía para Invertir en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Premium</span>
         </div>
         <div class="producto-body">
@@ -821,6 +1167,20 @@
   </div>
 </div>
 
+<!-- PREGUNTAS FRECUENTES -->
+<section class="faq" id="preguntas">
+  <div class="faq-inner">
+    <h2>Preguntas <em>frecuentes</em></h2>
+    <details><summary>¿Cuánto cuesta una asesoría migratoria?</summary><p>La primera cita online, de 30 minutos, cuesta $30.000, y la presencial, de 60 minutos en Punta Arenas o Santiago, $60.000. En ella revisamos tu caso y te decimos qué vía conviene y cuánto cuesta antes de empezar.</p></details>
+    <details><summary>¿Cuánto cuesta la residencia temporal o la nacionalización chilena?</summary><p>La residencia temporal cuesta $420.000 y la carta de nacionalización, $300.000; ambas se pueden pagar en 3 cuotas sin interés. La regularización migratoria cuesta $504.000. Los aranceles que cobra el Estado se pagan aparte.</p></details>
+    <details><summary>¿Qué hago si mi trámite en el SERMIG lleva más de seis meses?</summary><p>El primer paso es la Denuncia por Demora Administrativa del artículo 64 de la Ley 19.880, que cuesta $120.000. Si la autoridad no responde, sigue el recurso de protección con el reclamo previo ya acreditado, como exige la Corte Suprema desde noviembre de 2026.</p></details>
+    <details><summary>¿Qué hago si me notificaron una expulsión?</summary><p>Escríbenos de inmediato por WhatsApp al +56 9 4892 0125: los plazos para reclamar ante la Corte de Apelaciones corren desde la notificación. La defensa ante una expulsión cuesta $350.000.</p></details>
+    <details><summary>¿Pueden hacer mis trámites en Venezuela sin que yo viaje?</summary><p>Sí. Poderes, divorcios, herencias, partidas y antecedentes con apostilla, pasaporte y filiación para familias LGBTI, con José Manuel Simons, abogado en Venezuela, y un abogado colaborador en Caracas. Cada trámite se cotiza en la primera cita.</p></details>
+    <details><summary>¿Atienden fuera de Punta Arenas?</summary><p>Sí. Atendemos en persona con hora en Punta Arenas y Santiago, y online en todo Chile, Venezuela y Latinoamérica.</p></details>
+    <details><summary>¿Cómo sé si mi empresa cumple con la ley al contratar extranjeros?</summary><p>Con el Diagnóstico Express, que cuesta $80.000: revisamos la situación migratoria de tu personal extranjero y en 48 horas hábiles te entregamos un informe con lo que debes corregir antes de una fiscalización.</p></details>
+  </div>
+</section>
+
 <!-- CTA -->
 <div class="cta">
   <div class="cta-inner">
@@ -831,6 +1191,8 @@
     <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-dark" target="_blank">Hablemos →</a>
   </div>
 </div>
+
+<div class="barra-movil" role="navigation" aria-label="Contacto rápido"><a class="bm-cita" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Cita online · $30.000</a><a class="bm-wa" href="https://wa.me/56948920125" target="_blank" rel="noopener">WhatsApp</a></div>
 
 <footer>
   <span>© 2026 Anteros Legal SpA</span>
@@ -865,6 +1227,16 @@ function irA() {
 }
 irA();
 window.addEventListener('hashchange', irA);
+(function () {
+  var nav = document.querySelector('nav'), b = document.querySelector('.nav-toggle');
+  if (!nav || !b) return;
+  function cerrar() { nav.classList.remove('nav-abierto'); b.setAttribute('aria-expanded', 'false'); }
+  b.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('nav-abierto');
+    b.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+  });
+  nav.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', cerrar); });
+})();
 </script>
 </body>
 </html>
