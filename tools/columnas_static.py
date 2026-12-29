@@ -255,6 +255,7 @@ function copyLink(btn){{
   if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(url).then(done).catch(done);}}else{{done();}}
 }}
 </script>
+<script src="{'../../' if L['base'].count('/') <= 1 else '../../../'}menu-movil.js" defer></script>
 </body>
 </html>
 '''
