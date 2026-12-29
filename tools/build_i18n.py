@@ -112,7 +112,7 @@ def page(l):
     <p class="hero-desc animate delay-2">{t["hero"]}</p>
     <div class="hero-actions animate delay-3">
       <a href="{WA}" class="btn-primary" target="_blank" rel="noopener">{t["btn_talk"]}</a>
-      <a href="#servicios" class="btn-secondary">{t["btn_services"]}</a>
+      <a href="servicios/" class="btn-secondary">{t["btn_services"]}</a>
     </div>
     <div class="lang-switch" role="navigation" aria-label="Language">
 {switch}

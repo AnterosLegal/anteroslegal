@@ -55,25 +55,6 @@
   .diag-precio-bullets div::before{content:'·';color:var(--dorado);font-weight:bold;}
 
   /* TABS */
-  /* PRECIOS DE ENTRADA */
-  .precios{padding:4rem 7% 3.5rem;background:var(--marfil);border-bottom:1px solid var(--gris-claro);scroll-margin-top:80px;}
-  .precios-head{max-width:760px;margin-bottom:2rem;}
-  .precios-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.5rem;}
-  .precios-head h2 em{font-style:italic;color:var(--dorado);}
-  .precios-head p{color:var(--gris);font-size:0.92rem;line-height:1.7;}
-  .precios-lista{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem;border-top:1px solid var(--gris-claro);}
-  .precio-item{display:flex;justify-content:space-between;gap:1.5rem;align-items:flex-start;padding:1.15rem 0;border-bottom:1px solid var(--gris-claro);}
-  .precio-item h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;line-height:1.25;margin-bottom:0.25rem;}
-  .precio-item p{color:var(--gris);font-size:0.84rem;line-height:1.55;}
-  .precio-item.destacado h3{color:var(--dorado-oscuro);}
-  .precio-valor{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:0.45rem;}
-  .precio-valor b{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:500;white-space:nowrap;}
-  .precio-valor small{font-family:'DM Sans',sans-serif;font-size:0.75rem;color:var(--gris);margin-left:2px;}
-  .precio-valor a{font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--negro);text-decoration:none;border-bottom:1px solid var(--dorado);padding-bottom:1px;}
-  .precio-valor a:hover{color:var(--dorado-oscuro);}
-  .precios-nota{margin-top:1.6rem;font-size:0.88rem;color:var(--gris);}
-  .precios-nota a{color:var(--negro);}
-  @media(max-width:820px){.precios{padding:3rem 5%;}.precios-lista{grid-template-columns:1fr;}}
   .tabs-section{background:var(--blanco);}
   .tabs-intro{padding:3rem 7% 1rem;}
   .tabs-intro h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.4rem;}
@@ -254,6 +235,142 @@
   .portada-tipo strong em { color: var(--dorado); }
   .producto-img-wrap img.sobre-portada { position: relative; z-index: 1; }
   #tab-recursos.active{background:var(--negro);}
+
+  /* ===== Rediseño dic-2026: orden, aire y lectura ===== */
+  :root{--navh:76px;--radio:10px;--linea:#e6e1d6;}
+  html{scroll-padding-top:calc(var(--navh) + 60px);}
+  .hero{min-height:0;padding:calc(var(--navh) + 3.5rem) 7% 3rem;align-items:flex-start;}
+  .hero h1{margin-bottom:0.9rem;}
+  .hero-acciones{display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1.8rem;}
+  .btn-oro,.btn-linea{display:inline-flex;align-items:center;padding:0.85rem 1.5rem;border-radius:999px;font-size:0.82rem;font-weight:500;text-decoration:none;letter-spacing:0.02em;transition:all .2s;}
+  .btn-oro{background:var(--dorado);color:var(--negro);}
+  .btn-oro:hover{background:#cfae5a;}
+  .btn-linea{border:1px solid rgba(245,240,232,0.35);color:var(--marfil);}
+  .btn-linea:hover{border-color:var(--dorado);color:var(--dorado);}
+  .hero-atajos{display:flex;flex-wrap:wrap;gap:0.4rem 1.2rem;margin-top:2rem;padding-top:1.3rem;border-top:1px solid rgba(245,240,232,0.12);}
+  .hero-atajos a{color:rgba(245,240,232,0.7);font-size:0.8rem;text-decoration:none;}
+  .hero-atajos a:hover{color:var(--dorado);}
+
+  .precios{padding:4.5rem 7% 4rem;background:var(--marfil);}
+  .precios-head{max-width:720px;margin-bottom:2rem;}
+  .precios-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:300;margin-bottom:0.5rem;}
+  .precios-head h2 em{font-style:italic;color:var(--dorado);}
+  .precios-head p{color:var(--gris);font-size:0.92rem;line-height:1.7;}
+  .citas{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2.5rem;}
+  .cita{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.6rem 1.7rem;display:flex;flex-direction:column;gap:0.5rem;position:relative;}
+  .cita-principal{border-color:var(--dorado);box-shadow:0 10px 30px -18px rgba(138,111,45,0.45);}
+  .cita-tag{align-self:flex-start;font-size:0.66rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:var(--dorado-oscuro);background:#f6eedb;padding:0.25rem 0.6rem;border-radius:999px;}
+  .cita h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:500;line-height:1.15;}
+  .cita p{color:var(--gris);font-size:0.88rem;line-height:1.6;}
+  .cita-pie{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:auto;padding-top:0.8rem;}
+  .cita-pie b{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:500;}
+  .cita-btn{background:var(--negro);color:var(--marfil);text-decoration:none;font-size:0.8rem;font-weight:500;padding:0.7rem 1.3rem;border-radius:999px;}
+  .cita-btn:hover{background:var(--dorado);color:var(--negro);}
+  .precios-grupos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
+  .precios-grupo{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.3rem 1.4rem 0.4rem;}
+  .pg-titulo{font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:var(--dorado-oscuro);padding-bottom:0.7rem;border-bottom:1px solid var(--linea);}
+  .precios-lista{list-style:none;}
+  .precio-item{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:0.95rem 0;border-bottom:1px solid var(--linea);}
+  .precio-item:last-child{border-bottom:0;}
+  .precio-item h3{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:500;line-height:1.25;margin-bottom:0.2rem;}
+  .precio-item p{color:var(--gris);font-size:0.8rem;line-height:1.5;}
+  .precio-valor{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:0.35rem;}
+  .precio-valor b{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:500;white-space:nowrap;}
+  .precio-valor small{font-family:'DM Sans',sans-serif;font-size:0.72rem;color:var(--gris);margin-left:2px;}
+  .precio-valor a{font-size:0.72rem;color:var(--negro);text-decoration:none;border-bottom:1px solid var(--dorado);}
+  .precio-valor a:hover{color:var(--dorado-oscuro);}
+  .precios-nota{margin-top:1.4rem;font-size:0.88rem;color:var(--gris);}
+  .precios-nota a{color:var(--negro);}
+
+  .tabs-intro{padding:4rem 7% 1.2rem;}
+  .tabs-nav{position:sticky;top:var(--navh);z-index:50;background:rgba(250,250,247,0.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea);padding:0.6rem 7%;gap:0.35rem;scrollbar-width:none;}
+  .tabs-nav::-webkit-scrollbar{display:none;}
+  .tab-btn{border:1px solid transparent;border-radius:999px;padding:0.55rem 1.05rem;margin:0;font-size:0.78rem;letter-spacing:0.02em;text-transform:none;}
+  .tab-btn:hover{border-color:var(--linea);}
+  .tab-btn.active{background:var(--negro);color:var(--marfil);border-color:var(--negro);}
+  .tab-panel{padding:2.5rem 7% 4.5rem;}
+  #tab-planes.active{padding:2.5rem 7% 4.5rem;}
+  #tab-recursos.active{background:transparent;}
+  .cita-franja{font-size:0.85rem;color:var(--gris);background:var(--marfil);border-radius:999px;padding:0.6rem 1.1rem;display:inline-block;margin-bottom:2.2rem;}
+  .cita-franja a{color:var(--negro);font-weight:500;margin-left:0.3rem;}
+  .panel-intro{margin-bottom:1.4rem;}
+  .panel-intro h2{font-size:1.7rem;margin-bottom:0.4rem;}
+  .grupo-sep{height:3rem;}
+  .servicios-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;background:none;}
+  .servicio-card{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.4rem 1.5rem;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s;}
+  .servicio-card::before{display:none;}
+  .servicio-card:hover{background:#fff;border-color:var(--dorado);box-shadow:0 12px 30px -20px rgba(0,0,0,0.35);}
+  .servicio-card h3{font-size:1.22rem;}
+  .servicio-card p{margin-bottom:1rem;}
+  .servicio-card .btn-contratar{margin-top:auto;font-size:0.74rem;}
+  .s-precio{align-self:flex-start;font-size:0.72rem;font-weight:600;color:var(--dorado-oscuro);background:#f6eedb;border-radius:999px;padding:0.22rem 0.65rem;margin-bottom:0.7rem;}
+  .vz-nota{margin-top:1.4rem;font-size:0.82rem;color:var(--gris);max-width:760px;}
+
+  #denuncia-demora{background:var(--marfil);border:1px solid var(--linea);border-radius:var(--radio);padding:2.4rem;margin-top:3rem;}
+  #denuncia-demora .diag-grid{gap:2.5rem;}
+  #denuncia-demora .diag-titulo{font-size:clamp(1.7rem,3vw,2.2rem);}
+  #denuncia-demora .diag-features{margin-bottom:1.5rem;}
+  #denuncia-demora .diag-cta-row{gap:0.9rem;}
+  #denuncia-demora .s-precio{margin:0;}
+  #denuncia-demora .btn-primary{border-radius:999px;padding:0.85rem 1.5rem;font-size:0.78rem;letter-spacing:0.04em;text-transform:none;}
+  #denuncia-demora .diag-precio-box{background:#fff;color:var(--negro);border:1px solid var(--linea);border-radius:var(--radio);text-align:left;padding:1.8rem;}
+  #denuncia-demora .diag-precio-box::before{display:none;}
+  #denuncia-demora .diag-precio-label{color:var(--dorado-oscuro);font-weight:600;}
+  #denuncia-demora .diag-precio-bullets{color:var(--negro);border-top-color:var(--linea);font-size:0.86rem;}
+
+  .recursos-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .recursos-head h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.9rem;color:var(--negro);}
+  .recursos-head p{color:var(--gris);font-size:0.85rem;max-width:360px;line-height:1.6;}
+  .productos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem;}
+  .producto-card{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;}
+  .producto-card:hover{background:#fff;border-color:var(--dorado);}
+  .producto-img-wrap{background:#ece8df;}
+  .producto-titulo{color:var(--negro);}
+  .producto-desc{color:var(--gris);}
+  .precio-clp{color:var(--dorado-oscuro);}
+  .precio-clp small,.precio-usd{color:var(--gris);}
+  .btn-comprar{border-radius:999px;text-transform:none;letter-spacing:0.02em;}
+
+  .asesor{background:transparent;color:var(--negro);padding:0;}
+  .asesor::before{display:none;}
+  .asesor-header{margin-bottom:1.5rem;}
+  .asesor-header h2{color:var(--negro);font-size:clamp(1.8rem,3vw,2.4rem);}
+  .asesor-header p{color:var(--gris);font-size:0.95rem;}
+  .asesor-frase{color:var(--gris);}
+  .planes{gap:1rem;margin-top:2rem;}
+  .plan{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);}
+  .plan:hover{background:#fff;border-color:var(--dorado);transform:none;}
+  .plan-destacado{background:#fff;border:1.5px solid var(--dorado);box-shadow:0 14px 34px -22px rgba(138,111,45,0.55);}
+  .plan-destacado::before{border-radius:999px;}
+  .plan-nombre,.plan-precio{color:var(--negro);}
+  .plan-periodo{color:var(--gris);}
+  .plan-desc{color:var(--gris);border-bottom-color:var(--linea);}
+  .plan-features li{color:var(--negro);}
+  .plan-features li.incluido-todo{color:var(--dorado-oscuro);border-bottom-color:var(--linea);}
+  .plan-cta{border-radius:999px;color:var(--negro);border-color:var(--negro);text-transform:none;letter-spacing:0.02em;}
+  .plan-cta:hover{background:var(--negro);color:var(--marfil);}
+  .plan-cta-destacada{background:var(--dorado);border-color:var(--dorado);color:var(--negro);}
+  .asesor-nota{color:var(--gris);}
+  .asesor-nota a{color:var(--negro);border-bottom-color:var(--dorado);}
+
+  .proceso{padding:4.5rem 7%;}
+  .pasos{gap:1rem;}
+  .paso{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.6rem;}
+  .paso:last-child{border:1px solid var(--linea);}
+  .paso-n{font-size:2.6rem;}
+  .btn-dark{border-radius:999px;text-transform:none;letter-spacing:0.02em;}
+
+  @media(max-width:900px){
+    :root{--navh:88px;}
+    .hero{padding:calc(var(--navh) + 2.5rem) 5% 2.5rem;}
+    .precios{padding:3rem 5%;}
+    .citas,.precios-grupos{grid-template-columns:1fr;}
+    .tabs-intro{padding:3rem 5% 1rem;}
+    .tabs-nav{padding:0.5rem 5%;}
+    .tab-panel,#tab-planes.active{padding:2rem 5% 3.5rem;}
+    #denuncia-demora{padding:1.6rem 1.2rem;}
+    .pasos{grid-template-columns:1fr;}
+  }
 </style>
 
 <!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/servicios/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/servicios/"><link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/servicios/"><link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/servicios/"><link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/servicios/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/servicios/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
@@ -282,9 +399,14 @@
     <div class="hero-label">Domaines d’intervention</div>
     <h1>Des solutions juridiques<br>à chaque <em>étape</em></h1>
     <p>Pour les particuliers, les familles et les entreprises. À Punta Arenas, à Santiago et à distance.</p>
+    <div class="hero-acciones">
+      <a class="btn-oro" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Prenez rendez-vous en ligne</a> <a class="btn-linea" href="https://wa.me/56948920125" target="_blank" rel="noopener">Écrivez-nous sur WhatsApp</a>
+    </div>
+    <div class="hero-atajos" role="navigation" aria-label="Aller à">
+      <a href="#precios">Prix</a><a href="#tab-personas">Chili</a><a href="#tab-venezuela">Venezuela</a><a href="#tab-latam">Amérique latine</a><a href="#tab-empresas">Entreprises</a><a href="#tab-planes">Forfaits mensuels</a><a href="#tab-recursos">Ressources numériques</a>
+    </div>
   </div>
 </div>
-
 
 <!-- PRECIOS DE ENTRADA -->
 <section class="precios" id="precios">
@@ -292,18 +414,44 @@
     <h2>Prix <em>d’entrée</em></h2>
     <p>Les services les plus demandés, avec nos honoraires. Les frais perçus par l’État se paient à part. Deux personnes ou plus de la même famille : 20 % de réduction.</p>
   </div>
-  <ul class="precios-lista">
-      <li class="precio-item destacado"><div><h3>Diagnostic du retard</h3><p>Votre démarche attend depuis plus de six mois : nous vérifions où elle en est et quelle voie convient.</p></div><div class="precio-valor"><b>30 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20le%20diagnostic%20du%20retard%20de%20ma%20d%C3%A9marche%20migratoire%20%2830%20000%20CLP%29." target="_blank" rel="noopener">Demander</a></div></li>
-      <li class="precio-item"><div><h3>Consultation initiale</h3><p>30 minutes pour examiner votre cas. En présentiel, 60 minutes : 60 000 CLP.</p></div><div class="precio-valor"><b>40 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20prendre%20une%20consultation%20initiale." target="_blank" rel="noopener">Demander</a></div></li>
-      <li class="precio-item"><div><h3>Plainte pour retard administratif</h3><p>Ou 3 versements de 40 000 CLP. Si vous allez ensuite au recours de protection, le montant est entièrement déduit.</p></div><div class="precio-valor"><b>120 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20plainte%20pour%20retard%20administratif%20%28120%20000%20CLP%29." target="_blank" rel="noopener">Demander</a></div></li>
-      <li class="precio-item"><div><h3>Recours de protection</h3><p>Commencez avec 50 % ou payez en 3 versements sans intérêts.</p></div><div class="precio-valor"><b>594 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20le%20recours%20de%20protection." target="_blank" rel="noopener">Demander</a></div></li>
-      <li class="precio-item"><div><h3>Défense contre une expulsion</h3><p>Réclamation devant la Cour d’appel. Les délais courent à partir de la notification.</p></div><div class="precio-valor"><b>350 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20on%20m%E2%80%99a%20notifi%C3%A9%20une%20expulsion%20et%20je%20voudrais%20faire%20examiner%20mon%20cas." target="_blank" rel="noopener">Demander</a></div></li>
+  <div class="citas">
+    <div class="cita cita-principal">
+      <span class="cita-tag">Commencez ici</span>
+      <h3>Rendez-vous en ligne</h3>
+      <p>30 minutes en ligne. Nous examinons votre cas et vous disons quelle voie convient et combien cela coûte.</p>
+      <div class="cita-pie"><b>30 000 CLP</b><a class="cita-btn" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Réserver</a></div>
+    </div>
+    <div class="cita">
+      <h3>Rendez-vous en personne</h3>
+      <p>60 minutes, à Punta Arenas ou à Santiago, avec vos documents.</p>
+      <div class="cita-pie"><b>60 000 CLP</b><a class="cita-btn" href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20prendre%20un%20rendez-vous%20en%20personne%20%2860%20000%20CLP%29." target="_blank" rel="noopener">Réserver</a></div>
+    </div>
+  </div>
+  <div class="precios-grupos">
+    <div class="precios-grupo">
+      <h3 class="pg-titulo">Démarches migratoires</h3>
+      <ul class="precios-lista">
       <li class="precio-item"><div><h3>Régularisation migratoire</h3><p>Ou 3 versements de 168 000 CLP. Accompagnement jusqu’à la décision.</p></div><div class="precio-valor"><b>504 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20r%C3%A9gularisation%20migratoire." target="_blank" rel="noopener">Demander</a></div></li>
       <li class="precio-item"><div><h3>Résidence temporaire</h3><p>Ou 3 versements de 140 000 CLP. Depuis le Chili ou l’étranger.</p></div><div class="precio-valor"><b>420 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20r%C3%A9sidence%20temporaire." target="_blank" rel="noopener">Demander</a></div></li>
       <li class="precio-item"><div><h3>Lettre de naturalisation</h3><p>Ou 3 versements de 100 000 CLP. Avec suivi jusqu’au décret.</p></div><div class="precio-valor"><b>300 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20lettre%20de%20naturalisation." target="_blank" rel="noopener">Demander</a></div></li>
+      </ul>
+    </div>
+    <div class="precios-grupo">
+      <h3 class="pg-titulo">Retards et défense</h3>
+      <ul class="precios-lista">
+      <li class="precio-item"><div><h3>Plainte pour retard administratif</h3><p>Ou 3 versements de 40 000 CLP. Si vous allez ensuite au recours de protection, le montant est entièrement déduit.</p></div><div class="precio-valor"><b>120 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20la%20plainte%20pour%20retard%20administratif%20%28120%20000%20CLP%29." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Recours de protection</h3><p>Commencez avec 50 % ou payez en 3 versements sans intérêts.</p></div><div class="precio-valor"><b>594 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20le%20recours%20de%20protection." target="_blank" rel="noopener">Demander</a></div></li>
+      <li class="precio-item"><div><h3>Défense contre une expulsion</h3><p>Réclamation devant la Cour d’appel. Les délais courent à partir de la notification.</p></div><div class="precio-valor"><b>350 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20on%20m%E2%80%99a%20notifi%C3%A9%20une%20expulsion%20et%20je%20voudrais%20faire%20examiner%20mon%20cas." target="_blank" rel="noopener">Demander</a></div></li>
+      </ul>
+    </div>
+    <div class="precios-grupo">
+      <h3 class="pg-titulo">Entreprises</h3>
+      <ul class="precios-lista">
       <li class="precio-item"><div><h3>Diagnostic Express pour entreprises</h3><p>Un rapport sur votre personnel étranger en 48 heures.</p></div><div class="precio-valor"><b>80 000 CLP</b><a href="https://wa.me/56948920125?text=Bonjour%2C%20je%20voudrais%20le%20Diagnostic%20Express%20de%20conformit%C3%A9%20migratoire%20pour%20mon%20entreprise." target="_blank" rel="noopener">Demander</a></div></li>
       <li class="precio-item"><div><h3>Anteros Asesor pour entreprises</h3><p>Conseil juridique mensuel : consultations, contrats et WhatsApp prioritaire.</p></div><div class="precio-valor"><b>dès 80 000 CLP<small>/mois</small></b><a href="#tab-planes" onclick="switchTab('planes',document.querySelectorAll('.tab-btn')[4])">Voir les formules</a></div></li>
-  </ul>
+      </ul>
+    </div>
+  </div>
   <p class="precios-nota">Votre cas n’est pas ici ? <a href="https://wa.me/56948920125" target="_blank" rel="noopener">Écrivez-nous sur WhatsApp au +56 9 4892 0125</a> et nous vous dirons le prix avant de commencer.</p>
 </section>
 
@@ -324,44 +472,45 @@
 
   <!-- PERSONAS -->
   <div class="tab-panel active" id="tab-personas">
+    <p class="cita-franja">Premier rendez-vous : en ligne 30 000 CLP · en personne 60 000 CLP. <a href="#precios">Voir les prix</a></p>
     <div class="panel-intro">
       <h2>Pour les <em>particuliers et les familles</em></h2>
       <p>Résidences, regroupement familial et naturalisation au Chili, jusqu’à la décision.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Très demandé</span><h3>Séjour temporaire (première demande)</h3><p>Votre premier visa au Chili : documents et demande auprès du SERMIG, sans erreurs.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Temporal%20%28primera%20vez%29." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Très demandé</span><h3>Prolongation du séjour temporaire</h3><p>Renouvelez votre résidence temporaire à temps, sans tomber en situation irrégulière.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pr%C3%B3rroga%20de%20Residencia%20Temporal." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Très demandé</span><h3>Séjour définitif</h3><p>Après deux ans de résidence temporaire, l’étape pour rester au Chili de façon permanente.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Très demandé</span><h3>Regroupement familial</h3><p>Faites venir votre conjoint, vos enfants et vos personnes à charge au Chili, qu’ils soient dans le pays ou à l’étranger.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Reunificaci%C3%B3n%20Familiar." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demande croissante</span><h3>Naturalisation chilienne</h3><p>Votre naturalisation, suivie jusqu’au décret.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Nacionalizaci%C3%B3n%20Chilena." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demande croissante</span><h3>Séjour temporaire humanitaire — Mineurs</h3><p>Régularisation des enfants et adolescents déjà au Chili.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20RT%20Humanitaria%20%E2%80%94%20Menores%20%28NNA%29." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><span class="s-precio">Honoraires 420 000 CLP</span><h3>Séjour temporaire (première demande)</h3><p>Votre premier visa au Chili : documents et demande auprès du SERMIG, sans erreurs.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Temporal%20%28primera%20vez%29." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Prolongation du séjour temporaire</h3><p>Renouvelez votre résidence temporaire à temps, sans tomber en situation irrégulière.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pr%C3%B3rroga%20de%20Residencia%20Temporal." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Séjour définitif</h3><p>Après deux ans de résidence temporaire, l’étape pour rester au Chili de façon permanente.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Regroupement familial</h3><p>Faites venir votre conjoint, vos enfants et vos personnes à charge au Chili, qu’ils soient dans le pays ou à l’étranger.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Reunificaci%C3%B3n%20Familiar." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><span class="s-precio">Honoraires 300 000 CLP</span><h3>Naturalisation chilienne</h3><p>Votre naturalisation, suivie jusqu’au décret.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Nacionalizaci%C3%B3n%20Chilena." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Séjour temporaire humanitaire — Mineurs</h3><p>Régularisation des enfants et adolescents déjà au Chili.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20RT%20Humanitaria%20%E2%80%94%20Menores%20%28NNA%29." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
     </div>
-    <div style="height:3.5rem"></div>
+    <div class="grupo-sep"></div>
     <div class="panel-intro">
       <h2>Défense &amp; <em>urgences</em></h2>
       <p>Quand le temps joue contre vous.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Urgence absolue</span><h3>Défense contre l’expulsion administrative</h3><p>Si une expulsion vous a été notifiée, les délais courent déjà. Nous agissons sous 24 à 72 heures.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgence WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Très demandé</span><h3>Recours en protection</h3><p>Devant la Cour d’appel, contre des actes ou omissions arbitraires. Si votre démarche est bloquée, il vient après la Plainte pour retard.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Recurso%20de%20Protecci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Très demandé</span><h3>Recours contre un refus de visa</h3><p>Nous examinons la décision qui a refusé votre visa et formons un recours pour l’annuler.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Apelaci%C3%B3n%20de%20Rechazo%20de%20Visa." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Urgence absolue</span><h3>Habeas corpus (amparo)</h3><p>Si vous êtes détenu ou privé de liberté pour des raisons migratoires.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgence WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demande croissante</span><h3>Défense dans une procédure d’expulsion</h3><p>Nous agissons avant que l’autorité ne prononce l’expulsion.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Defensa%20en%20Procedimiento%20de%20Expulsi%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demande croissante</span><h3>Demande d’asile</h3><p>Si vous êtes persécuté dans votre pays, nous vous accompagnons dans la demande d’asile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Solicitud%20de%20Refugio." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><span class="s-precio">Honoraires 350 000 CLP</span><h3>Défense contre l’expulsion administrative</h3><p>Si une expulsion vous a été notifiée, les délais courent déjà. Nous agissons sous 24 à 72 heures.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgence WhatsApp</a></div>
+      <div class="servicio-card"><span class="s-precio">Honoraires 594 000 CLP</span><h3>Recours en protection</h3><p>Devant la Cour d’appel, contre des actes ou omissions arbitraires. Si votre démarche est bloquée, il vient après la Plainte pour retard.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Recurso%20de%20Protecci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Recours contre un refus de visa</h3><p>Nous examinons la décision qui a refusé votre visa et formons un recours pour l’annuler.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Apelaci%C3%B3n%20de%20Rechazo%20de%20Visa." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Habeas corpus (amparo)</h3><p>Si vous êtes détenu ou privé de liberté pour des raisons migratoires.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgence WhatsApp</a></div>
+      <div class="servicio-card"><h3>Défense dans une procédure d’expulsion</h3><p>Nous agissons avant que l’autorité ne prononce l’expulsion.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Defensa%20en%20Procedimiento%20de%20Expulsi%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Demande d’asile</h3><p>Si vous êtes persécuté dans votre pays, nous vous accompagnons dans la demande d’asile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Solicitud%20de%20Refugio." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
     </div>
 
-    <div style="height:3.5rem"></div>
+    <div class="grupo-sep"></div>
     <div class="panel-intro" id="laboral">
       <h2>Travail &amp; <em>Droits des salariés</em></h2>
       <p>Conseil en droit du travail pour les travailleuses et travailleurs, avec ou sans visa en cours : licenciements, démissions, soldes de tout compte et cotisations.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Urgence</span><h3>Licenciement abusif</h3><p>Vous avez 60 jours ouvrables après le licenciement pour réclamer. Nous examinons la lettre, le solde de tout compte et ce qui vous est dû.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Despido%20Injustificado." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Très demandé</span><h3>On vous a fait signer une démission ?</h3><p>Une démission non ratifiée devant un officier habilité ne vaut pas comme telle. Nous voyons s'il faut réclamer comme licenciement.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20%C2%BFTe%20hicieron%20firmar%20la%20renuncia%3F." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Très demandé</span><h3>Solde de tout compte et cotisations impayées</h3><p>Calcul de ce qui vous revient, réclamation auprès de l'Inspection du travail et recouvrement des cotisations retraite, santé et chômage.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Finiquito%20y%20Cotizaciones%20Impagas." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-emergente">Demande croissante</span><h3>Harcèlement au travail et loi Karin</h3><p>Signalement de harcèlement moral ou sexuel et de violence au travail, en protégeant votre situation migratoire.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acoso%20Laboral%20y%20Ley%20Karin." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demande croissante</span><h3>Travail sans contrat ou avec un permis expiré</h3><p>Vos droits de salarié ne dépendent pas de votre situation migratoire. Nous régularisons le contrat et le visa en même temps.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Trabajo%20sin%20Contrato%20o%20con%20Permiso%20Vencido." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demande croissante</span><h3>Action prud'homale avec avocat</h3><p>Si l'affaire va en justice, un avocat en droit du travail habilité au Chili de notre réseau s'en charge, avec notre suivi.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Demanda%20Laboral%20con%20Abogado." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Licenciement abusif</h3><p>Vous avez 60 jours ouvrables après le licenciement pour réclamer. Nous examinons la lettre, le solde de tout compte et ce qui vous est dû.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Despido%20Injustificado." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>On vous a fait signer une démission ?</h3><p>Une démission non ratifiée devant un officier habilité ne vaut pas comme telle. Nous voyons s'il faut réclamer comme licenciement.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20%C2%BFTe%20hicieron%20firmar%20la%20renuncia%3F." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Solde de tout compte et cotisations impayées</h3><p>Calcul de ce qui vous revient, réclamation auprès de l'Inspection du travail et recouvrement des cotisations retraite, santé et chômage.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Finiquito%20y%20Cotizaciones%20Impagas." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Harcèlement au travail et loi Karin</h3><p>Signalement de harcèlement moral ou sexuel et de violence au travail, en protégeant votre situation migratoire.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acoso%20Laboral%20y%20Ley%20Karin." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Travail sans contrat ou avec un permis expiré</h3><p>Vos droits de salarié ne dépendent pas de votre situation migratoire. Nous régularisons le contrat et le visa en même temps.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Trabajo%20sin%20Contrato%20o%20con%20Permiso%20Vencido." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Action prud'homale avec avocat</h3><p>Si l'affaire va en justice, un avocat en droit du travail habilité au Chili de notre réseau s'en charge, avec notre suivi.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Demanda%20Laboral%20con%20Abogado." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
     </div>
 
     <!-- DENUNCIA POR DEMORA ADMINISTRATIVA -->
@@ -378,7 +527,7 @@
             <div class="diag-feature">Sans réponse, les preuves sont prêtes pour un recours en protection</div>
           </div>
           <div class="diag-cta-row">
-            <a href="https://wa.me/56948920125?text=Hola%2C%20mi%20tr%C3%A1mite%20en%20Migraciones%20lleva%20m%C3%A1s%20de%206%20meses%20sin%20respuesta%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa." class="btn-primary" target="_blank" rel="noopener">Je veux dénoncer le retard →</a>
+            <span class="s-precio">Honoraires 120 000 CLP</span> <a href="https://wa.me/56948920125?text=Hola%2C%20mi%20tr%C3%A1mite%20en%20Migraciones%20lleva%20m%C3%A1s%20de%206%20meses%20sin%20respuesta%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa." class="btn-primary" target="_blank" rel="noopener">Je veux dénoncer le retard →</a>
           </div>
         </div>
         <div>
@@ -398,64 +547,66 @@
 
   <!-- EMPRESAS -->
   <div class="tab-panel" id="tab-empresas">
+    <p class="cita-franja">Premier rendez-vous : en ligne 30 000 CLP · en personne 60 000 CLP. <a href="#precios">Voir les prix</a></p>
     <div class="panel-intro">
       <h2>Pour les <em>entreprises et PME</em></h2>
       <p>Sociétés, licences, études de titres, conformité migratoire et visas. Ce qui exige une signature est signé par un avocat habilité au Chili de notre réseau.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-empresas">Très demandé</span><h3>Création d’entreprise en 48 heures</h3><p>SpA, EIRL ou SA, avec début d’activités et RUT. Pour les entrepreneurs migrants.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Constituci%C3%B3n%20de%20Empresas%20en%2048%20horas." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card" id="diagnostico"><div class="s-num">02</div><span class="s-badge badge-diferenciador">Diagnostic Express</span><h3>Conformité migratoire en entreprise</h3><p>Nous examinons votre personnel étranger et, sous 48 heures, vous remettons un rapport sur ce qu’il faut corriger avant un contrôle.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." class="btn-contratar" target="_blank">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-empresas">Très demandé</span><h3>Visas liés à un contrat — Entreprises</h3><p>Visas pour les travailleurs étrangers que votre entreprise veut embaucher.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visa%20ALR%20%E2%80%94%20Para%20Empresas." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Réactif</span><h3>Audit en cas de contrôle</h3><p>Si l’Inspection du travail, le SERMIG ou la PDI vous a déjà notifié, nous agissons sous 48 heures.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgent WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Saisonnier</span><h3>Conformité saisonnière — Tourisme antarctique</h3><p>Pour les entreprises de tourisme antarctique employant des équipages étrangers saisonniers.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Compliance%20Estacional%20%E2%80%94%20Turismo%20Ant%C3%A1rtico." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-empresas">Investissement</span><h3>Visas pour associés et investisseurs</h3><p>Visa pour les étrangers qui investissent ou sont associés dans des entreprises chiliennes.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visas%20para%20Socios%20e%20Inversionistas." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">07</div><span class="s-badge badge-empresas">Municipal</span><h3>Licences et permis municipaux</h3><p>Licences commerciales, professionnelles ou de débit de boissons et permis municipaux, sans amendes ni fermetures.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Patentes%20y%20permisos%20municipales." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">08</div><span class="s-badge badge-empresas">Immobilier</span><h3>Études de titres</h3><p>Avant d’acheter ou de louer un bien : titres, charges et dettes vérifiés, avec la signature d’un avocat habilité au Chili.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Estudio%20de%20t%C3%ADtulos." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">09</div><span class="s-badge badge-empresas">Particuliers et entreprises</span><h3>Candidature aux fonds SERCOTEC</h3><p>Nous révisons votre candidature au Capital Semilla Emprende ou Crece avant l’envoi : carte d’identité en cours de validité, début d’activités, domicile et dossier fiscal. La plupart des candidatures sont écartées pour des exigences formelles, pas pour le projet.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Postulaci%C3%B3n%20a%20fondos%20SERCOTEC." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Création d’entreprise en 48 heures</h3><p>SpA, EIRL ou SA, avec début d’activités et RUT. Pour les entrepreneurs migrants.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Constituci%C3%B3n%20de%20Empresas%20en%2048%20horas." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card" id="diagnostico"><span class="s-precio">Diagnostic Express · 80 000 CLP</span><h3>Conformité migratoire en entreprise</h3><p>Nous examinons votre personnel étranger et, sous 48 heures, vous remettons un rapport sur ce qu’il faut corriger avant un contrôle.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." class="btn-contratar" target="_blank">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Visas liés à un contrat — Entreprises</h3><p>Visas pour les travailleurs étrangers que votre entreprise veut embaucher.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visa%20ALR%20%E2%80%94%20Para%20Empresas." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Audit en cas de contrôle</h3><p>Si l’Inspection du travail, le SERMIG ou la PDI vous a déjà notifié, nous agissons sous 48 heures.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgent WhatsApp</a></div>
+      <div class="servicio-card"><h3>Conformité saisonnière — Tourisme antarctique</h3><p>Pour les entreprises de tourisme antarctique employant des équipages étrangers saisonniers.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Compliance%20Estacional%20%E2%80%94%20Turismo%20Ant%C3%A1rtico." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Visas pour associés et investisseurs</h3><p>Visa pour les étrangers qui investissent ou sont associés dans des entreprises chiliennes.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visas%20para%20Socios%20e%20Inversionistas." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Licences et permis municipaux</h3><p>Licences commerciales, professionnelles ou de débit de boissons et permis municipaux, sans amendes ni fermetures.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Patentes%20y%20permisos%20municipales." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Études de titres</h3><p>Avant d’acheter ou de louer un bien : titres, charges et dettes vérifiés, avec la signature d’un avocat habilité au Chili.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Estudio%20de%20t%C3%ADtulos." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Candidature aux fonds SERCOTEC</h3><p>Nous révisons votre candidature au Capital Semilla Emprende ou Crece avant l’envoi : carte d’identité en cours de validité, début d’activités, domicile et dossier fiscal. La plupart des candidatures sont écartées pour des exigences formelles, pas pour le projet.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Postulaci%C3%B3n%20a%20fondos%20SERCOTEC." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
     </div>
-    <!-- DIAGNÓSTICO EXPRESS — BLOQUE DESTACADO PRE-TABS -->
 </div>
 
   <!-- VENEZUELA -->
   <div class="tab-panel" id="tab-venezuela">
+    <p class="cita-franja">Premier rendez-vous : en ligne 30 000 CLP · en personne 60 000 CLP. <a href="#precios">Voir les prix</a></p>
     <div class="panel-intro" id="venezuela">
       <h2>Le Venezuela <em>depuis le Chili</em></h2>
       <p>Vos démarches au Venezuela, sans voyager. Droit vénézuélien avec José Manuel Simons, avocat au Venezuela, et un avocat collaborateur à Caracas.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-remoto">Venezuela</span><h3>Filiation pour les familles LGBTI</h3><p>Enfants de deux mères ou de deux pères, reconnus comme vénézuéliens. Forts de l’arrêt 1187/2016 du TSJ, que nous avons porté et gagné.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Doble%20filiaci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-remoto">Venezuela</span><h3>Procurations à signer au Chili ou en Amérique latine</h3><p>Procurations au format vénézuélien, à signer et apostiller au Chili.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Poderes%20para%20firmar%20en%20Chile%20o%20en%20LATAM." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-remoto">Venezuela</span><h3>Divorces, famille et successions</h3><p>Divorces, successions et biens au Venezuela, sans voyager.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Familia%20y%20herencias." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-remoto">Venezuela</span><h3>Documents et registres</h3><p>Actes, certificats, casiers et diplômes vénézuéliens, avec leur apostille.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Documentos%20y%20registros." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-remoto">Venezuela</span><h3>Passeport et démarches consulaires</h3><p>Passeport, prorogation et démarches auprès du SAIME et du consulat.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pasaporte%20y%20tr%C3%A1mites%20consulares." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-remoto">Venezuela</span><h3>Recours en amparo constitutionnel</h3><p>Recours en amparo devant les tribunaux vénézuéliens pour l’identité, les documents et les actes arbitraires.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Amparos%20constitucionales." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">07</div><span class="s-badge badge-remoto">Venezuela</span><h3>Droit administratif</h3><p>Réclamations auprès du SAREN, du SAIME et d’autres organismes quand une démarche est bloquée.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20administrativo." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">08</div><span class="s-badge badge-remoto">Venezuela</span><h3>Droit commercial</h3><p>Procès-verbaux, cessions d’actions et fermeture de sociétés vénézuéliennes, sans voyager.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20mercantil." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">09</div><span class="s-badge badge-remoto">Venezuela</span><h3>Retrait des fonds de retraite (AFP) au Chili</h3><p>Si vous quittez le Chili ou êtes déjà rentré, nous gérons le retrait de vos fonds de pension.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Retiro%20de%20fondos%20de%20AFP%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Filiation pour les familles LGBTI</h3><p>Enfants de deux mères ou de deux pères, reconnus comme vénézuéliens. Forts de l’arrêt 1187/2016 du TSJ, que nous avons porté et gagné.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Doble%20filiaci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Procurations à signer au Chili ou en Amérique latine</h3><p>Procurations au format vénézuélien, à signer et apostiller au Chili.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Poderes%20para%20firmar%20en%20Chile%20o%20en%20LATAM." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Divorces, famille et successions</h3><p>Divorces, successions et biens au Venezuela, sans voyager.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Familia%20y%20herencias." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Documents et registres</h3><p>Actes, certificats, casiers et diplômes vénézuéliens, avec leur apostille.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Documentos%20y%20registros." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Passeport et démarches consulaires</h3><p>Passeport, prorogation et démarches auprès du SAIME et du consulat.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pasaporte%20y%20tr%C3%A1mites%20consulares." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Recours en amparo constitutionnel</h3><p>Recours en amparo devant les tribunaux vénézuéliens pour l’identité, les documents et les actes arbitraires.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Amparos%20constitucionales." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Droit administratif</h3><p>Réclamations auprès du SAREN, du SAIME et d’autres organismes quand une démarche est bloquée.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20administrativo." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Droit commercial</h3><p>Procès-verbaux, cessions d’actions et fermeture de sociétés vénézuéliennes, sans voyager.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20mercantil." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Retrait des fonds de retraite (AFP) au Chili</h3><p>Si vous quittez le Chili ou êtes déjà rentré, nous gérons le retrait de vos fonds de pension.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Retiro%20de%20fondos%20de%20AFP%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
     </div>
-    <p style="margin-top:1.5rem;font-size:.85rem;opacity:.75;">Le droit vénézuélien est exercé par José Manuel Simons en tant qu’avocat au Venezuela. Au Chili, Anteros Legal ne représente pas devant les tribunaux chiliens sans un avocat habilité au Chili.</p>
+    <p class="vz-nota">Le droit vénézuélien est exercé par José Manuel Simons en tant qu’avocat au Venezuela. Au Chili, Anteros Legal ne représente pas devant les tribunaux chiliens sans un avocat habilité au Chili.</p>
   </div>
 
   <!-- LATAM REMOTO -->
   <div class="tab-panel" id="tab-latam">
+    <p class="cita-franja">Premier rendez-vous : en ligne 30 000 CLP · en personne 60 000 CLP. <a href="#precios">Voir les prix</a></p>
     <div class="panel-intro">
       <h2>Amérique latine <em>à distance</em></h2>
       <p>Pour les Latino-Américains qui veulent venir au Chili : nous commençons avant votre départ.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-remoto">100 % à distance</span><h3>Accompagnement migratoire complet</h3><p>De votre pays à la résidence définitive au Chili, avec une feuille de route claire.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acompa%C3%B1amiento%20Migratorio%20Completo." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-remoto">100 % à distance</span><h3>Forfait séjour définitif</h3><p>Du premier visa à la résidence définitive, sans démarches perdues.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Paquete%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-emergente">Entreprises</span><h3>PME latino-américaines au Chili</h3><p>Pour les entreprises latino-américaines qui veulent opérer au Chili : société, conformité et visas.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20PYMES%20LATAM%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Accompagnement migratoire complet</h3><p>De votre pays à la résidence définitive au Chili, avec une feuille de route claire.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acompa%C3%B1amiento%20Migratorio%20Completo." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>Forfait séjour définitif</h3><p>Du premier visa à la résidence définitive, sans démarches perdues.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Paquete%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
+      <div class="servicio-card"><h3>PME latino-américaines au Chili</h3><p>Pour les entreprises latino-américaines qui veulent opérer au Chili : société, conformité et visas.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20PYMES%20LATAM%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Nous consulter</a></div>
     </div>
 
   </div>
   <!-- RECURSOS DIGITALES -->
   <div class="tab-panel" id="tab-recursos">
-    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:2rem;flex-wrap:wrap;gap:1rem;">
-      <h3 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.9rem;color:var(--marfil);">Guides et manuels <em style="color:var(--dorado);">à garder avec vous</em></h3>
-      <p style="color:#888;font-size:.85rem;max-width:340px;line-height:1.6;">Documents téléchargeables, rédigés en espagnol. Achat direct, accès immédiat, sans abonnement. Prix en CLP et leur équivalent en USD.</p>
+    <div class="recursos-head">
+      <h3>Guides et manuels <em style="color:var(--dorado);">à garder avec vous</em></h3>
+      <p>Documents téléchargeables, rédigés en espagnol. Achat direct, accès immédiat, sans abonnement. Prix en CLP et leur équivalent en USD.</p>
     </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5px;background:rgba(255,255,255,0.06);">
+  <div class="productos-grid">
   
       <!-- Expediente Migratorio 2026 (GRATIS, acceso libre) -->
       <div class="producto-card">
@@ -642,7 +793,7 @@
   </div>
 
   <div class="asesor-nota">
-    Vous ne savez pas quel forfait vous correspond ? Commencez par un <a onclick="document.querySelector('#diagnostico').scrollIntoView({behavior:'smooth'})">Diagnostic Express</a> et nous déciderons ensemble.
+    Vous ne savez pas quel forfait vous correspond ? Commencez par un <a href="#diagnostico">Diagnostic Express</a> et nous déciderons ensemble.
   </div>
 </div>
   </div>
@@ -685,10 +836,22 @@ function switchTab(tab, btn) {
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('tab-' + tab).classList.add('active');
   btn.classList.add('active');
+  var sec = document.querySelector('.tabs-nav');
+  if (sec && sec.getBoundingClientRect().top < 90) document.getElementById('tab-' + tab).scrollIntoView();
 }
-</script>
-<script>
-(function(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el.closest('.tab-panel');if(!p)return;var k=p.id.replace('tab-','');var b=[...document.querySelectorAll('.tab-btn')].find(x=>(x.getAttribute('onclick')||'').indexOf("'"+k+"'")>-1);if(b){switchTab(k,b);setTimeout(function(){el.scrollIntoView();},50);}})();
+function irA() {
+  var h = location.hash.slice(1); if (!h) return;
+  var el = document.getElementById(h); if (!el) return;
+  var p = el.closest('.tab-panel');
+  if (p) {
+    var k = p.id.replace('tab-', '');
+    var b = [...document.querySelectorAll('.tab-btn')].find(x => (x.getAttribute('onclick') || '').indexOf("'" + k + "'") > -1);
+    if (b) switchTab(k, b);
+  }
+  setTimeout(function () { el.scrollIntoView(); }, 50);
+}
+irA();
+window.addEventListener('hashchange', irA);
 </script>
 </body>
 </html>
