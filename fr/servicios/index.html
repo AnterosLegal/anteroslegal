@@ -3,10 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Services juridiques | Anteros Legal</title>
+<title>Conseil en immigration au Chili et démarches au Venezuela : services et prix · Anteros Legal</title>
 <link rel="canonical" href="https://anteroslegal.cl/fr/servicios/">
-<meta name="description" content="Services juridiques d&#x27;Anteros Legal : régularisation, défense contre l&#x27;expulsion, conseil en droit du travail pour les salariés, conformité des entreprises et Anteros Asesor — conseil juridique mensuel continu.">
+<meta name="description" content="Titres de séjour, naturalisation, défense contre l’expulsion et démarches bloquées au SERMIG ; démarches au Venezuela sans voyager et conformité pour les entreprises. Rendez-vous en ligne : 30 000 CLP.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Conseil en immigration au Chili et démarches au Venezuela : services et prix · Anteros Legal">
+<meta property="og:description" content="Titres de séjour, naturalisation, défense contre l’expulsion et démarches bloquées au SERMIG ; démarches au Venezuela sans voyager et conformité pour les entreprises. Rendez-vous en ligne : 30 000 CLP.">
+<meta property="og:url" content="https://anteroslegal.cl/fr/servicios/">
+<meta property="og:image" content="https://anteroslegal.cl/images/logo.jpg">
+<meta property="og:site_name" content="Anteros Legal">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{--negro:#0a0a0a;--marfil:#f5f0e8;--dorado:#b8963e;--dorado-oscuro:#8a6f2d;--gris:#5a5a5a;--gris-claro:#e8e4dc;--blanco:#fafaf7;--verde:#2d5a3d;--verde-claro:#e8f0eb;}
@@ -364,14 +371,352 @@
     :root{--navh:88px;}
     .hero{padding:calc(var(--navh) + 2.5rem) 5% 2.5rem;}
     .precios{padding:3rem 5%;}
-    .citas,.precios-grupos{grid-template-columns:1fr;}
+    .citas,.precios-grupos{grid-template-columns:minmax(0,1fr);}
+    .precio-item>div:first-child{min-width:0;overflow-wrap:anywhere;}
+    .footer-links{flex-wrap:wrap;gap:0.6rem 1.2rem;}
     .tabs-intro{padding:3rem 5% 1rem;}
     .tabs-nav{padding:0.5rem 5%;}
     .tab-panel,#tab-planes.active{padding:2rem 5% 3.5rem;}
     #denuncia-demora{padding:1.6rem 1.2rem;}
     .pasos{grid-template-columns:1fr;}
   }
+
+  /* ===== Buscadores y celular (dic-2026) ===== */
+  .nav-logo-text{white-space:nowrap;}
+  .nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:0.4rem;background:none;border:1px solid var(--linea);border-radius:8px;cursor:pointer;padding:0 11px;}
+  .nav-toggle span{display:block;height:1.5px;background:var(--negro);transition:transform .2s,opacity .2s;}
+  nav.nav-abierto .nav-toggle span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+  nav.nav-abierto .nav-toggle span:nth-child(2){opacity:0;}
+  nav.nav-abierto .nav-toggle span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+  .faq{padding:4.5rem 7%;background:var(--marfil);}
+  .faq-inner{max-width:860px;}
+  .faq h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:300;margin-bottom:1.4rem;}
+  .faq h2 em{font-style:italic;color:var(--dorado);}
+  .faq details{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);margin-bottom:0.6rem;}
+  .faq summary{cursor:pointer;list-style:none;padding:1.05rem 3rem 1.05rem 1.3rem;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;line-height:1.3;position:relative;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-family:'DM Sans',sans-serif;font-size:1.3rem;color:var(--dorado);}
+  .faq details[open] summary::after{content:"–";}
+  .faq details p{padding:0 1.3rem 1.2rem;color:var(--gris);font-size:0.92rem;line-height:1.7;}
+  .barra-movil{display:none;}
+  @media(max-width:900px){
+    nav{padding:0.7rem 4%;flex-wrap:nowrap;gap:0.5rem;}
+    .nav-logo img{height:30px;}
+    .nav-logo-text{font-size:1.05rem;}
+    .lang-mini{margin-left:auto;}
+    .nav-toggle{display:flex;order:3;flex:0 0 auto;}
+    nav .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--blanco);border-bottom:1px solid var(--linea);box-shadow:0 18px 30px -20px rgba(0,0,0,0.35);padding:0.4rem 5% 1rem;}
+    nav.nav-abierto .nav-links{display:flex;}
+    nav .nav-links li a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--linea);font-size:0.9rem;}
+    nav .nav-links li:last-child a{border-bottom:0;justify-content:center;margin-top:0.8rem;border-radius:999px;}
+    :root{--navh:68px;}
+    .hero h1{font-size:clamp(2rem,8.5vw,2.6rem);}
+    .hero h1 br{display:none;}
+    .hero-atajos{gap:0.45rem;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%;}
+    .hero-content{min-width:0;width:100%;}
+    .hero-atajos::-webkit-scrollbar{display:none;}
+    .hero-atajos a{flex:0 0 auto;}
+    .hero-atajos a{border:1px solid rgba(245,240,232,0.22);border-radius:999px;padding:0.5rem 0.85rem;}
+    .btn-oro,.btn-linea{min-height:48px;justify-content:center;}
+    .tab-btn{min-height:42px;}
+    .precio-valor a{display:inline-block;padding:0.7rem 0 0.35rem;}
+    .hero-atajos a{padding:0.62rem 0.95rem;}
+    .servicio-card .btn-contratar{display:inline-flex;align-items:center;min-height:44px;}
+    .cita-btn{min-height:44px;display:inline-flex;align-items:center;}
+    .faq{padding:3rem 5%;}
+    .faq summary{font-size:1.1rem;}
+    .barra-movil{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:120;gap:0.5rem;padding:0.6rem 4% calc(0.6rem + env(safe-area-inset-bottom));background:rgba(250,250,247,0.97);backdrop-filter:blur(10px);border-top:1px solid var(--linea);}
+    .barra-movil a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;text-decoration:none;font-size:0.86rem;font-weight:500;text-align:center;line-height:1.2;padding:0 0.8rem;}
+    .bm-cita{background:var(--dorado);color:var(--negro);}
+    .bm-wa{background:var(--negro);color:var(--marfil);flex:0 0 38%!important;}
+    body{padding-bottom:70px;}
+  }
 </style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://anteroslegal.cl/servicios/#pagina",
+   "url": "https://anteroslegal.cl/servicios/",
+   "name": "Conseil en immigration au Chili et démarches au Venezuela : services et prix · Anteros Legal",
+   "description": "Titres de séjour, naturalisation, défense contre l’expulsion et démarches bloquées au SERMIG ; démarches au Venezuela sans voyager et conformité pour les entreprises. Rendez-vous en ligne : 30 000 CLP.",
+   "about": {
+    "@id": "https://anteroslegal.cl/#firma"
+   },
+   "breadcrumb": {
+    "@id": "https://anteroslegal.cl/servicios/#migas"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://anteroslegal.cl/servicios/#migas",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Anteros Legal",
+     "item": "https://anteroslegal.cl/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services et prix",
+     "item": "https://anteroslegal.cl/servicios/"
+    }
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://anteroslegal.cl/#firma",
+   "name": "Anteros Legal",
+   "url": "https://anteroslegal.cl/",
+   "telephone": "+56948920125",
+   "image": "https://anteroslegal.cl/images/logo.jpg",
+   "priceRange": "$$",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Chile"
+    },
+    {
+     "@type": "Country",
+     "name": "Venezuela"
+    },
+    {
+     "@type": "City",
+     "name": "Punta Arenas"
+    },
+    {
+     "@type": "City",
+     "name": "Santiago"
+    }
+   ],
+   "knowsAbout": [
+    "Conseil en immigration au Chili",
+    "Résidence temporaire",
+    "Résidence définitive",
+    "Naturalisation chilienne",
+    "Défense contre l’expulsion",
+    "Recours de protection",
+    "Conseil en droit du travail",
+    "Conformité migratoire",
+    "Démarches au Venezuela depuis le Chili"
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services et prix",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "price": "30000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Rendez-vous en ligne",
+       "description": "30 minutes en ligne. Nous examinons votre cas et vous disons quelle voie convient et combien cela coûte.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "60000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Rendez-vous en personne",
+       "description": "60 minutes, à Punta Arenas ou à Santiago, avec vos documents.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "504000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Régularisation migratoire",
+       "description": "Ou 3 versements de 168 000 CLP. Accompagnement jusqu’à la décision.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "420000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Résidence temporaire",
+       "description": "Ou 3 versements de 140 000 CLP. Depuis le Chili ou l’étranger.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "300000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Lettre de naturalisation",
+       "description": "Ou 3 versements de 100 000 CLP. Avec suivi jusqu’au décret.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "120000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Plainte pour retard administratif",
+       "description": "Ou 3 versements de 40 000 CLP. Si vous allez ensuite au recours de protection, le montant est entièrement déduit.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "594000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Recours de protection",
+       "description": "Commencez avec 50 % ou payez en 3 versements sans intérêts.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "350000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Défense contre une expulsion",
+       "description": "Réclamation devant la Cour d’appel. Les délais courent à partir de la notification.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "80000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Diagnostic Express pour entreprises",
+       "description": "Un rapport sur votre personnel étranger en 48 heures.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "price": "80000",
+      "priceCurrency": "CLP",
+      "url": "https://anteroslegal.cl/servicios/#precios",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Anteros Asesor pour entreprises",
+       "description": "Conseil juridique mensuel : consultations, contrats et WhatsApp prioritaire.",
+       "provider": {
+        "@id": "https://anteroslegal.cl/#firma"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://anteroslegal.cl/servicios/#preguntas",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Combien coûte un conseil en immigration ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le premier rendez-vous en ligne, de 30 minutes, coûte 30 000 CLP, et le rendez-vous en personne, de 60 minutes à Punta Arenas ou à Santiago, 60 000 CLP. Nous examinons votre cas et vous disons quelle voie convient et combien cela coûte avant de commencer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien coûtent la résidence temporaire et la naturalisation chilienne ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La résidence temporaire coûte 420 000 CLP et la lettre de naturalisation 300 000 CLP ; les deux peuvent se payer en 3 versements sans intérêts. La régularisation migratoire coûte 504 000 CLP. Les frais perçus par l’État se paient à part."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Que faire si ma démarche au SERMIG attend depuis plus de six mois ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La première étape est la plainte pour retard administratif de l’article 64 de la loi 19.880, qui coûte 120 000 CLP. Si l’autorité ne répond pas, vient ensuite le recours de protection avec la réclamation préalable déjà prouvée, comme l’exige la Cour suprême depuis novembre 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Que faire si l’on m’a notifié une expulsion ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Écrivez-nous immédiatement sur WhatsApp au +56 9 4892 0125 : les délais pour réclamer devant la Cour d’appel courent à partir de la notification. La défense contre une expulsion coûte 350 000 CLP."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Pouvez-vous faire mes démarches au Venezuela sans que je voyage ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Procurations, divorces, successions, actes et casiers apostillés, passeport et filiation pour les familles LGBTI, avec José Manuel Simons, avocat au Venezuela, et un avocat partenaire à Caracas. Chaque démarche est chiffrée lors du premier rendez-vous."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Travaillez-vous en dehors de Punta Arenas ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Nous recevons sur rendez-vous à Punta Arenas et à Santiago, et en ligne dans tout le Chili, au Venezuela et en Amérique latine."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment savoir si mon entreprise respecte la loi en embauchant des étrangers ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Avec le Diagnostic Express, qui coûte 80 000 CLP : nous examinons la situation migratoire de votre personnel étranger et, en 48 heures ouvrables, nous vous remettons un rapport sur ce qu’il faut corriger avant un contrôle."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 
 <!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/servicios/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/servicios/"><link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/servicios/"><link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/servicios/"><link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/servicios/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/servicios/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
 </head>
@@ -381,7 +726,8 @@
     <img src="../../images/logo.jpg" alt="Anteros Legal" onerror="this.style.display='none'">
     <span class="nav-logo-text">Anteros Legal</span>
   </a>
-  <ul class="nav-links">
+  <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="menu-principal">
     <li><a href="../">Accueil</a></li>
     <li><a href="../../la-firma/">Le Cabinet (ES)</a></li>
     <li><a href="./">Services</a></li>
@@ -396,9 +742,9 @@
 <!-- HERO -->
 <div class="hero">
   <div class="hero-content">
-    <div class="hero-label">Domaines d’intervention</div>
-    <h1>Des solutions juridiques<br>à chaque <em>étape</em></h1>
-    <p>Pour les particuliers, les familles et les entreprises. À Punta Arenas, à Santiago et à distance.</p>
+    <div class="hero-label">Services et prix</div>
+    <h1>Conseil en immigration au Chili<br>et démarches au <em>Venezuela</em></h1>
+    <p>Titres de séjour, naturalisation, défense contre l’expulsion, droit du travail et entreprises. À Punta Arenas, à Santiago et en ligne dans tout le Chili.</p>
     <div class="hero-acciones">
       <a class="btn-oro" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Prenez rendez-vous en ligne</a> <a class="btn-linea" href="https://wa.me/56948920125" target="_blank" rel="noopener">Écrivez-nous sur WhatsApp</a>
     </div>
@@ -411,7 +757,7 @@
 <!-- PRECIOS DE ENTRADA -->
 <section class="precios" id="precios">
   <div class="precios-head">
-    <h2>Prix <em>d’entrée</em></h2>
+    <h2>Combien ça coûte : <em>prix d’entrée</em></h2>
     <p>Les services les plus demandés, avec nos honoraires. Les frais perçus par l’État se paient à part. Deux personnes ou plus de la même famille : 20 % de réduction.</p>
   </div>
   <div class="citas">
@@ -458,7 +804,7 @@
 <!-- TABS -->
 <div class="tabs-section">
   <div class="tabs-intro">
-    <h2>Domaines <em>d’intervention</em></h2>
+    <h2>Services juridiques <em>par domaine</em></h2>
     <p>Choisissez votre cas. Si vous ne savez pas par où commencer, écrivez-nous.</p>
   </div>
   <div class="tabs-nav">
@@ -474,7 +820,7 @@
   <div class="tab-panel active" id="tab-personas">
     <p class="cita-franja">Premier rendez-vous : en ligne 30 000 CLP · en personne 60 000 CLP. <a href="#precios">Voir les prix</a></p>
     <div class="panel-intro">
-      <h2>Pour les <em>particuliers et les familles</em></h2>
+      <h2>Démarches migratoires <em>pour les personnes et les familles</em></h2>
       <p>Résidences, regroupement familial et naturalisation au Chili, jusqu’à la décision.</p>
     </div>
     <div class="servicios-grid">
@@ -487,7 +833,7 @@
     </div>
     <div class="grupo-sep"></div>
     <div class="panel-intro">
-      <h2>Défense &amp; <em>urgences</em></h2>
+      <h2>Défense contre l’expulsion <em>et urgences</em></h2>
       <p>Quand le temps joue contre vous.</p>
     </div>
     <div class="servicios-grid">
@@ -501,7 +847,7 @@
 
     <div class="grupo-sep"></div>
     <div class="panel-intro" id="laboral">
-      <h2>Travail &amp; <em>Droits des salariés</em></h2>
+      <h2>Droit du travail <em>pour les salariés</em></h2>
       <p>Conseil en droit du travail pour les travailleuses et travailleurs, avec ou sans visa en cours : licenciements, démissions, soldes de tout compte et cotisations.</p>
     </div>
     <div class="servicios-grid">
@@ -549,7 +895,7 @@
   <div class="tab-panel" id="tab-empresas">
     <p class="cita-franja">Premier rendez-vous : en ligne 30 000 CLP · en personne 60 000 CLP. <a href="#precios">Voir les prix</a></p>
     <div class="panel-intro">
-      <h2>Pour les <em>entreprises et PME</em></h2>
+      <h2>Entreprises : <em>conformité migratoire et sociétés</em></h2>
       <p>Sociétés, licences, études de titres, conformité migratoire et visas. Ce qui exige une signature est signé par un avocat habilité au Chili de notre réseau.</p>
     </div>
     <div class="servicios-grid">
@@ -569,7 +915,7 @@
   <div class="tab-panel" id="tab-venezuela">
     <p class="cita-franja">Premier rendez-vous : en ligne 30 000 CLP · en personne 60 000 CLP. <a href="#precios">Voir les prix</a></p>
     <div class="panel-intro" id="venezuela">
-      <h2>Le Venezuela <em>depuis le Chili</em></h2>
+      <h2>Démarches au Venezuela <em>depuis le Chili</em></h2>
       <p>Vos démarches au Venezuela, sans voyager. Droit vénézuélien avec José Manuel Simons, avocat au Venezuela, et un avocat collaborateur à Caracas.</p>
     </div>
     <div class="servicios-grid">
@@ -590,7 +936,7 @@
   <div class="tab-panel" id="tab-latam">
     <p class="cita-franja">Premier rendez-vous : en ligne 30 000 CLP · en personne 60 000 CLP. <a href="#precios">Voir les prix</a></p>
     <div class="panel-intro">
-      <h2>Amérique latine <em>à distance</em></h2>
+      <h2>S’installer au Chili <em>depuis l’Amérique latine</em></h2>
       <p>Pour les Latino-Américains qui veulent venir au Chili : nous commençons avant votre départ.</p>
     </div>
     <div class="servicios-grid">
@@ -611,7 +957,7 @@
       <!-- Expediente Migratorio 2026 (GRATIS, acceso libre) -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/expediente-2026.jpg" alt="Expediente Migratorio 2026 : 295 expulsions prononcées à Magallanes, seulement 48 exécutées" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/expediente-2026.jpg" alt="Expediente Migratorio 2026 : 295 expulsions prononcées à Magallanes, seulement 48 exécutées" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Nouveau</span>
         </div>
         <div class="producto-body">
@@ -627,7 +973,7 @@
       <!-- Barómetro Emprendedor 2026 (GRATIS) -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Gratuit</span>
         </div>
         <div class="producto-body">
@@ -659,7 +1005,7 @@
       <!-- Producto 1 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/recursos.jpg" alt="Guide des ressources pour les migrants au Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/recursos.jpg" alt="Guide des ressources pour les migrants au Chili" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Ebook</span>
         </div>
         <div class="producto-body">
@@ -675,7 +1021,7 @@
       <!-- Producto 2 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/salud.jpg" alt="Guide du système de santé au Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/salud.jpg" alt="Guide du système de santé au Chili" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Ebook</span>
         </div>
         <div class="producto-body">
@@ -691,7 +1037,7 @@
       <!-- Producto 3 -->
       <div class="producto-card">
         <div class="producto-img-wrap">
-          <img src="../../images/trabajadores.jpg" alt="Manuel des droits des travailleurs étrangers" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/trabajadores.jpg" alt="Manuel des droits des travailleurs étrangers" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge">Manuel</span>
         </div>
         <div class="producto-body">
@@ -707,7 +1053,7 @@
       <!-- Producto 4 -->
       <div class="producto-card producto-card--destacado">
         <div class="producto-img-wrap">
-          <img src="../../images/invertir.jpg" alt="Guide pour investir au Chili" onerror="this.parentElement.style.background='#1a1a1a'">
+          <img loading="lazy" decoding="async" src="../../images/invertir.jpg" alt="Guide pour investir au Chili" onerror="this.parentElement.style.background='#1a1a1a'">
           <span class="producto-badge producto-badge--gold">Premium</span>
         </div>
         <div class="producto-body">
@@ -812,6 +1158,20 @@
   </div>
 </div>
 
+<!-- PREGUNTAS FRECUENTES -->
+<section class="faq" id="preguntas">
+  <div class="faq-inner">
+    <h2>Questions <em>fréquentes</em></h2>
+    <details><summary>Combien coûte un conseil en immigration ?</summary><p>Le premier rendez-vous en ligne, de 30 minutes, coûte 30 000 CLP, et le rendez-vous en personne, de 60 minutes à Punta Arenas ou à Santiago, 60 000 CLP. Nous examinons votre cas et vous disons quelle voie convient et combien cela coûte avant de commencer.</p></details>
+    <details><summary>Combien coûtent la résidence temporaire et la naturalisation chilienne ?</summary><p>La résidence temporaire coûte 420 000 CLP et la lettre de naturalisation 300 000 CLP ; les deux peuvent se payer en 3 versements sans intérêts. La régularisation migratoire coûte 504 000 CLP. Les frais perçus par l’État se paient à part.</p></details>
+    <details><summary>Que faire si ma démarche au SERMIG attend depuis plus de six mois ?</summary><p>La première étape est la plainte pour retard administratif de l’article 64 de la loi 19.880, qui coûte 120 000 CLP. Si l’autorité ne répond pas, vient ensuite le recours de protection avec la réclamation préalable déjà prouvée, comme l’exige la Cour suprême depuis novembre 2026.</p></details>
+    <details><summary>Que faire si l’on m’a notifié une expulsion ?</summary><p>Écrivez-nous immédiatement sur WhatsApp au +56 9 4892 0125 : les délais pour réclamer devant la Cour d’appel courent à partir de la notification. La défense contre une expulsion coûte 350 000 CLP.</p></details>
+    <details><summary>Pouvez-vous faire mes démarches au Venezuela sans que je voyage ?</summary><p>Oui. Procurations, divorces, successions, actes et casiers apostillés, passeport et filiation pour les familles LGBTI, avec José Manuel Simons, avocat au Venezuela, et un avocat partenaire à Caracas. Chaque démarche est chiffrée lors du premier rendez-vous.</p></details>
+    <details><summary>Travaillez-vous en dehors de Punta Arenas ?</summary><p>Oui. Nous recevons sur rendez-vous à Punta Arenas et à Santiago, et en ligne dans tout le Chili, au Venezuela et en Amérique latine.</p></details>
+    <details><summary>Comment savoir si mon entreprise respecte la loi en embauchant des étrangers ?</summary><p>Avec le Diagnostic Express, qui coûte 80 000 CLP : nous examinons la situation migratoire de votre personnel étranger et, en 48 heures ouvrables, nous vous remettons un rapport sur ce qu’il faut corriger avant un contrôle.</p></details>
+  </div>
+</section>
+
 <!-- CTA -->
 <div class="cta">
   <div class="cta-inner">
@@ -822,6 +1182,8 @@
     <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-dark" target="_blank">Parlons-en →</a>
   </div>
 </div>
+
+<div class="barra-movil" role="navigation" aria-label="Contact rapide"><a class="bm-cita" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Rendez-vous · 30 000 CLP</a><a class="bm-wa" href="https://wa.me/56948920125" target="_blank" rel="noopener">WhatsApp</a></div>
 
 <footer>
   <span>© 2026 Anteros Legal SpA</span>
@@ -852,6 +1214,16 @@ function irA() {
 }
 irA();
 window.addEventListener('hashchange', irA);
+(function () {
+  var nav = document.querySelector('nav'), b = document.querySelector('.nav-toggle');
+  if (!nav || !b) return;
+  function cerrar() { nav.classList.remove('nav-abierto'); b.setAttribute('aria-expanded', 'false'); }
+  b.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('nav-abierto');
+    b.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+  });
+  nav.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', cerrar); });
+})();
 </script>
 </body>
 </html>
