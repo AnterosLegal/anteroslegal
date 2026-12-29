@@ -107,6 +107,8 @@ def build(lang, cols_by_lang):
     topbar = topbar.replace('<a href="#" class="active">', f'<a href="{pre}columnas.html" class="active">')
     topbar = prefix_rel(topbar, pre).replace(f'href="{pre}{pre}', f'href="{pre}')
     cta = between(t, '<section class="cta">', '</section>')
+    # Línea de cierre comercial de cada columna (se edita en columnas.html).
+    cierre = between(t, '<p class="cierre">', '</p>')
     footer = prefix_rel(between(t, '<footer>', '</footer>'), pre)
     romans = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX']
     written = []
@@ -227,6 +229,7 @@ def build(lang, cols_by_lang):
         <strong>{L['role']}</strong>
         <span class="role">{L['sub']}</span>
       </div>
+      {cierre}
     </div>
     {related}
     {'<div class="src-note">' + body_links(c['sourceNote'], pre) + '</div>' if c.get('sourceNote') else ''}

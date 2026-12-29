@@ -242,6 +242,8 @@ POST = {
         ('>Compartir esta columna<', '>Share this column<'),
         ('Consultora Boutique · Migración & Empresas', 'Boutique firm · Immigration & Business'),
         ('🔗 Copiar enlace</button>', '🔗 Copy link</button>'),
+        ('<span>¿Tu trámite lleva más de seis meses? <strong>Diagnóstico de demora por $30.000.</strong></span>',
+         '<span>Has your immigration application been pending for more than six months? <strong>Delay review for CLP 30,000.</strong></span>'),
     ],
 }
 
