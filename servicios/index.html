@@ -55,25 +55,6 @@
   .diag-precio-bullets div::before{content:'·';color:var(--dorado);font-weight:bold;}
 
   /* TABS */
-  /* PRECIOS DE ENTRADA */
-  .precios{padding:4rem 7% 3.5rem;background:var(--marfil);border-bottom:1px solid var(--gris-claro);scroll-margin-top:80px;}
-  .precios-head{max-width:760px;margin-bottom:2rem;}
-  .precios-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.5rem;}
-  .precios-head h2 em{font-style:italic;color:var(--dorado);}
-  .precios-head p{color:var(--gris);font-size:0.92rem;line-height:1.7;}
-  .precios-lista{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem;border-top:1px solid var(--gris-claro);}
-  .precio-item{display:flex;justify-content:space-between;gap:1.5rem;align-items:flex-start;padding:1.15rem 0;border-bottom:1px solid var(--gris-claro);}
-  .precio-item h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;line-height:1.25;margin-bottom:0.25rem;}
-  .precio-item p{color:var(--gris);font-size:0.84rem;line-height:1.55;}
-  .precio-item.destacado h3{color:var(--dorado-oscuro);}
-  .precio-valor{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:0.45rem;}
-  .precio-valor b{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:500;white-space:nowrap;}
-  .precio-valor small{font-family:'DM Sans',sans-serif;font-size:0.75rem;color:var(--gris);margin-left:2px;}
-  .precio-valor a{font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--negro);text-decoration:none;border-bottom:1px solid var(--dorado);padding-bottom:1px;}
-  .precio-valor a:hover{color:var(--dorado-oscuro);}
-  .precios-nota{margin-top:1.6rem;font-size:0.88rem;color:var(--gris);}
-  .precios-nota a{color:var(--negro);}
-  @media(max-width:820px){.precios{padding:3rem 5%;}.precios-lista{grid-template-columns:1fr;}}
   .tabs-section{background:var(--blanco);}
   .tabs-intro{padding:3rem 7% 1rem;}
   .tabs-intro h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.4rem;}
@@ -254,6 +235,142 @@
   .portada-tipo strong em { color: var(--dorado); }
   .producto-img-wrap img.sobre-portada { position: relative; z-index: 1; }
   #tab-recursos.active{background:var(--negro);}
+
+  /* ===== Rediseño dic-2026: orden, aire y lectura ===== */
+  :root{--navh:76px;--radio:10px;--linea:#e6e1d6;}
+  html{scroll-padding-top:calc(var(--navh) + 60px);}
+  .hero{min-height:0;padding:calc(var(--navh) + 3.5rem) 7% 3rem;align-items:flex-start;}
+  .hero h1{margin-bottom:0.9rem;}
+  .hero-acciones{display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1.8rem;}
+  .btn-oro,.btn-linea{display:inline-flex;align-items:center;padding:0.85rem 1.5rem;border-radius:999px;font-size:0.82rem;font-weight:500;text-decoration:none;letter-spacing:0.02em;transition:all .2s;}
+  .btn-oro{background:var(--dorado);color:var(--negro);}
+  .btn-oro:hover{background:#cfae5a;}
+  .btn-linea{border:1px solid rgba(245,240,232,0.35);color:var(--marfil);}
+  .btn-linea:hover{border-color:var(--dorado);color:var(--dorado);}
+  .hero-atajos{display:flex;flex-wrap:wrap;gap:0.4rem 1.2rem;margin-top:2rem;padding-top:1.3rem;border-top:1px solid rgba(245,240,232,0.12);}
+  .hero-atajos a{color:rgba(245,240,232,0.7);font-size:0.8rem;text-decoration:none;}
+  .hero-atajos a:hover{color:var(--dorado);}
+
+  .precios{padding:4.5rem 7% 4rem;background:var(--marfil);}
+  .precios-head{max-width:720px;margin-bottom:2rem;}
+  .precios-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:300;margin-bottom:0.5rem;}
+  .precios-head h2 em{font-style:italic;color:var(--dorado);}
+  .precios-head p{color:var(--gris);font-size:0.92rem;line-height:1.7;}
+  .citas{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2.5rem;}
+  .cita{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.6rem 1.7rem;display:flex;flex-direction:column;gap:0.5rem;position:relative;}
+  .cita-principal{border-color:var(--dorado);box-shadow:0 10px 30px -18px rgba(138,111,45,0.45);}
+  .cita-tag{align-self:flex-start;font-size:0.66rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:var(--dorado-oscuro);background:#f6eedb;padding:0.25rem 0.6rem;border-radius:999px;}
+  .cita h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:500;line-height:1.15;}
+  .cita p{color:var(--gris);font-size:0.88rem;line-height:1.6;}
+  .cita-pie{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:auto;padding-top:0.8rem;}
+  .cita-pie b{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:500;}
+  .cita-btn{background:var(--negro);color:var(--marfil);text-decoration:none;font-size:0.8rem;font-weight:500;padding:0.7rem 1.3rem;border-radius:999px;}
+  .cita-btn:hover{background:var(--dorado);color:var(--negro);}
+  .precios-grupos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
+  .precios-grupo{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.3rem 1.4rem 0.4rem;}
+  .pg-titulo{font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:var(--dorado-oscuro);padding-bottom:0.7rem;border-bottom:1px solid var(--linea);}
+  .precios-lista{list-style:none;}
+  .precio-item{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:0.95rem 0;border-bottom:1px solid var(--linea);}
+  .precio-item:last-child{border-bottom:0;}
+  .precio-item h3{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:500;line-height:1.25;margin-bottom:0.2rem;}
+  .precio-item p{color:var(--gris);font-size:0.8rem;line-height:1.5;}
+  .precio-valor{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:0.35rem;}
+  .precio-valor b{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:500;white-space:nowrap;}
+  .precio-valor small{font-family:'DM Sans',sans-serif;font-size:0.72rem;color:var(--gris);margin-left:2px;}
+  .precio-valor a{font-size:0.72rem;color:var(--negro);text-decoration:none;border-bottom:1px solid var(--dorado);}
+  .precio-valor a:hover{color:var(--dorado-oscuro);}
+  .precios-nota{margin-top:1.4rem;font-size:0.88rem;color:var(--gris);}
+  .precios-nota a{color:var(--negro);}
+
+  .tabs-intro{padding:4rem 7% 1.2rem;}
+  .tabs-nav{position:sticky;top:var(--navh);z-index:50;background:rgba(250,250,247,0.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea);padding:0.6rem 7%;gap:0.35rem;scrollbar-width:none;}
+  .tabs-nav::-webkit-scrollbar{display:none;}
+  .tab-btn{border:1px solid transparent;border-radius:999px;padding:0.55rem 1.05rem;margin:0;font-size:0.78rem;letter-spacing:0.02em;text-transform:none;}
+  .tab-btn:hover{border-color:var(--linea);}
+  .tab-btn.active{background:var(--negro);color:var(--marfil);border-color:var(--negro);}
+  .tab-panel{padding:2.5rem 7% 4.5rem;}
+  #tab-planes.active{padding:2.5rem 7% 4.5rem;}
+  #tab-recursos.active{background:transparent;}
+  .cita-franja{font-size:0.85rem;color:var(--gris);background:var(--marfil);border-radius:999px;padding:0.6rem 1.1rem;display:inline-block;margin-bottom:2.2rem;}
+  .cita-franja a{color:var(--negro);font-weight:500;margin-left:0.3rem;}
+  .panel-intro{margin-bottom:1.4rem;}
+  .panel-intro h2{font-size:1.7rem;margin-bottom:0.4rem;}
+  .grupo-sep{height:3rem;}
+  .servicios-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;background:none;}
+  .servicio-card{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.4rem 1.5rem;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s;}
+  .servicio-card::before{display:none;}
+  .servicio-card:hover{background:#fff;border-color:var(--dorado);box-shadow:0 12px 30px -20px rgba(0,0,0,0.35);}
+  .servicio-card h3{font-size:1.22rem;}
+  .servicio-card p{margin-bottom:1rem;}
+  .servicio-card .btn-contratar{margin-top:auto;font-size:0.74rem;}
+  .s-precio{align-self:flex-start;font-size:0.72rem;font-weight:600;color:var(--dorado-oscuro);background:#f6eedb;border-radius:999px;padding:0.22rem 0.65rem;margin-bottom:0.7rem;}
+  .vz-nota{margin-top:1.4rem;font-size:0.82rem;color:var(--gris);max-width:760px;}
+
+  #denuncia-demora{background:var(--marfil);border:1px solid var(--linea);border-radius:var(--radio);padding:2.4rem;margin-top:3rem;}
+  #denuncia-demora .diag-grid{gap:2.5rem;}
+  #denuncia-demora .diag-titulo{font-size:clamp(1.7rem,3vw,2.2rem);}
+  #denuncia-demora .diag-features{margin-bottom:1.5rem;}
+  #denuncia-demora .diag-cta-row{gap:0.9rem;}
+  #denuncia-demora .s-precio{margin:0;}
+  #denuncia-demora .btn-primary{border-radius:999px;padding:0.85rem 1.5rem;font-size:0.78rem;letter-spacing:0.04em;text-transform:none;}
+  #denuncia-demora .diag-precio-box{background:#fff;color:var(--negro);border:1px solid var(--linea);border-radius:var(--radio);text-align:left;padding:1.8rem;}
+  #denuncia-demora .diag-precio-box::before{display:none;}
+  #denuncia-demora .diag-precio-label{color:var(--dorado-oscuro);font-weight:600;}
+  #denuncia-demora .diag-precio-bullets{color:var(--negro);border-top-color:var(--linea);font-size:0.86rem;}
+
+  .recursos-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .recursos-head h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.9rem;color:var(--negro);}
+  .recursos-head p{color:var(--gris);font-size:0.85rem;max-width:360px;line-height:1.6;}
+  .productos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem;}
+  .producto-card{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;}
+  .producto-card:hover{background:#fff;border-color:var(--dorado);}
+  .producto-img-wrap{background:#ece8df;}
+  .producto-titulo{color:var(--negro);}
+  .producto-desc{color:var(--gris);}
+  .precio-clp{color:var(--dorado-oscuro);}
+  .precio-clp small,.precio-usd{color:var(--gris);}
+  .btn-comprar{border-radius:999px;text-transform:none;letter-spacing:0.02em;}
+
+  .asesor{background:transparent;color:var(--negro);padding:0;}
+  .asesor::before{display:none;}
+  .asesor-header{margin-bottom:1.5rem;}
+  .asesor-header h2{color:var(--negro);font-size:clamp(1.8rem,3vw,2.4rem);}
+  .asesor-header p{color:var(--gris);font-size:0.95rem;}
+  .asesor-frase{color:var(--gris);}
+  .planes{gap:1rem;margin-top:2rem;}
+  .plan{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);}
+  .plan:hover{background:#fff;border-color:var(--dorado);transform:none;}
+  .plan-destacado{background:#fff;border:1.5px solid var(--dorado);box-shadow:0 14px 34px -22px rgba(138,111,45,0.55);}
+  .plan-destacado::before{border-radius:999px;}
+  .plan-nombre,.plan-precio{color:var(--negro);}
+  .plan-periodo{color:var(--gris);}
+  .plan-desc{color:var(--gris);border-bottom-color:var(--linea);}
+  .plan-features li{color:var(--negro);}
+  .plan-features li.incluido-todo{color:var(--dorado-oscuro);border-bottom-color:var(--linea);}
+  .plan-cta{border-radius:999px;color:var(--negro);border-color:var(--negro);text-transform:none;letter-spacing:0.02em;}
+  .plan-cta:hover{background:var(--negro);color:var(--marfil);}
+  .plan-cta-destacada{background:var(--dorado);border-color:var(--dorado);color:var(--negro);}
+  .asesor-nota{color:var(--gris);}
+  .asesor-nota a{color:var(--negro);border-bottom-color:var(--dorado);}
+
+  .proceso{padding:4.5rem 7%;}
+  .pasos{gap:1rem;}
+  .paso{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.6rem;}
+  .paso:last-child{border:1px solid var(--linea);}
+  .paso-n{font-size:2.6rem;}
+  .btn-dark{border-radius:999px;text-transform:none;letter-spacing:0.02em;}
+
+  @media(max-width:900px){
+    :root{--navh:88px;}
+    .hero{padding:calc(var(--navh) + 2.5rem) 5% 2.5rem;}
+    .precios{padding:3rem 5%;}
+    .citas,.precios-grupos{grid-template-columns:1fr;}
+    .tabs-intro{padding:3rem 5% 1rem;}
+    .tabs-nav{padding:0.5rem 5%;}
+    .tab-panel,#tab-planes.active{padding:2rem 5% 3.5rem;}
+    #denuncia-demora{padding:1.6rem 1.2rem;}
+    .pasos{grid-template-columns:1fr;}
+  }
 </style>
 
 <!-- i18n:head --><link rel="alternate" hreflang="es" href="https://anteroslegal.cl/servicios/"><link rel="alternate" hreflang="en" href="https://anteroslegal.cl/en/servicios/"><link rel="alternate" hreflang="pt" href="https://anteroslegal.cl/pt/servicios/"><link rel="alternate" hreflang="fr" href="https://anteroslegal.cl/fr/servicios/"><link rel="alternate" hreflang="ht" href="https://anteroslegal.cl/ht/servicios/"><link rel="alternate" hreflang="x-default" href="https://anteroslegal.cl/servicios/"><style>.lang-mini{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}.lang-mini a{font-family:"DM Sans","IBM Plex Sans",sans-serif;font-size:.66rem;letter-spacing:.1em;text-decoration:none;color:#5a5a5a;border:1px solid #e0dccf;padding:.3rem .45rem;border-radius:2px;line-height:1;text-transform:none;background:transparent}.lang-mini a:hover{border-color:#b8963e;color:#0a0a0a}.lang-mini a[aria-current="page"]{background:#0a0a0a;color:#f5f0e8;border-color:#0a0a0a}@media(max-width:900px){.lang-mini{order:2}.lang-mini a{padding:.28rem .35rem;font-size:.6rem}}</style><!-- /i18n:head -->
@@ -282,9 +399,15 @@
     <div class="hero-label">Áreas de práctica</div>
     <h1>Soluciones legales<br>para cada <em>etapa</em></h1>
     <p>Para personas, familias y empresas. En Punta Arenas, en Santiago y a distancia.</p>
+    <div class="hero-acciones">
+      <a class="btn-oro" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Agenda tu cita online</a>
+      <a class="btn-linea" href="https://wa.me/56948920125" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+    </div>
+    <div class="hero-atajos" role="navigation" aria-label="Ir a">
+      <a href="#precios">Precios</a><a href="#tab-personas">Chile</a><a href="#tab-venezuela">Venezuela</a><a href="#tab-latam">LATAM</a><a href="#tab-empresas">Empresas</a><a href="#tab-planes">Planes Mensuales</a><a href="#tab-recursos">Recursos Digitales</a>
+    </div>
   </div>
 </div>
-
 
 <!-- PRECIOS DE ENTRADA -->
 <section class="precios" id="precios">
@@ -292,18 +415,44 @@
     <h2>Precios <em>de entrada</em></h2>
     <p>Los servicios que más nos piden, con sus honorarios. Los aranceles que cobra el Estado se pagan aparte. Si son dos personas o más de la misma familia, 20% de descuento.</p>
   </div>
-  <ul class="precios-lista">
-      <li class="precio-item destacado"><div><h3>Diagnóstico de demora</h3><p>Tu trámite lleva más de seis meses: revisamos en qué etapa está y qué vía conviene.</p></div><div class="precio-valor"><b>$30.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20el%20diagn%C3%B3stico%20de%20demora%20de%20mi%20tr%C3%A1mite%20%28%2430.000%29." target="_blank" rel="noopener">Consultar</a></div></li>
-      <li class="precio-item"><div><h3>Consulta inicial</h3><p>30 minutos para revisar tu caso. Presencial, 60 minutos: $60.000.</p></div><div class="precio-valor"><b>$40.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20una%20consulta%20inicial." target="_blank" rel="noopener">Consultar</a></div></li>
-      <li class="precio-item"><div><h3>Denuncia por demora administrativa</h3><p>O 3 cuotas de $40.000. Si después vas a recurso de protección, se descuenta completa.</p></div><div class="precio-valor"><b>$120.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa%20%28%24120.000%29." target="_blank" rel="noopener">Consultar</a></div></li>
-      <li class="precio-item"><div><h3>Recurso de protección</h3><p>Partes con el 50% o en 3 cuotas sin interés.</p></div><div class="precio-valor"><b>$594.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20recurso%20de%20protecci%C3%B3n." target="_blank" rel="noopener">Consultar</a></div></li>
-      <li class="precio-item"><div><h3>Defensa ante una expulsión</h3><p>Reclamación ante la Corte de Apelaciones. Los plazos corren desde la notificación.</p></div><div class="precio-valor"><b>$350.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20me%20notificaron%20una%20expulsi%C3%B3n%20y%20quiero%20revisar%20mi%20caso." target="_blank" rel="noopener">Consultar</a></div></li>
+  <div class="citas">
+    <div class="cita cita-principal">
+      <span class="cita-tag">Empieza aquí</span>
+      <h3>Cita online</h3>
+      <p>30 minutos en línea. Revisamos tu caso y te decimos qué vía conviene y cuánto cuesta.</p>
+      <div class="cita-pie"><b>$30.000</b><a class="cita-btn" href="https://calendly.com/anteroslegal" target="_blank" rel="noopener">Agendar</a></div>
+    </div>
+    <div class="cita">
+      <h3>Cita presencial</h3>
+      <p>60 minutos, en Punta Arenas o en Santiago, con tus documentos a mano.</p>
+      <div class="cita-pie"><b>$60.000</b><a class="cita-btn" href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20una%20cita%20presencial%20%28%2460.000%29." target="_blank" rel="noopener">Agendar</a></div>
+    </div>
+  </div>
+  <div class="precios-grupos">
+    <div class="precios-grupo">
+      <h3 class="pg-titulo">Trámites migratorios</h3>
+      <ul class="precios-lista">
       <li class="precio-item"><div><h3>Regularización migratoria</h3><p>O 3 cuotas de $168.000. Acompañamiento hasta la resolución.</p></div><div class="precio-valor"><b>$504.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20regularizaci%C3%B3n%20migratoria." target="_blank" rel="noopener">Consultar</a></div></li>
       <li class="precio-item"><div><h3>Residencia temporal</h3><p>O 3 cuotas de $140.000. Dentro o fuera de Chile.</p></div><div class="precio-valor"><b>$420.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20residencia%20temporal." target="_blank" rel="noopener">Consultar</a></div></li>
       <li class="precio-item"><div><h3>Carta de nacionalización</h3><p>O 3 cuotas de $100.000. Con seguimiento hasta el decreto.</p></div><div class="precio-valor"><b>$300.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20carta%20de%20nacionalizaci%C3%B3n." target="_blank" rel="noopener">Consultar</a></div></li>
+      </ul>
+    </div>
+    <div class="precios-grupo">
+      <h3 class="pg-titulo">Demoras y defensa</h3>
+      <ul class="precios-lista">
+      <li class="precio-item"><div><h3>Denuncia por demora administrativa</h3><p>O 3 cuotas de $40.000. Si después vas a recurso de protección, se descuenta completa.</p></div><div class="precio-valor"><b>$120.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa%20%28%24120.000%29." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Recurso de protección</h3><p>Partes con el 50% o en 3 cuotas sin interés.</p></div><div class="precio-valor"><b>$594.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20recurso%20de%20protecci%C3%B3n." target="_blank" rel="noopener">Consultar</a></div></li>
+      <li class="precio-item"><div><h3>Defensa ante una expulsión</h3><p>Reclamación ante la Corte de Apelaciones. Los plazos corren desde la notificación.</p></div><div class="precio-valor"><b>$350.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20me%20notificaron%20una%20expulsi%C3%B3n%20y%20quiero%20revisar%20mi%20caso." target="_blank" rel="noopener">Consultar</a></div></li>
+      </ul>
+    </div>
+    <div class="precios-grupo">
+      <h3 class="pg-titulo">Empresas</h3>
+      <ul class="precios-lista">
       <li class="precio-item"><div><h3>Diagnóstico Express para empresas</h3><p>Informe de tu personal extranjero en 48 horas.</p></div><div class="precio-valor"><b>$80.000</b><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." target="_blank" rel="noopener">Consultar</a></div></li>
       <li class="precio-item"><div><h3>Anteros Asesor para empresas</h3><p>Asesoría legal mensual: consultas, contratos y WhatsApp prioritario.</p></div><div class="precio-valor"><b>desde $80.000<small>/mes</small></b><a href="#tab-planes" onclick="switchTab('planes',document.querySelectorAll('.tab-btn')[4])">Ver planes</a></div></li>
-  </ul>
+      </ul>
+    </div>
+  </div>
   <p class="precios-nota">¿Tu caso no está aquí? <a href="https://wa.me/56948920125" target="_blank" rel="noopener">Escríbenos por WhatsApp al +56 9 4892 0125</a> y te decimos cuánto cuesta antes de empezar.</p>
 </section>
 
@@ -324,44 +473,45 @@
 
   <!-- PERSONAS -->
   <div class="tab-panel active" id="tab-personas">
+    <p class="cita-franja">Primera cita: online $30.000 · presencial $60.000. <a href="#precios">Ver precios</a></p>
     <div class="panel-intro">
       <h2>Para <em>Personas y Familias</em></h2>
       <p>Residencias, reunificación familiar y nacionalización en Chile, hasta la resolución.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Residencia Temporal (primera vez)</h3><p>Primera visa en Chile: documentos y solicitud ante el SERMIG, sin errores.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Temporal%20%28primera%20vez%29." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Prórroga de Residencia Temporal</h3><p>Renueva tu residencia temporal a tiempo y sin quedar irregular.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pr%C3%B3rroga%20de%20Residencia%20Temporal." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Residencia Definitiva</h3><p>Con dos años de residencia temporal, el paso a quedarte en Chile de forma permanente.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Reunificación Familiar</h3><p>Trae a tu cónyuge, hijos y dependientes a Chile, estén dentro o fuera del país.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Reunificaci%C3%B3n%20Familiar." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Nacionalización Chilena</h3><p>Tu carta de nacionalización, con seguimiento hasta el decreto.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Nacionalizaci%C3%B3n%20Chilena." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>RT Humanitaria — Menores (NNA)</h3><p>Regularización de niños y adolescentes que ya están en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20RT%20Humanitaria%20%E2%80%94%20Menores%20%28NNA%29." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><span class="s-precio">Honorarios $420.000</span><h3>Residencia Temporal (primera vez)</h3><p>Primera visa en Chile: documentos y solicitud ante el SERMIG, sin errores.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Temporal%20%28primera%20vez%29." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Prórroga de Residencia Temporal</h3><p>Renueva tu residencia temporal a tiempo y sin quedar irregular.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pr%C3%B3rroga%20de%20Residencia%20Temporal." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Residencia Definitiva</h3><p>Con dos años de residencia temporal, el paso a quedarte en Chile de forma permanente.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Reunificación Familiar</h3><p>Trae a tu cónyuge, hijos y dependientes a Chile, estén dentro o fuera del país.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Reunificaci%C3%B3n%20Familiar." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><span class="s-precio">Honorarios $300.000</span><h3>Nacionalización Chilena</h3><p>Tu carta de nacionalización, con seguimiento hasta el decreto.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Nacionalizaci%C3%B3n%20Chilena." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>RT Humanitaria — Menores (NNA)</h3><p>Regularización de niños y adolescentes que ya están en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20RT%20Humanitaria%20%E2%80%94%20Menores%20%28NNA%29." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
     </div>
-    <div style="height:3.5rem"></div>
+    <div class="grupo-sep"></div>
     <div class="panel-intro">
       <h2>Defensa &amp; <em>Urgencia</em></h2>
       <p>Cuando el tiempo corre en tu contra.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Urgencia máxima</span><h3>Defensa ante Expulsión Administrativa</h3><p>Si te notificaron una expulsión, los plazos ya corren. Actuamos en 24 a 72 horas.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Emergencia WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Recurso de Protección</h3><p>Ante la Corte de Apelaciones, contra actos u omisiones arbitrarias. Si tu trámite está detenido, va después de la Denuncia por Demora.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Recurso%20de%20Protecci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Apelación de Rechazo de Visa</h3><p>Revisamos la resolución que rechazó tu visa y recurrimos para revertirla.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Apelaci%C3%B3n%20de%20Rechazo%20de%20Visa." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Urgencia máxima</span><h3>Amparo Constitucional</h3><p>Si te detienen o restringen tu libertad por razones migratorias.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Emergencia WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Defensa en Procedimiento de Expulsión</h3><p>Actuamos antes de que la autoridad dicte la expulsión.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Defensa%20en%20Procedimiento%20de%20Expulsi%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Solicitud de Refugio</h3><p>Si te persiguen en tu país, te acompañamos en la solicitud de refugio.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Solicitud%20de%20Refugio." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><span class="s-precio">Honorarios $350.000</span><h3>Defensa ante Expulsión Administrativa</h3><p>Si te notificaron una expulsión, los plazos ya corren. Actuamos en 24 a 72 horas.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Emergencia WhatsApp</a></div>
+      <div class="servicio-card"><span class="s-precio">Honorarios $594.000</span><h3>Recurso de Protección</h3><p>Ante la Corte de Apelaciones, contra actos u omisiones arbitrarias. Si tu trámite está detenido, va después de la Denuncia por Demora.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Recurso%20de%20Protecci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Apelación de Rechazo de Visa</h3><p>Revisamos la resolución que rechazó tu visa y recurrimos para revertirla.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Apelaci%C3%B3n%20de%20Rechazo%20de%20Visa." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Amparo Constitucional</h3><p>Si te detienen o restringen tu libertad por razones migratorias.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Emergencia WhatsApp</a></div>
+      <div class="servicio-card"><h3>Defensa en Procedimiento de Expulsión</h3><p>Actuamos antes de que la autoridad dicte la expulsión.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Defensa%20en%20Procedimiento%20de%20Expulsi%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Solicitud de Refugio</h3><p>Si te persiguen en tu país, te acompañamos en la solicitud de refugio.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Solicitud%20de%20Refugio." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
     </div>
 
-    <div style="height:3.5rem"></div>
+    <div class="grupo-sep"></div>
     <div class="panel-intro" id="laboral">
       <h2>Trabajo &amp; <em>Derechos Laborales</em></h2>
       <p>Asesoría laboral para trabajadoras y trabajadores, con o sin visa vigente: despidos, renuncias, finiquitos y cotizaciones.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Urgencia</span><h3>Despido Injustificado</h3><p>Tienes 60 días hábiles desde el despido para reclamar. Revisamos la carta, el finiquito y lo que te deben.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Despido%20Injustificado." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Alta demanda</span><h3>¿Te hicieron firmar la renuncia?</h3><p>Una renuncia sin ratificar ante ministro de fe no vale como tal. Vemos si corresponde reclamar como despido.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20%C2%BFTe%20hicieron%20firmar%20la%20renuncia%3F." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Finiquito y Cotizaciones Impagas</h3><p>Cálculo de lo que te corresponde, reclamo ante la Inspección del Trabajo y cobro de AFP, salud y seguro de cesantía.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Finiquito%20y%20Cotizaciones%20Impagas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Acoso Laboral y Ley Karin</h3><p>Denuncia de acoso laboral, sexual o violencia en el trabajo, con resguardo de tu situación migratoria.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acoso%20Laboral%20y%20Ley%20Karin." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Trabajo sin Contrato o con Permiso Vencido</h3><p>Tus derechos laborales no dependen de tu situación migratoria. Ordenamos el contrato y la visa a la vez.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Trabajo%20sin%20Contrato%20o%20con%20Permiso%20Vencido." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Demanda Laboral con Abogado</h3><p>Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red, con nuestro seguimiento.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Demanda%20Laboral%20con%20Abogado." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Despido Injustificado</h3><p>Tienes 60 días hábiles desde el despido para reclamar. Revisamos la carta, el finiquito y lo que te deben.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Despido%20Injustificado." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>¿Te hicieron firmar la renuncia?</h3><p>Una renuncia sin ratificar ante ministro de fe no vale como tal. Vemos si corresponde reclamar como despido.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20%C2%BFTe%20hicieron%20firmar%20la%20renuncia%3F." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Finiquito y Cotizaciones Impagas</h3><p>Cálculo de lo que te corresponde, reclamo ante la Inspección del Trabajo y cobro de AFP, salud y seguro de cesantía.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Finiquito%20y%20Cotizaciones%20Impagas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Acoso Laboral y Ley Karin</h3><p>Denuncia de acoso laboral, sexual o violencia en el trabajo, con resguardo de tu situación migratoria.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acoso%20Laboral%20y%20Ley%20Karin." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Trabajo sin Contrato o con Permiso Vencido</h3><p>Tus derechos laborales no dependen de tu situación migratoria. Ordenamos el contrato y la visa a la vez.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Trabajo%20sin%20Contrato%20o%20con%20Permiso%20Vencido." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Demanda Laboral con Abogado</h3><p>Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red, con nuestro seguimiento.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Demanda%20Laboral%20con%20Abogado." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
     </div>
 
     <!-- DENUNCIA POR DEMORA ADMINISTRATIVA -->
@@ -378,6 +528,7 @@
             <div class="diag-feature">Si no responden, la prueba queda lista para un recurso de protección</div>
           </div>
           <div class="diag-cta-row">
+            <span class="s-precio">Honorarios $120.000</span>
             <a href="https://wa.me/56948920125?text=Hola%2C%20mi%20tr%C3%A1mite%20en%20Migraciones%20lleva%20m%C3%A1s%20de%206%20meses%20sin%20respuesta%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa." class="btn-primary" target="_blank" rel="noopener">Quiero denunciar la demora →</a>
           </div>
         </div>
@@ -398,64 +549,66 @@
 
   <!-- EMPRESAS -->
   <div class="tab-panel" id="tab-empresas">
+    <p class="cita-franja">Primera cita: online $30.000 · presencial $60.000. <a href="#precios">Ver precios</a></p>
     <div class="panel-intro">
       <h2>Para <em>Empresas y PYMES</em></h2>
       <p>Sociedades, patentes, estudios de títulos, compliance migratorio y visas. Lo que requiere firma la hace un abogado habilitado en Chile de nuestra red.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-empresas">Alta demanda</span><h3>Constitución de Empresas en 48 horas</h3><p>SpA, EIRL o SA, con inicio de actividades y RUT. Para emprendedores migrantes.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Constituci%C3%B3n%20de%20Empresas%20en%2048%20horas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card" id="diagnostico"><div class="s-num">02</div><span class="s-badge badge-diferenciador">Diagnóstico Express</span><h3>Compliance Migratorio Empresarial</h3><p>Revisamos tu personal extranjero y en 48 horas te entregamos un informe con lo que debes corregir antes de una fiscalización.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." class="btn-contratar" target="_blank">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-empresas">Alta demanda</span><h3>Visa ALR — Para Empresas</h3><p>Visas para los trabajadores extranjeros que tu empresa quiere contratar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visa%20ALR%20%E2%80%94%20Para%20Empresas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Reactivo</span><h3>Auditoría ante Fiscalización</h3><p>Si la Inspección del Trabajo, el SERMIG o la PDI ya te notificó, actuamos en 48 horas.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgente WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Estacional</span><h3>Compliance Estacional — Turismo Antártico</h3><p>Para empresas de turismo antártico con tripulación extranjera de temporada.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Compliance%20Estacional%20%E2%80%94%20Turismo%20Ant%C3%A1rtico." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-empresas">Inversión</span><h3>Visas para Socios e Inversionistas</h3><p>Visa para extranjeros que invierten o son socios en empresas chilenas.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visas%20para%20Socios%20e%20Inversionistas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">07</div><span class="s-badge badge-empresas">Municipal</span><h3>Patentes y Permisos Municipales</h3><p>Patentes comerciales, profesionales o de alcoholes y permisos municipales, sin multas ni clausuras.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Patentes%20y%20permisos%20municipales." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">08</div><span class="s-badge badge-empresas">Inmobiliario</span><h3>Estudios de Títulos</h3><p>Antes de comprar o arrendar una propiedad: títulos, gravámenes y deudas revisados, con firma de abogado habilitado en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Estudio%20de%20t%C3%ADtulos." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">09</div><span class="s-badge badge-empresas">Personas y empresas</span><h3>Postulación a Fondos SERCOTEC</h3><p>Revisamos tu postulación a Capital Semilla Emprende o Crece antes de enviarla: cédula vigente, inicio de actividades, domicilio y carpeta tributaria. La mayoría de las postulaciones queda fuera por requisitos formales, no por el proyecto.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Postulaci%C3%B3n%20a%20fondos%20SERCOTEC." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Constitución de Empresas en 48 horas</h3><p>SpA, EIRL o SA, con inicio de actividades y RUT. Para emprendedores migrantes.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Constituci%C3%B3n%20de%20Empresas%20en%2048%20horas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card" id="diagnostico"><span class="s-precio">Diagnóstico Express · $80.000</span><h3>Compliance Migratorio Empresarial</h3><p>Revisamos tu personal extranjero y en 48 horas te entregamos un informe con lo que debes corregir antes de una fiscalización.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." class="btn-contratar" target="_blank">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Visa ALR — Para Empresas</h3><p>Visas para los trabajadores extranjeros que tu empresa quiere contratar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visa%20ALR%20%E2%80%94%20Para%20Empresas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Auditoría ante Fiscalización</h3><p>Si la Inspección del Trabajo, el SERMIG o la PDI ya te notificó, actuamos en 48 horas.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgente WhatsApp</a></div>
+      <div class="servicio-card"><h3>Compliance Estacional — Turismo Antártico</h3><p>Para empresas de turismo antártico con tripulación extranjera de temporada.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Compliance%20Estacional%20%E2%80%94%20Turismo%20Ant%C3%A1rtico." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Visas para Socios e Inversionistas</h3><p>Visa para extranjeros que invierten o son socios en empresas chilenas.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visas%20para%20Socios%20e%20Inversionistas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Patentes y Permisos Municipales</h3><p>Patentes comerciales, profesionales o de alcoholes y permisos municipales, sin multas ni clausuras.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Patentes%20y%20permisos%20municipales." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Estudios de Títulos</h3><p>Antes de comprar o arrendar una propiedad: títulos, gravámenes y deudas revisados, con firma de abogado habilitado en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Estudio%20de%20t%C3%ADtulos." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Postulación a Fondos SERCOTEC</h3><p>Revisamos tu postulación a Capital Semilla Emprende o Crece antes de enviarla: cédula vigente, inicio de actividades, domicilio y carpeta tributaria. La mayoría de las postulaciones queda fuera por requisitos formales, no por el proyecto.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Postulaci%C3%B3n%20a%20fondos%20SERCOTEC." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
     </div>
-    <!-- DIAGNÓSTICO EXPRESS — BLOQUE DESTACADO PRE-TABS -->
 </div>
 
   <!-- VENEZUELA -->
   <div class="tab-panel" id="tab-venezuela">
+    <p class="cita-franja">Primera cita: online $30.000 · presencial $60.000. <a href="#precios">Ver precios</a></p>
     <div class="panel-intro" id="venezuela">
       <h2>Venezuela <em>desde Chile</em></h2>
       <p>Tus trámites en Venezuela, sin viajar. Derecho venezolano con José Manuel Simons, abogado en Venezuela, y un abogado colaborador en Caracas.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-remoto">Venezuela</span><h3>Filiación para familias LGBTI</h3><p>Hijas e hijos de dos madres o dos padres, reconocidos como venezolanos. Con la experiencia de la sentencia 1187/2016 del TSJ, que promovimos y ganamos.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Doble%20filiaci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-remoto">Venezuela</span><h3>Poderes para firmar en Chile o en LATAM</h3><p>Poderes con el formato venezolano, para firmar y apostillar en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Poderes%20para%20firmar%20en%20Chile%20o%20en%20LATAM." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-remoto">Venezuela</span><h3>Divorcios, familia y herencias</h3><p>Divorcios, herencias y bienes en Venezuela, sin viajar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Familia%20y%20herencias." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-remoto">Venezuela</span><h3>Documentos y registros</h3><p>Partidas, actas, antecedentes y títulos venezolanos, con su apostilla.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Documentos%20y%20registros." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-remoto">Venezuela</span><h3>Pasaporte y trámites consulares</h3><p>Pasaporte, prórroga y trámites ante el SAIME y el consulado.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pasaporte%20y%20tr%C3%A1mites%20consulares." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-remoto">Venezuela</span><h3>Amparos constitucionales</h3><p>Amparos ante tribunales venezolanos por identidad, documentos y actos arbitrarios.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Amparos%20constitucionales." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">07</div><span class="s-badge badge-remoto">Venezuela</span><h3>Derecho administrativo</h3><p>Reclamos ante el SAREN, el SAIME y otros organismos cuando un trámite se detiene.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20administrativo." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">08</div><span class="s-badge badge-remoto">Venezuela</span><h3>Derecho mercantil</h3><p>Actas, cesión de acciones y cierre de empresas venezolanas, sin viajar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20mercantil." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">09</div><span class="s-badge badge-remoto">Venezuela</span><h3>Retiro de fondos de AFP en Chile</h3><p>Si te vas de Chile o ya volviste, retiramos tus fondos de pensión.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Retiro%20de%20fondos%20de%20AFP%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Filiación para familias LGBTI</h3><p>Hijas e hijos de dos madres o dos padres, reconocidos como venezolanos. Con la experiencia de la sentencia 1187/2016 del TSJ, que promovimos y ganamos.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Doble%20filiaci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Poderes para firmar en Chile o en LATAM</h3><p>Poderes con el formato venezolano, para firmar y apostillar en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Poderes%20para%20firmar%20en%20Chile%20o%20en%20LATAM." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Divorcios, familia y herencias</h3><p>Divorcios, herencias y bienes en Venezuela, sin viajar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Familia%20y%20herencias." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Documentos y registros</h3><p>Partidas, actas, antecedentes y títulos venezolanos, con su apostilla.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Documentos%20y%20registros." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Pasaporte y trámites consulares</h3><p>Pasaporte, prórroga y trámites ante el SAIME y el consulado.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pasaporte%20y%20tr%C3%A1mites%20consulares." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Amparos constitucionales</h3><p>Amparos ante tribunales venezolanos por identidad, documentos y actos arbitrarios.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Amparos%20constitucionales." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Derecho administrativo</h3><p>Reclamos ante el SAREN, el SAIME y otros organismos cuando un trámite se detiene.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20administrativo." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Derecho mercantil</h3><p>Actas, cesión de acciones y cierre de empresas venezolanas, sin viajar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20mercantil." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Retiro de fondos de AFP en Chile</h3><p>Si te vas de Chile o ya volviste, retiramos tus fondos de pensión.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Retiro%20de%20fondos%20de%20AFP%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
     </div>
-    <p style="margin-top:1.5rem;font-size:.85rem;opacity:.75;">El derecho venezolano lo ejerce José Manuel Simons como abogado en Venezuela. En Chile, Anteros Legal no representa ante tribunales chilenos sin un abogado habilitado en Chile.</p>
+    <p class="vz-nota">El derecho venezolano lo ejerce José Manuel Simons como abogado en Venezuela. En Chile, Anteros Legal no representa ante tribunales chilenos sin un abogado habilitado en Chile.</p>
   </div>
 
   <!-- LATAM REMOTO -->
   <div class="tab-panel" id="tab-latam">
+    <p class="cita-franja">Primera cita: online $30.000 · presencial $60.000. <a href="#precios">Ver precios</a></p>
     <div class="panel-intro">
       <h2>LATAM <em>Remoto</em></h2>
       <p>Para latinoamericanos que quieren venir a Chile: empezamos antes de que viajes.</p>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-remoto">100% Remoto</span><h3>Acompañamiento Migratorio Completo</h3><p>Desde tu país hasta la residencia definitiva en Chile, con una hoja de ruta clara.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acompa%C3%B1amiento%20Migratorio%20Completo." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-remoto">100% Remoto</span><h3>Paquete Residencia Definitiva</h3><p>De la primera visa a la definitiva, sin trámites perdidos.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Paquete%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-emergente">Empresas</span><h3>PYMES LATAM en Chile</h3><p>Para empresas latinoamericanas que quieren operar en Chile: sociedad, compliance y visas.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20PYMES%20LATAM%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Acompañamiento Migratorio Completo</h3><p>Desde tu país hasta la residencia definitiva en Chile, con una hoja de ruta clara.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acompa%C3%B1amiento%20Migratorio%20Completo." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>Paquete Residencia Definitiva</h3><p>De la primera visa a la definitiva, sin trámites perdidos.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Paquete%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
+      <div class="servicio-card"><h3>PYMES LATAM en Chile</h3><p>Para empresas latinoamericanas que quieren operar en Chile: sociedad, compliance y visas.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20PYMES%20LATAM%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
     </div>
 
   </div>
   <!-- RECURSOS DIGITALES -->
   <div class="tab-panel" id="tab-recursos">
-    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:2rem;flex-wrap:wrap;gap:1rem;">
-      <h3 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.9rem;color:var(--marfil);">Guías y manuales <em style="color:var(--dorado);">para llevar contigo</em></h3>
-      <p style="color:#888;font-size:.85rem;max-width:340px;line-height:1.6;">Documentos descargables. Compra directa, acceso inmediato, sin suscripciones. Precios en CLP y su equivalente en USD.</p>
+    <div class="recursos-head">
+      <h3>Guías y manuales <em style="color:var(--dorado);">para llevar contigo</em></h3>
+      <p>Documentos descargables. Compra directa, acceso inmediato, sin suscripciones. Precios en CLP y su equivalente en USD.</p>
     </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5px;background:rgba(255,255,255,0.06);">
+  <div class="productos-grid">
   
       <!-- Expediente Migratorio 2026 (GRATIS, acceso libre) -->
       <div class="producto-card">
@@ -649,7 +802,7 @@
   </div>
 
   <div class="asesor-nota">
-    ¿No estás seguro de cuál plan se ajusta a tu situación? Empieza con un <a onclick="document.querySelector('#diagnostico').scrollIntoView({behavior:'smooth'})">Diagnóstico Express</a> y lo decidimos juntos.
+    ¿No estás seguro de cuál plan se ajusta a tu situación? Empieza con un <a href="#diagnostico">Diagnóstico Express</a> y lo decidimos juntos.
   </div>
 </div>
   </div>
@@ -696,10 +849,22 @@ function switchTab(tab, btn) {
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('tab-' + tab).classList.add('active');
   btn.classList.add('active');
+  var sec = document.querySelector('.tabs-nav');
+  if (sec && sec.getBoundingClientRect().top < 90) document.getElementById('tab-' + tab).scrollIntoView();
 }
-</script>
-<script>
-(function(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var p=el.closest('.tab-panel');if(!p)return;var k=p.id.replace('tab-','');var b=[...document.querySelectorAll('.tab-btn')].find(x=>(x.getAttribute('onclick')||'').indexOf("'"+k+"'")>-1);if(b){switchTab(k,b);setTimeout(function(){el.scrollIntoView();},50);}})();
+function irA() {
+  var h = location.hash.slice(1); if (!h) return;
+  var el = document.getElementById(h); if (!el) return;
+  var p = el.closest('.tab-panel');
+  if (p) {
+    var k = p.id.replace('tab-', '');
+    var b = [...document.querySelectorAll('.tab-btn')].find(x => (x.getAttribute('onclick') || '').indexOf("'" + k + "'") > -1);
+    if (b) switchTab(k, b);
+  }
+  setTimeout(function () { el.scrollIntoView(); }, 50);
+}
+irA();
+window.addEventListener('hashchange', irA);
 </script>
 </body>
 </html>

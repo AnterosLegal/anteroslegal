@@ -242,8 +242,8 @@ POST = {
         ('>Compartir esta columna<', '>Share this column<'),
         ('Consultora Boutique · Migración & Empresas', 'Boutique firm · Immigration & Business'),
         ('🔗 Copiar enlace</button>', '🔗 Copy link</button>'),
-        ('<span>¿Tu trámite lleva más de seis meses? <strong>Diagnóstico de demora por $30.000.</strong></span>',
-         '<span>Has your immigration application been pending for more than six months? <strong>Delay review for CLP 30,000.</strong></span>'),
+        ('<span>¿Tu trámite lleva más de seis meses? <strong>Lo revisamos en una cita online por $30.000.</strong></span>',
+         '<span>Has your immigration application been pending for more than six months? <strong>We review it in an online appointment for CLP 30,000.</strong></span>'),
         ('href="servicios/#precios">Ver precios</a>', 'href="https://anteroslegal.cl/en/servicios/#precios">See prices</a>'),
     ],
 }

@@ -4,7 +4,7 @@
  "Anteros Legal",
  "<a href=\"../\">Inicio</a>",
  "<a href=\"../la-firma/\">La Firma</a>",
- "<a href=\"../#servicios\">Servicios</a>",
+ "<a href=\"../servicios/\">Servicios</a>",
  "<a href=\"./\">Responsabilidad Social</a>",
  "<a href=\"../prensa/\">Prensa</a>",
  "<a href=\"../#contacto\" class=\"nav-cta\">Agendar Consulta</a>",
@@ -108,5 +108,5 @@
  "Si estás en situación de vulnerabilidad (expulsión inminente, familia en riesgo, menores sin documentos) escríbenos. Evaluamos cada caso y, si está dentro de nuestra capacidad pro bono, te acompañamos sin costo. Si no podemos atenderte, te derivamos a quien pueda.",
  "<a href=\"https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0\" class=\"btn-dark\" target=\"_blank\">Escribir ahora →</a>",
  "<span>© 2026 Anteros Legal — Punta Arenas, Chile</span>",
- "<a href=\"../\">Inicio</a> <a href=\"../la-firma/\">La Firma</a> <a href=\"../#servicios\">Servicios</a> <a href=\"../prensa/\">Prensa</a> <a href=\"../#contacto\">Contacto</a> <a href=\"../privacidad/\">Privacidad</a>"
+ "<a href=\"../\">Inicio</a> <a href=\"../la-firma/\">La Firma</a> <a href=\"../servicios/\">Servicios</a> <a href=\"../prensa/\">Prensa</a> <a href=\"../#contacto\">Contacto</a> <a href=\"../privacidad/\">Privacidad</a>"
 ]

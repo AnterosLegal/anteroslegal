@@ -815,6 +815,15 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
   .rs-item h4 { font-size: 0.88rem; font-weight: 500; margin-bottom: 0.3rem; }
   .rs-item p { font-size: 0.8rem; color: var(--gris); margin: 0; }
   .rs-image img { width: 100%; border-radius: 3px; }
+  .rs-carrusel { position: relative; aspect-ratio: 16 / 10; border-radius: 6px; overflow: hidden; background: #ddd6c8; }
+  .rs-slide { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity 0.9s ease; }
+  .rs-slide.activa { opacity: 1; }
+  .rs-carrusel .rs-slide img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; display: block; }
+  .rs-pos-abajo img { object-position: center 80%; }
+  .rs-slide figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.4rem 1.1rem 0.9rem; background: linear-gradient(transparent, rgba(0,0,0,0.65)); color: #fff; font-size: 0.82rem; letter-spacing: 0.02em; }
+  .rs-puntos { position: absolute; top: 0.8rem; right: 0.8rem; display: flex; gap: 0.4rem; z-index: 2; }
+  .rs-puntos button { width: 9px; height: 9px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; background: rgba(255,255,255,0.55); }
+  .rs-puntos button[aria-current] { background: #fff; transform: scale(1.25); }
 
   /* ---- FOOTER ---- */
   footer {
@@ -1111,183 +1120,29 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
   @media (max-width: 900px) { .sv-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 600px) { .sv-grid { grid-template-columns: 1fr; } .press-band { gap: 1rem; } .press-band-items a { font-size: 1.15rem; } }
 /* SERVICIOS-CSS:INICIO */
-#servicios *,#servicios *::before,#servicios *::after{box-sizing:border-box;margin:0;padding:0;}
-#servicios .diagnostico-hero{background:var(--marfil);padding:4.5rem 7%;border-bottom:1px solid var(--gris-claro);}
-#servicios .diag-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:4rem;align-items:center;max-width:1400px;margin:0 auto;}
-#servicios .diag-eyebrow{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--dorado);margin-bottom:1rem;display:flex;align-items:center;gap:0.8rem;font-weight:600;}
-#servicios .diag-eyebrow::before{content:'';width:30px;height:1px;background:var(--dorado);}
-#servicios .diag-titulo{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,2.8rem);font-weight:300;line-height:1.15;margin-bottom:1.2rem;color:var(--negro);}
-#servicios .diag-titulo em{font-style:italic;color:var(--dorado);}
-#servicios .diag-desc{color:var(--gris);line-height:1.75;margin-bottom:1.8rem;font-size:0.98rem;}
-#servicios .diag-features{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.5rem;margin-bottom:2rem;}
-#servicios .diag-feature{display:flex;align-items:flex-start;gap:0.7rem;font-size:0.86rem;color:var(--negro);line-height:1.5;}
-#servicios .diag-feature::before{content:'—';color:var(--dorado);font-weight:600;flex-shrink:0;}
-#servicios .diag-cta-row{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;}
-#servicios .btn-primary{display:inline-flex;align-items:center;gap:0.5rem;background:var(--negro);color:var(--marfil);padding:1rem 2.2rem;text-decoration:none;font-size:0.82rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:all 0.3s;}
-#servicios .btn-primary:hover{background:var(--dorado);color:var(--negro);}
-#servicios .diag-precio-box{background:var(--negro);color:var(--marfil);padding:2.5rem 2.2rem;border-radius:2px;text-align:center;position:relative;border:1px solid var(--dorado);}
-#servicios .diag-precio-box::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--dorado);}
-#servicios .diag-precio-label{font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--dorado);margin-bottom:0.8rem;}
-#servicios .diag-precio{font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:300;line-height:1;color:var(--marfil);margin-bottom:0.4rem;}
-#servicios .diag-precio-clp{font-size:0.85rem;color:rgba(245,240,232,0.5);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.5rem;}
-#servicios .diag-precio-bullets{text-align:left;font-size:0.82rem;color:rgba(245,240,232,0.8);line-height:1.7;border-top:1px solid rgba(184,150,62,0.25);padding-top:1.2rem;margin-top:0.5rem;}
-#servicios .diag-precio-bullets div{margin-bottom:0.4rem;display:flex;gap:0.5rem;align-items:flex-start;}
-#servicios .diag-precio-bullets div::before{content:'·';color:var(--dorado);font-weight:bold;}
-#servicios .precios{padding:4rem 7% 3.5rem;background:var(--marfil);border-bottom:1px solid var(--gris-claro);scroll-margin-top:80px;}
-#servicios .precios-head{max-width:760px;margin-bottom:2rem;}
-#servicios .precios-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.5rem;}
-#servicios .precios-head h2 em{font-style:italic;color:var(--dorado);}
-#servicios .precios-head p{color:var(--gris);font-size:0.92rem;line-height:1.7;}
-#servicios .precios-lista{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem;border-top:1px solid var(--gris-claro);}
-#servicios .precio-item{display:flex;justify-content:space-between;gap:1.5rem;align-items:flex-start;padding:1.15rem 0;border-bottom:1px solid var(--gris-claro);}
-#servicios .precio-item h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;line-height:1.25;margin-bottom:0.25rem;}
-#servicios .precio-item p{color:var(--gris);font-size:0.84rem;line-height:1.55;}
-#servicios .precio-item.destacado h3{color:var(--dorado-oscuro);}
-#servicios .precio-valor{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:0.45rem;}
-#servicios .precio-valor b{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:500;white-space:nowrap;}
-#servicios .precio-valor small{font-family:'DM Sans',sans-serif;font-size:0.75rem;color:var(--gris);margin-left:2px;}
-#servicios .precio-valor a{font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--negro);text-decoration:none;border-bottom:1px solid var(--dorado);padding-bottom:1px;}
-#servicios .precio-valor a:hover{color:var(--dorado-oscuro);}
-#servicios .precios-nota{margin-top:1.6rem;font-size:0.88rem;color:var(--gris);}
-#servicios .precios-nota a{color:var(--negro);}
-@media(max-width:820px){#servicios .precios{padding:3rem 5%;}
-#servicios .precios-lista{grid-template-columns:1fr;}}
-#servicios .tabs-section{background:var(--blanco);}
-#servicios .tabs-intro{padding:3rem 7% 1rem;}
-#servicios .tabs-intro h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,2.8vw,2.2rem);font-weight:300;margin-bottom:0.4rem;}
-#servicios .tabs-intro h2 em{font-style:italic;color:var(--dorado);}
-#servicios .tabs-intro p{color:var(--gris);font-size:0.92rem;max-width:600px;}
-#servicios .tabs-nav{display:flex;border-bottom:2px solid var(--gris-claro);padding:0 7%;background:var(--marfil);overflow-x:auto;}
-#servicios .tab-btn{background:none;border:none;cursor:pointer;padding:1rem 1.8rem;font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gris);border-bottom:2px solid transparent;margin-bottom:-2px;transition:all 0.2s;white-space:nowrap;}
-#servicios .tab-btn.active{color:var(--negro);border-bottom-color:var(--dorado);}
-#servicios .tab-btn:hover{color:var(--negro);}
-#servicios .tab-panel{display:none;padding:4rem 7%;}
-#servicios .tab-panel.active{display:block;}
-#servicios .tab-panel .diagnostico-hero{margin:2.5rem 0 0;}
-#servicios #tab-planes.active{padding:0;}
-#servicios .panel-intro{max-width:600px;margin-bottom:3rem;}
-#servicios .panel-intro h2{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;margin-bottom:0.8rem;}
-#servicios .panel-intro h2 em{font-style:italic;color:var(--dorado);}
-#servicios .panel-intro p{color:var(--gris);line-height:1.7;}
-#servicios .servicios-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5px;background:var(--gris-claro);}
-#servicios .servicio-card{background:var(--blanco);padding:2rem;position:relative;overflow:hidden;transition:background 0.3s;}
-#servicios .servicio-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:transparent;transition:0.3s;}
-#servicios .servicio-card:hover{background:var(--marfil);}
-#servicios .servicio-card:hover::before{background:var(--dorado);}
-#servicios .s-num{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:var(--gris-claro);line-height:1;margin-bottom:0.5rem;}
-#servicios .s-badge{display:inline-block;font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;padding:0.25rem 0.7rem;border-radius:2px;margin-bottom:0.8rem;}
-#servicios .badge-urgente{background:#fdf0e0;color:#8b5e1a;}
-#servicios .badge-emergente{background:#e8f0f5;color:#1a4a6b;}
-#servicios .badge-remoto{background:#e8f5ec;color:#1a5a30;}
-#servicios .badge-empresas{background:#f0e8f5;color:#4a1a6b;}
-#servicios .badge-diferenciador{background:#fff5d6;color:#7a5f0e;font-weight:600;}
-#servicios .servicio-card h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;margin-bottom:0.5rem;line-height:1.3;}
-#servicios .servicio-card p{font-size:0.83rem;color:var(--gris);line-height:1.6;margin-bottom:1.2rem;}
-#servicios .btn-contratar{display:inline-flex;align-items:center;gap:0.4rem;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--dorado);text-decoration:none;font-weight:500;transition:gap 0.2s;}
-#servicios .btn-contratar:hover{gap:0.7rem;}
-#servicios .btn-contratar::after{content:'→';}
-#servicios .asesor{background:var(--negro);color:var(--marfil);padding:5.5rem 7%;position:relative;overflow:hidden;}
-#servicios .asesor::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent 0%,var(--dorado) 50%,transparent 100%);}
-#servicios .asesor-header{max-width:780px;margin-bottom:3.5rem;}
-#servicios .asesor-eyebrow{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--dorado);margin-bottom:1.2rem;display:flex;align-items:center;gap:0.8rem;font-weight:600;}
-#servicios .asesor-eyebrow::before{content:'';width:30px;height:1px;background:var(--dorado);}
-#servicios .asesor-header h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;color:var(--marfil);margin-bottom:1rem;line-height:1.15;}
-#servicios .asesor-header h2 em{font-style:italic;color:var(--dorado);}
-#servicios .asesor-header p{color:rgba(245,240,232,0.7);font-size:1rem;line-height:1.75;}
-#servicios .asesor-frase{font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(245,240,232,0.55);font-size:1.1rem;margin-top:1.2rem;border-left:2px solid var(--dorado);padding-left:1.2rem;line-height:1.5;}
-#servicios .planes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem;}
-#servicios .plan{background:rgba(255,255,255,0.03);border:1px solid rgba(184,150,62,0.18);border-radius:3px;padding:2.2rem 1.8rem;position:relative;transition:all 0.3s;display:flex;flex-direction:column;}
-#servicios .plan:hover{background:rgba(255,255,255,0.06);border-color:rgba(184,150,62,0.4);transform:translateY(-3px);}
-#servicios .plan-destacado{background:linear-gradient(180deg,rgba(184,150,62,0.08) 0%,rgba(184,150,62,0.02) 100%);border-color:var(--dorado);border-width:1.5px;}
-#servicios .plan-destacado::before{content:'Recomendado';position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--dorado);color:var(--negro);font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;padding:0.35rem 1rem;border-radius:2px;}
-#servicios .plan-nivel{font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--dorado);font-weight:600;margin-bottom:0.5rem;}
-#servicios .plan-nombre{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:400;color:var(--marfil);margin-bottom:0.4rem;line-height:1.1;}
-#servicios .plan-precio{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:var(--marfil);line-height:1;margin-bottom:0.2rem;}
-#servicios .plan-precio .moneda{font-size:1rem;color:var(--dorado);vertical-align:top;margin-right:0.1rem;}
-#servicios .plan-periodo{font-size:0.78rem;color:rgba(245,240,232,0.45);letter-spacing:0.05em;margin-bottom:1.3rem;}
-#servicios .plan-desc{font-size:0.82rem;color:rgba(245,240,232,0.65);line-height:1.55;margin-bottom:1.3rem;padding-bottom:1.2rem;border-bottom:1px solid rgba(184,150,62,0.15);min-height:60px;}
-#servicios .plan-features{list-style:none;padding:0;margin:0 0 1.8rem 0;flex-grow:1;}
-#servicios .plan-features li{font-size:0.83rem;color:rgba(245,240,232,0.85);line-height:1.55;padding-left:1.2rem;position:relative;margin-bottom:0.7rem;}
-#servicios .plan-features li::before{content:'—';color:var(--dorado);position:absolute;left:0;font-weight:600;}
-#servicios .plan-features li.incluido-todo{color:var(--dorado);font-style:italic;font-weight:500;margin-bottom:0.9rem;padding-bottom:0.6rem;border-bottom:1px dashed rgba(184,150,62,0.2);}
-#servicios .plan-features li.incluido-todo::before{content:'+';font-size:1.1rem;}
-#servicios .plan-cta{display:inline-flex;align-items:center;gap:0.5rem;background:transparent;border:1px solid var(--dorado);color:var(--dorado);padding:0.85rem 1.5rem;text-decoration:none;font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:all 0.3s;justify-content:center;text-align:center;}
-#servicios .plan-cta:hover{background:var(--dorado);color:var(--negro);}
-#servicios .plan-cta-destacada{background:var(--dorado);color:var(--negro);}
-#servicios .plan-cta-destacada:hover{background:var(--marfil);border-color:var(--marfil);}
-#servicios .asesor-nota{text-align:center;margin-top:3rem;color:rgba(245,240,232,0.55);font-size:0.85rem;font-style:italic;}
-#servicios .asesor-nota a{color:var(--dorado);text-decoration:none;border-bottom:1px solid rgba(184,150,62,0.3);cursor:pointer;}
-@media(max-width:900px){#servicios .tab-panel{padding:3rem 5%;}
-#servicios .diagnostico-hero{padding:3.5rem 5%;}
-#servicios .diag-grid{grid-template-columns:1fr;gap:2.5rem;}
-#servicios .diag-features{grid-template-columns:1fr;}
-#servicios .asesor{padding:4rem 5%;}
-#servicios .planes{grid-template-columns:1fr;}
-#servicios .plan-destacado{order:-1;}}
-#servicios #denuncia-demora{padding:3rem;margin-top:2.5rem;border:1px solid var(--gris-claro);}
-@media(max-width:900px){#servicios #denuncia-demora{padding:2rem 1.2rem;}}
-#servicios .producto-card{
-    background: #111; display: flex; flex-direction: column;
-    transition: background 0.3s;
-  }
-#servicios .producto-card:hover{ background: #161616; }
-#servicios .producto-card--destacado{ position: relative; }
-#servicios .producto-card--destacado::before{
-    content: '⭐ Más vendido';
-    position: absolute; top: 1rem; left: 1rem;
-    background: var(--dorado); color: var(--negro);
-    font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase;
-    padding: 0.25rem 0.6rem; border-radius: 2px; z-index: 2;
-  }
-#servicios .producto-img-wrap{
-    position: relative; overflow: hidden;
-    background: #1a1a1a; aspect-ratio: 4/3;
-  }
-#servicios .producto-img-wrap img{
-    width: 100%; height: 100%; object-fit: cover;
-    transition: transform 0.4s;
-  }
-#servicios .producto-card:hover .producto-img-wrap img{ transform: scale(1.04); }
-#servicios .producto-badge{
-    position: absolute; top: 0.8rem; right: 0.8rem;
-    background: rgba(10,10,10,0.85); color: var(--marfil);
-    font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase;
-    padding: 0.25rem 0.6rem; border-radius: 2px;
-  }
-#servicios .producto-badge--gold{ background: var(--dorado); color: var(--negro); }
-#servicios .producto-body{ padding: 1.5rem; display: flex; flex-direction: column; flex: 1; }
-#servicios .producto-titulo{
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.1rem; font-weight: 500; color: var(--marfil);
-    line-height: 1.35; margin-bottom: 0.6rem;
-  }
-#servicios .producto-desc{ font-size: 0.8rem; color: #888; line-height: 1.6; flex: 1; margin-bottom: 1.2rem; }
-#servicios .producto-precio{ margin-bottom: 1rem; }
-#servicios .precio-clp{
-    display: block;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.8rem; font-weight: 500; color: var(--dorado); line-height: 1;
-  }
-#servicios .precio-clp small{ font-size: 0.75rem; font-family: 'DM Sans', sans-serif; font-weight: 400; color: #888; }
-#servicios .precio-usd{ font-size: 0.72rem; color: #666; letter-spacing: 0.05em; }
-#servicios .btn-comprar{
-    display: inline-flex; align-items: center; justify-content: center;
-    background: var(--dorado); color: var(--negro);
-    padding: 0.7rem 1.2rem; text-decoration: none;
-    font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500;
-    border-radius: 2px; transition: all 0.2s; text-align: center;
-  }
-#servicios .btn-comprar:hover{ background: #cfae5a; transform: translateY(-1px); }
-#servicios .portada-tipo{
-    position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end;
-    padding: 1.4rem; background: linear-gradient(160deg, #1c1a14 0%, #0a0a0a 70%);
-    border-bottom: 1px solid rgba(184,150,62,0.25);
-  }
-#servicios .portada-tipo small{ font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--dorado); margin-bottom: 0.5rem; }
-#servicios .portada-tipo strong{ font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.5rem; line-height: 1.15; color: var(--marfil); }
-#servicios .portada-tipo strong em{ color: var(--dorado); }
-#servicios .producto-img-wrap img.sobre-portada{ position: relative; z-index: 1; }
-#servicios #tab-recursos.active{background:var(--negro);}
+#servicios .svh .tabs-nav{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 7%;margin-bottom:1.6rem}
+#servicios .svh .tab-btn{background:none;border:1px solid var(--gris-claro);border-radius:999px;cursor:pointer;padding:.55rem 1.1rem;font-family:'DM Sans',sans-serif;font-size:.8rem;color:var(--gris);text-transform:none;letter-spacing:.02em;margin:0;transition:all .2s}
+#servicios .svh .tab-btn:hover{border-color:var(--dorado);color:var(--negro)}
+#servicios .svh .tab-btn.active{background:var(--negro);border-color:var(--negro);color:var(--marfil)}
+#servicios .svh .tab-panel{display:none;padding:0 7%}
+#servicios .svh .tab-panel.active{display:block;background:none}
+#servicios .svh-grupos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+#servicios .svh-n1 .svh-grupo{grid-column:1/-1}
+#servicios .svh-n1 .svh-grupo ul{columns:3;column-gap:2rem}
+#servicios .svh-grupo{background:#fff;border:1px solid var(--gris-claro);border-radius:10px;padding:1.4rem 1.5rem}
+#servicios .svh-grupo h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:500;line-height:1.2;margin-bottom:.35rem}
+#servicios .svh-grupo h3 em{font-style:italic;color:var(--dorado)}
+#servicios .svh-grupo>p{font-size:.82rem;color:var(--gris);line-height:1.55;margin-bottom:.8rem}
+#servicios .svh-grupo ul{list-style:none;margin:0;padding:0}
+#servicios .svh-grupo li{break-inside:avoid}
+#servicios .svh-grupo li a{display:block;padding:.5rem 0;border-top:1px solid var(--gris-claro);color:var(--negro);text-decoration:none;font-size:.88rem;line-height:1.4}
+#servicios .svh-grupo li a:hover{color:var(--dorado)}
+#servicios .svh-grupo li a b{display:block;font-weight:500}
+#servicios .svh-grupo li a span{display:block;font-size:.78rem;color:var(--gris)}
+#servicios .svh-nota{font-size:.8rem;color:var(--gris);margin-top:1rem;max-width:760px}
+#servicios .svh-mas{display:inline-flex;align-items:center;margin-top:1.4rem;background:var(--negro);color:var(--marfil);text-decoration:none;font-size:.82rem;font-weight:500;padding:.8rem 1.4rem;border-radius:999px}
+#servicios .svh-mas:hover{background:var(--dorado);color:var(--negro)}
+@media(max-width:900px){#servicios .svh-grupos{grid-template-columns:1fr}#servicios .svh-n1 .svh-grupo ul{columns:1}#servicios .svh .tabs-nav,#servicios .svh .tab-panel{padding:0 5%}}
 /* SERVICIOS-CSS:FIN */
 #servicios .tabs-intro{display:none}
 #servicios{padding-left:0;padding-right:0}
@@ -1305,7 +1160,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
   <ul class="nav-links">
     <li><a href="./">Inicio</a></li>
     <li><a href="la-firma/">La Firma</a></li>
-    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="servicios/">Servicios</a></li>
     <li><a href="responsabilidad-social/">Responsabilidad Social</a></li>
     <li><a href="prensa/">Prensa</a></li>
     <li class="nav-wa-li"><a href="https://wa.me/56948920125" class="nav-wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.9 9.9 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.23 8.23 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.47-1.38-1.71-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></svg>+56 9 4892 0125</a></li>
@@ -1324,7 +1179,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
     <p class="hero-desc animate delay-2">Derecho migratorio y empresarial desde Punta Arenas. Tus trámites en Chile, Venezuela y Latinoamérica, con un solo responsable.</p>
     <div class="hero-actions animate delay-3">
       <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-primary" target="_blank">Hablemos de tu Caso</a>
-      <a href="#servicios" class="btn-secondary">Ver Servicios</a>
+      <a href="servicios/" class="btn-secondary">Ver Servicios</a>
     </div>
     <div class="lang-switch" role="navigation" aria-label="Idioma">
       <a href="./" hreflang="es" lang="es" aria-current="page">ES</a>
@@ -1512,11 +1367,7 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
     <h2>Cómo podemos <em>ayudarte</em></h2>
   </div>
 <!-- SERVICIOS:INICIO -->
-<div class="tabs-section">
-  <div class="tabs-intro">
-    <h2>Áreas <em>de práctica</em></h2>
-    <p>Elige tu caso. Si no sabes por dónde empezar, escríbenos.</p>
-  </div>
+<div class="tabs-section svh">
   <div class="tabs-nav">
     <button class="tab-btn active" onclick="switchTab('personas',this)">Chile</button>
     <button class="tab-btn" onclick="switchTab('venezuela',this)">Venezuela</button>
@@ -1525,337 +1376,44 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
     <button class="tab-btn" onclick="switchTab('planes',this)">Planes Mensuales</button>
     <button class="tab-btn" onclick="switchTab('recursos',this)">Recursos Digitales</button>
   </div>
-
-  <!-- PERSONAS -->
   <div class="tab-panel active" id="tab-personas">
-    <div class="panel-intro">
-      <h2>Para <em>Personas y Familias</em></h2>
-      <p>Residencias, reunificación familiar y nacionalización en Chile, hasta la resolución.</p>
+    <div class="svh-grupos svh-n3">
+      <div class="svh-grupo"><h3>Para <em>Personas y Familias</em></h3><p>Residencias, reunificación familiar y nacionalización en Chile, hasta la resolución.</p><ul><li><a href="servicios/#tab-personas">Residencia Temporal (primera vez)</a></li><li><a href="servicios/#tab-personas">Prórroga de Residencia Temporal</a></li><li><a href="servicios/#tab-personas">Residencia Definitiva</a></li><li><a href="servicios/#tab-personas">Reunificación Familiar</a></li><li><a href="servicios/#tab-personas">Nacionalización Chilena</a></li><li><a href="servicios/#tab-personas">RT Humanitaria — Menores (NNA)</a></li></ul></div>
+      <div class="svh-grupo"><h3>Defensa &amp; <em>Urgencia</em></h3><p>Cuando el tiempo corre en tu contra.</p><ul><li><a href="servicios/#tab-personas">Defensa ante Expulsión Administrativa</a></li><li><a href="servicios/#tab-personas">Recurso de Protección</a></li><li><a href="servicios/#tab-personas">Apelación de Rechazo de Visa</a></li><li><a href="servicios/#tab-personas">Amparo Constitucional</a></li><li><a href="servicios/#tab-personas">Defensa en Procedimiento de Expulsión</a></li><li><a href="servicios/#tab-personas">Solicitud de Refugio</a></li></ul></div>
+      <div class="svh-grupo"><h3>Trabajo &amp; <em>Derechos Laborales</em></h3><p>Asesoría laboral para trabajadoras y trabajadores, con o sin visa vigente: despidos, renuncias, finiquitos y cotizaciones.</p><ul><li><a href="servicios/#tab-personas">Despido Injustificado</a></li><li><a href="servicios/#tab-personas">¿Te hicieron firmar la renuncia?</a></li><li><a href="servicios/#tab-personas">Finiquito y Cotizaciones Impagas</a></li><li><a href="servicios/#tab-personas">Acoso Laboral y Ley Karin</a></li><li><a href="servicios/#tab-personas">Trabajo sin Contrato o con Permiso Vencido</a></li><li><a href="servicios/#tab-personas">Demanda Laboral con Abogado</a></li></ul></div>
     </div>
-    <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Residencia Temporal (primera vez)</h3><p>Primera visa en Chile: documentos y solicitud ante el SERMIG, sin errores.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Temporal%20%28primera%20vez%29." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Prórroga de Residencia Temporal</h3><p>Renueva tu residencia temporal a tiempo y sin quedar irregular.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pr%C3%B3rroga%20de%20Residencia%20Temporal." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Residencia Definitiva</h3><p>Con dos años de residencia temporal, el paso a quedarte en Chile de forma permanente.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Reunificación Familiar</h3><p>Trae a tu cónyuge, hijos y dependientes a Chile, estén dentro o fuera del país.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Reunificaci%C3%B3n%20Familiar." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Nacionalización Chilena</h3><p>Tu carta de nacionalización, con seguimiento hasta el decreto.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Nacionalizaci%C3%B3n%20Chilena." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>RT Humanitaria — Menores (NNA)</h3><p>Regularización de niños y adolescentes que ya están en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20RT%20Humanitaria%20%E2%80%94%20Menores%20%28NNA%29." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-    </div>
-    <div style="height:3.5rem"></div>
-    <div class="panel-intro">
-      <h2>Defensa &amp; <em>Urgencia</em></h2>
-      <p>Cuando el tiempo corre en tu contra.</p>
-    </div>
-    <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Urgencia máxima</span><h3>Defensa ante Expulsión Administrativa</h3><p>Si te notificaron una expulsión, los plazos ya corren. Actuamos en 24 a 72 horas.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Emergencia WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Recurso de Protección</h3><p>Ante la Corte de Apelaciones, contra actos u omisiones arbitrarias. Si tu trámite está detenido, va después de la Denuncia por Demora.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Recurso%20de%20Protecci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Apelación de Rechazo de Visa</h3><p>Revisamos la resolución que rechazó tu visa y recurrimos para revertirla.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Apelaci%C3%B3n%20de%20Rechazo%20de%20Visa." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Urgencia máxima</span><h3>Amparo Constitucional</h3><p>Si te detienen o restringen tu libertad por razones migratorias.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Emergencia WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Defensa en Procedimiento de Expulsión</h3><p>Actuamos antes de que la autoridad dicte la expulsión.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Defensa%20en%20Procedimiento%20de%20Expulsi%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Solicitud de Refugio</h3><p>Si te persiguen en tu país, te acompañamos en la solicitud de refugio.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Solicitud%20de%20Refugio." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-    </div>
-
-    <div style="height:3.5rem"></div>
-    <div class="panel-intro" id="laboral">
-      <h2>Trabajo &amp; <em>Derechos Laborales</em></h2>
-      <p>Asesoría laboral para trabajadoras y trabajadores, con o sin visa vigente: despidos, renuncias, finiquitos y cotizaciones.</p>
-    </div>
-    <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-urgente">Urgencia</span><h3>Despido Injustificado</h3><p>Tienes 60 días hábiles desde el despido para reclamar. Revisamos la carta, el finiquito y lo que te deben.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Despido%20Injustificado." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-urgente">Alta demanda</span><h3>¿Te hicieron firmar la renuncia?</h3><p>Una renuncia sin ratificar ante ministro de fe no vale como tal. Vemos si corresponde reclamar como despido.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20%C2%BFTe%20hicieron%20firmar%20la%20renuncia%3F." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-urgente">Alta demanda</span><h3>Finiquito y Cotizaciones Impagas</h3><p>Cálculo de lo que te corresponde, reclamo ante la Inspección del Trabajo y cobro de AFP, salud y seguro de cesantía.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Finiquito%20y%20Cotizaciones%20Impagas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Acoso Laboral y Ley Karin</h3><p>Denuncia de acoso laboral, sexual o violencia en el trabajo, con resguardo de tu situación migratoria.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acoso%20Laboral%20y%20Ley%20Karin." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Trabajo sin Contrato o con Permiso Vencido</h3><p>Tus derechos laborales no dependen de tu situación migratoria. Ordenamos el contrato y la visa a la vez.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Trabajo%20sin%20Contrato%20o%20con%20Permiso%20Vencido." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-emergente">Demanda creciente</span><h3>Demanda Laboral con Abogado</h3><p>Si el caso llega a juicio, lo patrocina un abogado laboral habilitado en Chile de nuestra red, con nuestro seguimiento.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Demanda%20Laboral%20con%20Abogado." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-    </div>
-
-    <!-- DENUNCIA POR DEMORA ADMINISTRATIVA -->
-    <div class="diagnostico-hero" id="denuncia-demora">
-      <div class="diag-grid">
-        <div>
-          <div class="diag-eyebrow">Tu trámite lleva más de 6 meses</div>
-          <h2 class="diag-titulo">Denuncia por <em>Demora Administrativa</em></h2>
-          <p class="diag-desc">La ley da 6 meses para resolver. Si tu visa, definitiva o nacionalización lo superó, denunciamos la demora y exigimos respuesta. Es el primer paso antes de un recurso de protección.</p>
-          <div class="diag-features">
-            <div class="diag-feature">Denuncia ante el Servicio Nacional de Migraciones y, en nacionalidad, ante la Subsecretaría del Interior</div>
-            <div class="diag-feature">Seguimiento de los 5 días hábiles que la ley da para responder</div>
-            <div class="diag-feature">Certificado de no resolución y solicitud por Transparencia</div>
-            <div class="diag-feature">Si no responden, la prueba queda lista para un recurso de protección</div>
-          </div>
-          <div class="diag-cta-row">
-            <a href="https://wa.me/56948920125?text=Hola%2C%20mi%20tr%C3%A1mite%20en%20Migraciones%20lleva%20m%C3%A1s%20de%206%20meses%20sin%20respuesta%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20Denuncia%20por%20Demora%20Administrativa." class="btn-primary" target="_blank" rel="noopener">Quiero denunciar la demora →</a>
-          </div>
-        </div>
-        <div>
-          <div class="diag-precio-box">
-            <div class="diag-precio-label">Ruta de cumplimiento</div>
-            <div class="diag-precio-bullets">
-              <div>Paso 1: Denuncia por Demora Administrativa ante la autoridad que no responde</div>
-              <div>Paso 2: si no hay respuesta, recurso de protección con el reclamo previo ya acreditado</div>
-              <div>Para visa temporaria, residencia definitiva o carta de nacionalización</div>
-              <div>Puedes contratar solo la denuncia o la ruta completa</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <a class="svh-mas" href="servicios/#tab-personas">Ver todos los servicios y precios →</a>
   </div>
-
-  <!-- EMPRESAS -->
   <div class="tab-panel" id="tab-empresas">
-    <div class="panel-intro">
-      <h2>Para <em>Empresas y PYMES</em></h2>
-      <p>Sociedades, patentes, estudios de títulos, compliance migratorio y visas. Lo que requiere firma la hace un abogado habilitado en Chile de nuestra red.</p>
+    <div class="svh-grupos svh-n1">
+      <div class="svh-grupo"><h3>Para <em>Empresas y PYMES</em></h3><p>Sociedades, patentes, estudios de títulos, compliance migratorio y visas. Lo que requiere firma la hace un abogado habilitado en Chile de nuestra red.</p><ul><li><a href="servicios/#tab-empresas">Constitución de Empresas en 48 horas</a></li><li><a href="servicios/#tab-empresas">Compliance Migratorio Empresarial</a></li><li><a href="servicios/#tab-empresas">Visa ALR — Para Empresas</a></li><li><a href="servicios/#tab-empresas">Auditoría ante Fiscalización</a></li><li><a href="servicios/#tab-empresas">Compliance Estacional — Turismo Antártico</a></li><li><a href="servicios/#tab-empresas">Visas para Socios e Inversionistas</a></li><li><a href="servicios/#tab-empresas">Patentes y Permisos Municipales</a></li><li><a href="servicios/#tab-empresas">Estudios de Títulos</a></li><li><a href="servicios/#tab-empresas">Postulación a Fondos SERCOTEC</a></li></ul></div>
     </div>
-    <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-empresas">Alta demanda</span><h3>Constitución de Empresas en 48 horas</h3><p>SpA, EIRL o SA, con inicio de actividades y RUT. Para emprendedores migrantes.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Constituci%C3%B3n%20de%20Empresas%20en%2048%20horas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card" id="diagnostico"><div class="s-num">02</div><span class="s-badge badge-diferenciador">Diagnóstico Express</span><h3>Compliance Migratorio Empresarial</h3><p>Revisamos tu personal extranjero y en 48 horas te entregamos un informe con lo que debes corregir antes de una fiscalización.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20agendar%20el%20Diagn%C3%B3stico%20Express%20de%20compliance%20migratorio%20para%20mi%20empresa." class="btn-contratar" target="_blank">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-empresas">Alta demanda</span><h3>Visa ALR — Para Empresas</h3><p>Visas para los trabajadores extranjeros que tu empresa quiere contratar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visa%20ALR%20%E2%80%94%20Para%20Empresas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-urgente">Reactivo</span><h3>Auditoría ante Fiscalización</h3><p>Si la Inspección del Trabajo, el SERMIG o la PDI ya te notificó, actuamos en 48 horas.</p><a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="btn-contratar" target="_blank">Urgente WhatsApp</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-emergente">Estacional</span><h3>Compliance Estacional — Turismo Antártico</h3><p>Para empresas de turismo antártico con tripulación extranjera de temporada.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Compliance%20Estacional%20%E2%80%94%20Turismo%20Ant%C3%A1rtico." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-empresas">Inversión</span><h3>Visas para Socios e Inversionistas</h3><p>Visa para extranjeros que invierten o son socios en empresas chilenas.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Visas%20para%20Socios%20e%20Inversionistas." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">07</div><span class="s-badge badge-empresas">Municipal</span><h3>Patentes y Permisos Municipales</h3><p>Patentes comerciales, profesionales o de alcoholes y permisos municipales, sin multas ni clausuras.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Patentes%20y%20permisos%20municipales." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">08</div><span class="s-badge badge-empresas">Inmobiliario</span><h3>Estudios de Títulos</h3><p>Antes de comprar o arrendar una propiedad: títulos, gravámenes y deudas revisados, con firma de abogado habilitado en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Estudio%20de%20t%C3%ADtulos." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">09</div><span class="s-badge badge-empresas">Personas y empresas</span><h3>Postulación a Fondos SERCOTEC</h3><p>Revisamos tu postulación a Capital Semilla Emprende o Crece antes de enviarla: cédula vigente, inicio de actividades, domicilio y carpeta tributaria. La mayoría de las postulaciones queda fuera por requisitos formales, no por el proyecto.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Postulaci%C3%B3n%20a%20fondos%20SERCOTEC." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-    </div>
-    <!-- DIAGNÓSTICO EXPRESS — BLOQUE DESTACADO PRE-TABS -->
-</div>
-
-  <!-- VENEZUELA -->
+    <a class="svh-mas" href="servicios/#tab-empresas">Ver todos los servicios y precios →</a>
+  </div>
   <div class="tab-panel" id="tab-venezuela">
-    <div class="panel-intro" id="venezuela">
-      <h2>Venezuela <em>desde Chile</em></h2>
-      <p>Tus trámites en Venezuela, sin viajar. Derecho venezolano con José Manuel Simons, abogado en Venezuela, y un abogado colaborador en Caracas.</p>
+    <div class="svh-grupos svh-n1">
+      <div class="svh-grupo"><h3>Venezuela <em>desde Chile</em></h3><p>Tus trámites en Venezuela, sin viajar. Derecho venezolano con José Manuel Simons, abogado en Venezuela, y un abogado colaborador en Caracas.</p><ul><li><a href="servicios/#tab-venezuela">Filiación para familias LGBTI</a></li><li><a href="servicios/#tab-venezuela">Poderes para firmar en Chile o en LATAM</a></li><li><a href="servicios/#tab-venezuela">Divorcios, familia y herencias</a></li><li><a href="servicios/#tab-venezuela">Documentos y registros</a></li><li><a href="servicios/#tab-venezuela">Pasaporte y trámites consulares</a></li><li><a href="servicios/#tab-venezuela">Amparos constitucionales</a></li><li><a href="servicios/#tab-venezuela">Derecho administrativo</a></li><li><a href="servicios/#tab-venezuela">Derecho mercantil</a></li><li><a href="servicios/#tab-venezuela">Retiro de fondos de AFP en Chile</a></li></ul></div>
     </div>
-    <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-remoto">Venezuela</span><h3>Filiación para familias LGBTI</h3><p>Hijas e hijos de dos madres o dos padres, reconocidos como venezolanos. Con la experiencia de la sentencia 1187/2016 del TSJ, que promovimos y ganamos.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Doble%20filiaci%C3%B3n." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-remoto">Venezuela</span><h3>Poderes para firmar en Chile o en LATAM</h3><p>Poderes con el formato venezolano, para firmar y apostillar en Chile.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Poderes%20para%20firmar%20en%20Chile%20o%20en%20LATAM." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-remoto">Venezuela</span><h3>Divorcios, familia y herencias</h3><p>Divorcios, herencias y bienes en Venezuela, sin viajar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Familia%20y%20herencias." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">04</div><span class="s-badge badge-remoto">Venezuela</span><h3>Documentos y registros</h3><p>Partidas, actas, antecedentes y títulos venezolanos, con su apostilla.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Documentos%20y%20registros." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">05</div><span class="s-badge badge-remoto">Venezuela</span><h3>Pasaporte y trámites consulares</h3><p>Pasaporte, prórroga y trámites ante el SAIME y el consulado.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Pasaporte%20y%20tr%C3%A1mites%20consulares." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">06</div><span class="s-badge badge-remoto">Venezuela</span><h3>Amparos constitucionales</h3><p>Amparos ante tribunales venezolanos por identidad, documentos y actos arbitrarios.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Amparos%20constitucionales." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">07</div><span class="s-badge badge-remoto">Venezuela</span><h3>Derecho administrativo</h3><p>Reclamos ante el SAREN, el SAIME y otros organismos cuando un trámite se detiene.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20administrativo." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">08</div><span class="s-badge badge-remoto">Venezuela</span><h3>Derecho mercantil</h3><p>Actas, cesión de acciones y cierre de empresas venezolanas, sin viajar.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Derecho%20mercantil." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">09</div><span class="s-badge badge-remoto">Venezuela</span><h3>Retiro de fondos de AFP en Chile</h3><p>Si te vas de Chile o ya volviste, retiramos tus fondos de pensión.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Retiro%20de%20fondos%20de%20AFP%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-    </div>
-    <p style="margin-top:1.5rem;font-size:.85rem;opacity:.75;">El derecho venezolano lo ejerce José Manuel Simons como abogado en Venezuela. En Chile, Anteros Legal no representa ante tribunales chilenos sin un abogado habilitado en Chile.</p>
+    <p class="svh-nota">El derecho venezolano lo ejerce José Manuel Simons como abogado en Venezuela. En Chile, Anteros Legal no representa ante tribunales chilenos sin un abogado habilitado en Chile.</p>
+    <a class="svh-mas" href="servicios/#tab-venezuela">Ver todos los servicios y precios →</a>
   </div>
-
-  <!-- LATAM REMOTO -->
   <div class="tab-panel" id="tab-latam">
-    <div class="panel-intro">
-      <h2>LATAM <em>Remoto</em></h2>
-      <p>Para latinoamericanos que quieren venir a Chile: empezamos antes de que viajes.</p>
+    <div class="svh-grupos svh-n1">
+      <div class="svh-grupo"><h3>LATAM <em>Remoto</em></h3><p>Para latinoamericanos que quieren venir a Chile: empezamos antes de que viajes.</p><ul><li><a href="servicios/#tab-latam">Acompañamiento Migratorio Completo</a></li><li><a href="servicios/#tab-latam">Paquete Residencia Definitiva</a></li><li><a href="servicios/#tab-latam">PYMES LATAM en Chile</a></li></ul></div>
     </div>
-    <div class="servicios-grid">
-      <div class="servicio-card"><div class="s-num">01</div><span class="s-badge badge-remoto">100% Remoto</span><h3>Acompañamiento Migratorio Completo</h3><p>Desde tu país hasta la residencia definitiva en Chile, con una hoja de ruta clara.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Acompa%C3%B1amiento%20Migratorio%20Completo." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">02</div><span class="s-badge badge-remoto">100% Remoto</span><h3>Paquete Residencia Definitiva</h3><p>De la primera visa a la definitiva, sin trámites perdidos.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20Paquete%20Residencia%20Definitiva." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-      <div class="servicio-card"><div class="s-num">03</div><span class="s-badge badge-emergente">Empresas</span><h3>PYMES LATAM en Chile</h3><p>Para empresas latinoamericanas que quieren operar en Chile: sociedad, compliance y visas.</p><a href="https://wa.me/56948920125?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%3A%20PYMES%20LATAM%20en%20Chile." class="btn-contratar" target="_blank" rel="noopener">Consultar ahora</a></div>
-    </div>
-
+    <a class="svh-mas" href="servicios/#tab-latam">Ver todos los servicios y precios →</a>
   </div>
-  <!-- RECURSOS DIGITALES -->
   <div class="tab-panel" id="tab-recursos">
-    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:2rem;flex-wrap:wrap;gap:1rem;">
-      <h3 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.9rem;color:var(--marfil);">Guías y manuales <em style="color:var(--dorado);">para llevar contigo</em></h3>
-      <p style="color:#888;font-size:.85rem;max-width:340px;line-height:1.6;">Documentos descargables. Compra directa, acceso inmediato, sin suscripciones. Precios en CLP y su equivalente en USD.</p>
+    <div class="svh-grupos svh-n1">
+      <div class="svh-grupo"><h3>Guías y manuales <em style="color:var(--dorado);">para llevar contigo</em></h3><p>Documentos descargables. Compra directa, acceso inmediato, sin suscripciones. Precios en CLP y su equivalente en USD.</p><ul><li><a href="servicios/#tab-recursos">Expediente Migratorio 2026</a></li><li><a href="servicios/#tab-recursos">Barómetro Emprendedor 2026</a></li><li><a href="servicios/#tab-recursos">Guía de Reunificación Familiar en Chile</a></li><li><a href="servicios/#tab-recursos">Guía de Recursos para Migrantes en Chile</a></li><li><a href="servicios/#tab-recursos">Cómo Navegar el Sistema de Salud en Chile como Migrante</a></li><li><a href="servicios/#tab-recursos">Derechos y Obligaciones de Trabajadores Extranjeros en Chile</a></li><li><a href="servicios/#tab-recursos">Guía para Invertir en Chile: Estrategias para Invertir y Emprender</a></li></ul></div>
     </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5px;background:rgba(255,255,255,0.06);">
-  
-      <!-- Expediente Migratorio 2026 (GRATIS, acceso libre) -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/expediente-2026.jpg" alt="Expediente Migratorio 2026: 295 expulsiones decretadas en Magallanes, solo 48 cumplidas" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge producto-badge--gold">Nuevo</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Expediente Migratorio 2026</h3>
-          <p class="producto-desc">52 respuestas de 42 organismos del Estado sobre migración: datos por región, ciudad y país, y lo que el Estado aún no responde.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">Gratis</span>
-            <span class="precio-usd">Acceso libre</span>
-          </div>
-          <a href="expediente/" class="btn-comprar">Leer el informe →</a>
-        </div>
-      </div>
-  
-      <!-- Barómetro Emprendedor 2026 (GRATIS) -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/barometro.jpg" alt="Barómetro Emprendedor 2026" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge producto-badge--gold">Gratis</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Barómetro Emprendedor 2026</h3>
-          <p class="producto-desc">Informe anual con los datos legales y migratorios que todo emprendedor de Magallanes necesita: cifras, fiscalizaciones y cambios 2026. Acceso gratuito con tu correo.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">Gratis</span>
-            <span class="precio-usd">Acceso inmediato</span>
-          </div>
-          <a href="barometro/" class="btn-comprar" target="_blank">Acceder →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 5 · Reunificación Familiar (nuevo) -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <div class="portada-tipo"><small>Ebook · Anteros Legal</small><strong>Guía de Reunificación <em>Familiar</em> en Chile</strong></div>
-          <span class="producto-badge producto-badge--gold" style="z-index:2;">Nuevo</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Guía de Reunificación Familiar en Chile</h3>
-          <p class="producto-desc">Para quienes ya construyeron una vida en Chile y quieren traer a su familia. Requisitos, documentos y pasos, explicados con claridad.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$8.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $8 · acceso inmediato</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/ftjop" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 1 -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/recursos.jpg" alt="Guía de Recursos para Migrantes en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge">Ebook</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Guía de Recursos para Migrantes en Chile</h3>
-          <p class="producto-desc">Todo lo que necesitas saber sobre instituciones, derechos y servicios disponibles para migrantes en Chile.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$7.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $7</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/jcramm" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 2 -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/salud.jpg" alt="Guía Sistema de Salud en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge">Ebook</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Cómo Navegar el Sistema de Salud en Chile como Migrante</h3>
-          <p class="producto-desc">Fonasa, Isapres, urgencias y derechos de salud. Guía práctica para acceder al sistema sin importar tu estatus migratorio.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$7.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $7</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/gbqzu" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 3 -->
-      <div class="producto-card">
-        <div class="producto-img-wrap">
-          <img src="images/trabajadores.jpg" alt="Manual Derechos Trabajadores Extranjeros" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge">Manual</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Derechos y Obligaciones de Trabajadores Extranjeros en Chile</h3>
-          <p class="producto-desc">Manual completo sobre contrato de trabajo, visas laborales, derechos sindicales y protección ante el empleador.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$13.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $13</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/aeyhem" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-      <!-- Producto 4 -->
-      <div class="producto-card producto-card--destacado">
-        <div class="producto-img-wrap">
-          <img src="images/invertir.jpg" alt="Guía para Invertir en Chile" onerror="this.parentElement.style.background='#1a1a1a'">
-          <span class="producto-badge producto-badge--gold">Premium</span>
-        </div>
-        <div class="producto-body">
-          <h3 class="producto-titulo">Guía para Invertir en Chile: Estrategias para Invertir y Emprender</h3>
-          <p class="producto-desc">Marcos legales, estructuras societarias, beneficios tributarios y rutas reales para inversionistas y emprendedores extranjeros.</p>
-          <div class="producto-precio">
-            <span class="precio-clp">$25.000 <small>CLP</small></span>
-            <span class="precio-usd">USD $25</span>
-          </div>
-          <a href="https://anteroslegal.gumroad.com/l/svthjr" class="btn-comprar" target="_blank">Comprar →</a>
-        </div>
-      </div>
-  
-    </div>
+    <a class="svh-mas" href="servicios/#tab-recursos">Ver todos los servicios y precios →</a>
   </div>
-
-  <!-- PLANES MENSUALES -->
   <div class="tab-panel" id="tab-planes">
-<!-- ANTEROS ASESOR -->
-<div class="asesor" id="anteros-asesor">
-  <div class="asesor-header">
-    <div class="asesor-eyebrow">Acompañamiento continuo</div>
-    <h2>Anteros <em>Asesor</em></h2>
-    <p>Suscripción mensual para emprendedores y empresas que necesitan un abogado disponible todo el año, no solo cuando aparece el problema. Tres niveles diseñados para acompañar el crecimiento real del negocio.</p>
-    <p class="asesor-frase">Un emprendedor migrante o una pyme local no necesita "un abogado de a ratos". Necesita un estudio que lo acompañe doce meses al año.</p>
-  </div>
-
-  <div class="planes">
-    <!-- PLAN BÁSICO -->
-    <div class="plan">
-      <div class="plan-nivel">Nivel 1</div>
-      <div class="plan-nombre">Básico</div>
-      <div class="plan-precio"><span class="moneda">$</span>80.000</div>
-      <div class="plan-periodo">CLP / mes · compromiso 3 meses</div>
-      <div class="plan-desc">Para emprendedor solo o con 1–2 trabajadores que quiere cobertura legal mínima continua.</div>
-      <ul class="plan-features">
-        <li>1 consulta mensual de hasta 30 min</li>
-        <li>Revisión de 1 contrato simple al mes</li>
-        <li>WhatsApp prioritario con respuesta en 24 horas hábiles</li>
-        <li>Newsletter privado mensual de cambios normativos</li>
-        <li>10% de descuento en servicios fuera del plan</li>
-      </ul>
-      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="plan-cta" target="_blank">Quiero el Básico →</a>
+    <div class="svh-grupos svh-n1">
+      <div class="svh-grupo"><h3>Anteros <em>Asesor</em></h3><p>Suscripción mensual para emprendedores y empresas que necesitan un abogado disponible todo el año, no solo cuando aparece el problema. Tres niveles diseñados para acompañar el crecimiento real del negocio.</p><ul><li><a href="servicios/#tab-planes"><b>Básico</b><span>Para emprendedor solo o con 1–2 trabajadores que quiere cobertura legal mínima continua.</span></a></li><li><a href="servicios/#tab-planes"><b>Pro</b><span>Para empresa pequeña (3–8 trabajadores) con actividad activa que necesita acompañamiento serio.</span></a></li><li><a href="servicios/#tab-planes"><b>Premium</b><span>Para pyme establecida (10+ trabajadores) o emprendedor con operación multi-país.</span></a></li></ul></div>
     </div>
-
-    <!-- PLAN PRO -->
-    <div class="plan plan-destacado">
-      <div class="plan-nivel">Nivel 2</div>
-      <div class="plan-nombre">Pro</div>
-      <div class="plan-precio"><span class="moneda">$</span>180.000</div>
-      <div class="plan-periodo">CLP / mes · compromiso 3 meses</div>
-      <div class="plan-desc">Para empresa pequeña (3–8 trabajadores) con actividad activa que necesita acompañamiento serio.</div>
-      <ul class="plan-features">
-        <li class="incluido-todo">Todo lo del plan Básico</li>
-        <li>3 consultas mensuales de hasta 45 min</li>
-        <li>Revisión de hasta 3 contratos al mes (incluidos laborales)</li>
-        <li>Compliance migratorio laboral semestral con informe semáforo</li>
-        <li>Borradores de comunicaciones legales (cartas, respuestas, despidos)</li>
-        <li>Representación ante Inspección del Trabajo (primer evento incluido)</li>
-        <li>20% de descuento en servicios fuera del plan</li>
-      </ul>
-      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="plan-cta plan-cta-destacada" target="_blank">Quiero el Pro →</a>
-    </div>
-
-    <!-- PLAN PREMIUM -->
-    <div class="plan">
-      <div class="plan-nivel">Nivel 3</div>
-      <div class="plan-nombre">Premium</div>
-      <div class="plan-precio"><span class="moneda">$</span>350.000</div>
-      <div class="plan-periodo">CLP / mes · compromiso 3 meses</div>
-      <div class="plan-desc">Para pyme establecida (10+ trabajadores) o emprendedor con operación multi-país.</div>
-      <ul class="plan-features">
-        <li class="incluido-todo">Todo lo del plan Pro</li>
-        <li>Consultas ilimitadas</li>
-        <li>Revisión de contratos ilimitada</li>
-        <li>Compliance migratorio laboral trimestral con acciones correctivas</li>
-        <li>Compliance laboral completo: Ley Karin, reglamento interno, AFP/FONASA</li>
-        <li>Representación ante SERMIG / Inspección / Municipalidad (hasta 2/año)</li>
-        <li>Retainer preferente: línea directa para crisis</li>
-        <li>30% de descuento en servicios fuera del plan</li>
-      </ul>
-      <a href="https://api.whatsapp.com/message/J5RDLFI23SHDI1?autoload=1&app_absent=0" class="plan-cta" target="_blank">Quiero el Premium →</a>
-    </div>
-  </div>
-
-  <div class="asesor-nota">
-    ¿No estás seguro de cuál plan se ajusta a tu situación? Empieza con un <a onclick="document.querySelector('#diagnostico').scrollIntoView({behavior:'smooth'})">Diagnóstico Express</a> y lo decidimos juntos.
-  </div>
-</div>
+    <a class="svh-mas" href="servicios/#tab-planes">Ver todos los servicios y precios →</a>
   </div>
 </div>
 <script>function switchTab(t,b){document.querySelectorAll("#servicios .tab-panel").forEach(function(p){p.classList.remove("active")});document.querySelectorAll("#servicios .tab-btn").forEach(function(x){x.classList.remove("active")});document.getElementById("tab-"+t).classList.add("active");b.classList.add("active");}</script>
@@ -1922,9 +1480,24 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
       </div>
       <a href="responsabilidad-social/" class="btn-secondary" style="margin-top:1.5rem; display:inline-flex;">Ver más sobre nuestro impacto</a>
     </div>
-    <div class="rs-image">
-      <img src="images/netmentora.jpg" alt="Programa Mentor Austral Magallanes 2026 · Netmentora">
+    <div class="rs-image rs-carrusel" id="rs-carrusel" aria-roledescription="carrusel" aria-label="Fotos de nuestras actividades">
+      <figure class="rs-slide activa"><img src="images/rs-umag.jpg" alt="José Manuel Simons en una clase en la Universidad de Magallanes"><figcaption>Clase en la Universidad de Magallanes</figcaption></figure>
+      <figure class="rs-slide rs-pos-abajo"><img src="images/rs-netmentora.jpg" alt="Programa Mentor Austral Magallanes 2026 · Netmentora" loading="lazy"><figcaption>Mentor Austral Magallanes 2026 · Netmentora</figcaption></figure>
+      <figure class="rs-slide"><img src="prensa/img/itv-2026.jpg" alt="Entrevista a José Manuel Simons en ITV Patagonia" loading="lazy"><figcaption>Entrevista en ITV Patagonia</figcaption></figure>
+      <div class="rs-puntos"><button type="button" aria-label="Foto 1" aria-current="true"></button><button type="button" aria-label="Foto 2"></button><button type="button" aria-label="Foto 3"></button></div>
     </div>
+    <script>
+    (function(){
+      var c=document.getElementById('rs-carrusel'); if(!c) return;
+      var s=c.querySelectorAll('.rs-slide'), d=c.querySelectorAll('.rs-puntos button'), i=0, t=null;
+      function ir(n){ s[i].classList.remove('activa'); d[i].removeAttribute('aria-current'); i=(n+s.length)%s.length; s[i].classList.add('activa'); d[i].setAttribute('aria-current','true'); }
+      function andar(){ parar(); if(!matchMedia('(prefers-reduced-motion: reduce)').matches) t=setInterval(function(){ ir(i+1); },5000); }
+      function parar(){ if(t) clearInterval(t); t=null; }
+      d.forEach(function(b,n){ b.addEventListener('click',function(){ ir(n); andar(); }); });
+      c.addEventListener('mouseenter',parar); c.addEventListener('mouseleave',andar);
+      andar();
+    })();
+    </script>
   </div>
 </section>
 
@@ -2047,18 +1620,18 @@ src="https://www.facebook.com/tr?id=2425088324585849&ev=PageView&noscript=1"
       <h4>Navegación</h4>
       <a href="./">Inicio</a>
       <a href="la-firma/">La Firma</a>
-      <a href="#servicios">Servicios</a>
+      <a href="servicios/">Servicios</a>
       <a href="responsabilidad-social/">Resp. Social</a>
       <a href="prensa/">Prensa</a>
       <a href="#contacto">Contacto</a>
     </div>
     <div class="footer-col">
       <h4>Servicios</h4>
-      <a href="#servicios">Residencia Temporal</a>
-      <a href="#servicios">Residencia Definitiva</a>
-      <a href="#servicios">Constitución Empresas</a>
-      <a href="#servicios">Defensa ante Expulsión</a>
-      <a href="#servicios">LATAM Remoto</a>
+      <a href="servicios/#tab-personas">Residencia Temporal</a>
+      <a href="servicios/#tab-personas">Residencia Definitiva</a>
+      <a href="servicios/#tab-empresas">Constitución Empresas</a>
+      <a href="servicios/#tab-personas">Defensa ante Expulsión</a>
+      <a href="servicios/#tab-latam">LATAM Remoto</a>
     </div>
     <div class="footer-col">
       <h4>Contacto</h4>
