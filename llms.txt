@@ -53,7 +53,7 @@
 ## Páginas
 - [Servicios y precios](https://anteroslegal.cl/servicios/)
 - [La firma](https://anteroslegal.cl/la-firma/)
-- [Expediente Migratorio 2026](https://anteroslegal.cl/expediente/): informe con 86 respuestas de 68 organismos del Estado obtenidas por Ley de Transparencia; datos de migración por región, ciudad y país
+- [Expediente Migratorio 2026](https://anteroslegal.cl/expediente/): informe con 88 respuestas de 69 organismos del Estado obtenidas por Ley de Transparencia; datos de migración por región, ciudad y país
 - [Barómetro Emprendedor 2026](https://anteroslegal.cl/barometro/)
 - [Prensa](https://anteroslegal.cl/prensa/)
 - [Responsabilidad social](https://anteroslegal.cl/responsabilidad-social/)
